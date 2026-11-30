@@ -32,7 +32,7 @@ const translations = {
     },
 
     about: {
-      label: 'Mohamed Sekkar · Développeur Full-Stack',
+      label: 'Développeur Full-Stack · Paris',
       h2a: 'Je crée des choses',
       h2b: 'que les gens adorent.',
       age: '25 ans',
@@ -279,7 +279,7 @@ const translations = {
     },
 
     about: {
-      label: 'Mohamed Sekkar · Full-Stack Developer',
+      label: 'Full-Stack Developer · Paris',
       h2a: 'Building things',
       h2b: 'people love to use.',
       age: '25 years old',
