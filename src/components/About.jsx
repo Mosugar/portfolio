@@ -96,8 +96,8 @@ const About = () => {
               <h1 className="m-0 font-display text-[clamp(2.75rem,11cqi,5rem)] leading-[1] font-bold tracking-[-0.04em] text-[var(--accent-light)]">
                 Mohamed Sekkar.
               </h1>
-              <h2 className="m-0 font-display text-[clamp(1.35rem,6cqi,1.9rem)] leading-[1.2] font-bold tracking-[-0.02em] text-[var(--text)]">
-                {t.about.h2a} {t.about.h2b}
+              <h2 className="m-0 font-display text-[clamp(1.25rem,2vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.02em] text-[var(--text)]">
+                {t.about.h2a} <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
               </h2>
             </div>
 
