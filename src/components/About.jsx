@@ -55,6 +55,7 @@ const About = () => {
                   className="h-full w-full object-cover object-top"
                 />
               </div>
+              <AvailabilityBadge className="absolute bottom-3 left-3" />
             </div>
 
             {/* Meta info */}
@@ -106,9 +107,8 @@ const About = () => {
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p3 }} />
             </div>
 
-            {/* Availability badge + CTAs */}
+            {/* CTAs */}
             <div className="flex flex-wrap items-center gap-2">
-              <div className="basis-full"><AvailabilityBadge /></div>
               <a
                 href="#works"
                 onClick={e => { e.preventDefault(); scrollToId('works'); }}
