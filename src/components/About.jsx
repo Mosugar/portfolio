@@ -116,7 +116,7 @@ const About = () => {
                 className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text)] no-underline"
               >
                 {t.about.ctaProjects}
-                <ArrowRight size={16} aria-hidden="true" />
+                <ArrowRight size={16} aria-hidden="true" className="flip-rtl" />
               </a>
               <a
                 href="#contact"

@@ -167,7 +167,7 @@ const ExperienceHistory = () => {
                           rel="noopener noreferrer"
                           className="flex shrink-0 items-center gap-[0.3rem] rounded-lg border border-[var(--border-accent)] px-4 py-2 text-[0.78rem] font-medium text-[var(--accent-light)] no-underline [transition:all_0.2s] hover:bg-[rgba(139,92,246,0.1)]"
                         >
-                          {t.experience.visit} <ArrowUpRight size={12} aria-hidden="true" />
+                          {t.experience.visit} <ArrowUpRight size={12} aria-hidden="true" className="flip-rtl" />
                         </a>
                       )}
                     </div>

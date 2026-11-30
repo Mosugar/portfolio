@@ -43,7 +43,7 @@ const NotFound = ({ t }) => (
     <h1 className="m-0 font-display text-4xl font-bold text-[var(--text)]">{t.project.notFound}</h1>
     <p className="mt-4 text-[var(--text-2)]">{t.project.notFoundText}</p>
     <Link to="/#works" className="mt-8 inline-flex items-center gap-2 text-sm text-[var(--accent-light)] no-underline hover:text-[#c4b5fd]">
-      <ArrowLeft size={15} aria-hidden="true" /> {t.project.back}
+      <ArrowLeft size={15} aria-hidden="true" className="flip-rtl" /> {t.project.back}
     </Link>
   </div>
 );
@@ -64,9 +64,9 @@ const ProjectPager = ({ index, t, pick }) => {
           className={`group flex flex-col gap-1 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 no-underline transition-colors hover:border-[var(--border-accent)] ${align}`}
         >
           <span className="inline-flex items-center gap-1.5 text-[0.7rem] font-semibold tracking-[0.12em] text-[var(--text-2)] uppercase">
-            {Icon === ArrowLeft && <Icon size={13} aria-hidden="true" />}
+            {Icon === ArrowLeft && <Icon size={13} aria-hidden="true" className="flip-rtl" />}
             {label}
-            {Icon === ArrowRight && <Icon size={13} aria-hidden="true" />}
+            {Icon === ArrowRight && <Icon size={13} aria-hidden="true" className="flip-rtl" />}
           </span>
           <span className="font-display text-lg font-bold text-[var(--text)] transition-colors group-hover:text-[var(--accent-light)]"><bdi>{project.name}</bdi></span>
           <span className="text-xs text-[var(--text-2)]">{pick(project.type)}</span>
@@ -104,7 +104,7 @@ const CaseStudyPage = ({ slug }) => {
       />
       <div className="mx-auto max-w-[1100px]">
         <Link to="/#works" className="inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--text)]">
-          <ArrowLeft size={15} aria-hidden="true" /> {tp.back}
+          <ArrowLeft size={15} aria-hidden="true" className="flip-rtl" /> {tp.back}
         </Link>
 
         {project.draft && SHOW_DRAFTS && (
@@ -153,7 +153,7 @@ const CaseStudyPage = ({ slug }) => {
               {project.url && (
                 <ButtonLink href={project.url} primary>
                   {tp[project.linkLabel] ?? tp.visit}
-                  <ArrowUpRight size={15} aria-hidden="true" />
+                  <ArrowUpRight size={15} aria-hidden="true" className="flip-rtl" />
                 </ButtonLink>
               )}
               {project.repos.map((repo) => (
@@ -245,7 +245,7 @@ const CaseStudyPage = ({ slug }) => {
         <ProjectPager index={index} t={t} pick={pick} />
 
         <Link to="/#works" className="mt-8 inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--text)]">
-          <ArrowLeft size={15} aria-hidden="true" /> {tp.back}
+          <ArrowLeft size={15} aria-hidden="true" className="flip-rtl" /> {tp.back}
         </Link>
       </div>
     </article>

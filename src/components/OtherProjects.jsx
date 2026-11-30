@@ -25,7 +25,7 @@ const OtherProjects = ({ projects }) => {
             <ArrowRight
               size={16}
               aria-hidden="true"
-              className="shrink-0 text-[var(--text-3)] transition-all group-hover:translate-x-0.5 group-hover:text-[var(--accent-light)]"
+              className="flip-rtl shrink-0 text-[var(--text-3)] transition-all group-hover:translate-x-0.5 group-hover:text-[var(--accent-light)] rtl:group-hover:-translate-x-0.5"
             />
           </Link>
         </li>
