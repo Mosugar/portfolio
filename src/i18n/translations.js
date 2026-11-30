@@ -42,7 +42,6 @@ const translations = {
       stat2: 'Projets réalisés',
       stat3: 'Secteurs couverts',
       ctaProjects: 'Voir les projets',
-      ctaResume: 'Télécharger mon CV',
       ctaContact: 'Me contacter',
       folderLabel: 'Notes de Sugar 🍬',
       folderItems: [
@@ -289,7 +288,6 @@ const translations = {
       stat2: 'Projects built',
       stat3: 'Sectors served',
       ctaProjects: 'View projects',
-      ctaResume: 'Download my CV',
       ctaContact: 'Get in touch',
       folderLabel: "Sugar's notes 🍬",
       folderItems: [

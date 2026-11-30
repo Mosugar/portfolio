@@ -1,9 +1,9 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { ArrowRight, FileDown, MapPin } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
-import { AVATAR_URL, RESUME_FILENAME, RESUME_URL, socialLinks } from '../data/profile';
+import { AVATAR_URL, socialLinks } from '../data/profile';
 import { scrollToId } from '../router/navigation';
 import AvailabilityBadge from './AvailabilityBadge';
 import { fadeUp } from '../lib/motion';
@@ -110,14 +110,6 @@ const About = () => {
               >
                 {t.about.ctaProjects}
                 <ArrowRight size={16} aria-hidden="true" />
-              </a>
-              <a
-                href={RESUME_URL}
-                download={RESUME_FILENAME}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border-accent)] px-5 py-3 text-[0.875rem] font-semibold text-[var(--accent-light)] no-underline [transition:all_0.2s] hover:border-[rgba(139,92,246,0.55)] hover:bg-[rgba(139,92,246,0.12)]"
-              >
-                <FileDown size={15} aria-hidden="true" />
-                {t.about.ctaResume}
               </a>
               <a
                 href="#contact"
