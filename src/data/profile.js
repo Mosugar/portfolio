@@ -4,7 +4,8 @@ import GithubIcon from '../components/GithubIcon';
 
 export const EMAIL = 'mohamedsekkar1110@gmail.com';
 
-export const AVATAR_URL = 'https://res.cloudinary.com/dylpck2et/image/upload/v1752367825/sugar_copy_2_tdpniz.jpg';
+// Resized by Cloudinary (900 px, WebP/AVIF when supported): sharp on retina at 340 px wide, ~40 KB instead of ~1 MB
+export const AVATAR_URL = 'https://res.cloudinary.com/dylpck2et/image/upload/f_auto,q_auto,w_900/v1752367825/sugar_copy_2_tdpniz.jpg';
 
 // sub: the short address shown under the name in the contact links
 export const socialLinks = [

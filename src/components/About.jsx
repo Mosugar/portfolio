@@ -46,6 +46,10 @@ const About = () => {
                 <img
                   src={AVATAR_URL}
                   alt="Mohamed Sekkar"
+                  width={900}
+                  height={892}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-top"
                 />
               </div>
