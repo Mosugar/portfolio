@@ -95,7 +95,6 @@ const About = () => {
 
             <div className="flex flex-col gap-4 text-[1rem] leading-[1.75] text-[var(--text-2)]">
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
-              <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p2 }} />
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p3 }} />
             </div>
 
