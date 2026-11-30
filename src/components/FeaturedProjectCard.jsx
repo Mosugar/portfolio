@@ -41,9 +41,9 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
 
       <div className={`flex flex-1 flex-col gap-3 p-6 sm:p-7 ${wide ? 'md:justify-center md:py-10' : ''}`}>
         <p className="m-0 text-[0.65rem] font-semibold tracking-[0.14em] text-[var(--accent-light)] uppercase">
-          {pick(project.type)} · {project.year}
+          {pick(project.type)} · <bdi>{project.year}</bdi>
         </p>
-        <h3 className="m-0 font-display text-2xl font-bold tracking-[-0.01em] text-[var(--text)]">{project.name}</h3>
+        <h3 className="m-0 font-display text-2xl font-bold tracking-[-0.01em] text-[var(--text)]"><bdi>{project.name}</bdi></h3>
         <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{pick(project.summary)}</p>
 
         <ul className="m-0 mt-1 flex list-none flex-wrap gap-1.5 p-0">
@@ -53,7 +53,7 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
             </li>
           ))}
           {extra > 0 && (
-            <li className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[0.7rem] text-[var(--text-2)]">+{extra}</li>
+            <li className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[0.7rem] text-[var(--text-2)]"><bdi dir="ltr">+{extra}</bdi></li>
           )}
         </ul>
 

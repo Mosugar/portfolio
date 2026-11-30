@@ -95,7 +95,7 @@ const ExperienceHistory = () => {
                   <div className={`size-[7px] shrink-0 rounded-full ${statusDot[item.type] || 'bg-[#4a4a6a]'}`} />
                   <div className="min-w-0 flex-1">
                     <div className={`truncate text-[0.82rem] font-semibold [transition:color_0.2s] ${active === i ? 'text-[var(--text)]' : 'text-[var(--text-2)]'}`}>
-                      {item.company}
+                      <bdi>{item.company}</bdi>
                     </div>
                     <div className="truncate text-[0.72rem] text-[var(--text-3)]">
                       {item.title}
@@ -104,7 +104,7 @@ const ExperienceHistory = () => {
                   <div className="flex shrink-0 flex-col items-end gap-1">
                     <KindBadge kind={item.kind} label={t.experience.kinds[item.kind]} />
                     <div className={`text-[0.68rem] tabular-nums [transition:color_0.2s] ${active === i ? 'text-[var(--accent-light)]' : 'text-[var(--text-3)]'}`}>
-                      {item.year}
+                      <bdi>{item.year}</bdi>
                     </div>
                   </div>
                 </div>
@@ -157,7 +157,7 @@ const ExperienceHistory = () => {
                           {exp.title}
                         </h3>
                         <p className="m-0 mt-1 text-[0.9rem] font-medium text-[var(--accent-light)]">
-                          {exp.company}
+                          <bdi>{exp.company}</bdi>
                         </p>
                       </div>
                       {exp.link && (
@@ -180,7 +180,7 @@ const ExperienceHistory = () => {
                       </div>
                       <div className="flex items-center gap-[0.4rem] text-[0.8rem] text-[var(--text-3)]">
                         <Calendar size={12} className="text-[var(--accent)]" aria-hidden="true" />
-                        {exp.period}
+                        <bdi>{exp.period}</bdi>
                       </div>
                     </div>
 

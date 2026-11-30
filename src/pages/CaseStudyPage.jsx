@@ -68,7 +68,7 @@ const ProjectPager = ({ index, t, pick }) => {
             {label}
             {Icon === ArrowRight && <Icon size={13} aria-hidden="true" />}
           </span>
-          <span className="font-display text-lg font-bold text-[var(--text)] transition-colors group-hover:text-[var(--accent-light)]">{project.name}</span>
+          <span className="font-display text-lg font-bold text-[var(--text)] transition-colors group-hover:text-[var(--accent-light)]"><bdi>{project.name}</bdi></span>
           <span className="text-xs text-[var(--text-2)]">{pick(project.type)}</span>
         </Link>
       ))}
@@ -116,10 +116,10 @@ const CaseStudyPage = ({ slug }) => {
         {/* Header */}
         <motion.header variants={{ show: { transition: { staggerChildren: 0.08 } } }} initial="hidden" animate="show" className="mt-8">
           <motion.p variants={fadeUpSmall} className="section-label m-0 mb-3">
-            {pick(project.type)} · {project.year}
+            {pick(project.type)} · <bdi>{project.year}</bdi>
           </motion.p>
           <motion.h1 variants={fadeUpSmall} className="m-0 font-display text-[clamp(2.4rem,6vw,4.2rem)] leading-[1.05] font-bold tracking-[-0.03em] text-[var(--text)]">
-            {project.name}
+            <bdi>{project.name}</bdi>
           </motion.h1>
           <motion.p variants={fadeUpSmall} className="mt-5 max-w-[720px] text-[1.05rem] leading-[1.7] text-[var(--text-2)]">
             {pick(project.summary)}

@@ -78,6 +78,7 @@ const Footer = () => {
                   <div className="grid grid-cols-[1fr_1fr] gap-3">
                     <input
                       name="name"
+                      dir="auto"
                       type="text"
                       required
                       placeholder={t.footer.form.name}
@@ -87,17 +88,19 @@ const Footer = () => {
                     />
                     <input
                       name="email"
+                      dir="ltr"
                       type="email"
                       required
                       placeholder={t.footer.form.email}
                       aria-label={t.footer.form.email}
                       autoComplete="email"
-                      className={inputClass}
+                      className={`${inputClass} rtl:text-right`}
                     />
                     <ValidationError field="email" errors={state.errors} className="col-span-full text-[0.78rem] text-[#f87171]" />
                   </div>
                   <textarea
                     name="message"
+                    dir="auto"
                     required
                     rows={4}
                     placeholder={t.footer.form.message}
@@ -172,7 +175,7 @@ const Footer = () => {
               <MoSugarLogo className="h-5" />
             </a>
             <p className="m-0 text-[0.8rem] text-[var(--text-3)]">
-              © {new Date().getFullYear()} Mohamed Sekkar · {t.footer.copyright}
+              <bdi>© {new Date().getFullYear()} Mohamed Sekkar</bdi> · {t.footer.copyright}
             </p>
           </div>
 
