@@ -1,9 +1,9 @@
 import { useLanguage } from '../context/useLanguage';
 
 // Each language under its own name, so the button reads right whatever language the page is in
-const LANGUAGE_NAMES = { fr: 'Français', en: 'English' };
+const LANGUAGE_NAMES = { fr: 'Français', en: 'English', ar: 'العربية' };
 
-// Segmented FR | EN control, one button per language
+// Segmented FR | EN (| AR) control, one button per language
 // large: the bigger version used in the full-screen mobile menu
 const LanguageSwitch = ({ large = false, className = '' }) => {
   const { lang, languages, setLang, t } = useLanguage();

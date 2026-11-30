@@ -494,6 +494,10 @@ const translations = {
       ],
     },
   },
+
+  // Modern Standard Arabic, in progress: every key left out shows the French text.
+  // Only offered in development until the whole site is translated and reviewed (see LanguageContext)
+  ar: {},
 };
 
 export default translations;
