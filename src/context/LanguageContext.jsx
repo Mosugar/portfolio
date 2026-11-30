@@ -1,20 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import translations from '../i18n/translations';
+import { FALLBACK_LANG, LANGUAGES, RTL_LANGUAGES, langFromUrl, syncUrlLang } from '../i18n/languages';
 import { LanguageContext } from './useLanguage';
 
 const STORAGE_KEY = 'lang';
 
-// Language shown for any text that isn't translated yet
-const FALLBACK_LANG = 'fr';
-
-// Arabic is being translated: offered in development only until every text has been reviewed
-const SHOW_ARABIC = import.meta.env.DEV;
-const LANGUAGES = Object.keys(translations).filter((l) => l !== 'ar' || SHOW_ARABIC);
-
-const RTL_LANGUAGES = new Set(['ar']);
-
-// The visitor's last choice, if storage is available and holds a language offered here
-const savedLang = () => {
+// The language in the URL (?lang=…) first, then the visitor's last choice if storage holds one offered here
+const initialLang = () => {
+  const fromUrl = langFromUrl();
+  if (fromUrl) return fromUrl;
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     return LANGUAGES.includes(saved) ? saved : FALLBACK_LANG;
@@ -40,7 +34,7 @@ const withFallback = (base, translated) => {
 };
 
 export const LanguageProvider = ({ children }) => {
-  const [lang, setLang] = useState(savedLang);
+  const [lang, setLang] = useState(initialLang);
   const t = useMemo(
     () => (lang === FALLBACK_LANG ? translations[lang] : withFallback(translations[FALLBACK_LANG], translations[lang])),
     [lang]
@@ -52,6 +46,7 @@ export const LanguageProvider = ({ children }) => {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = RTL_LANGUAGES.has(lang) ? 'rtl' : 'ltr';
+    syncUrlLang(lang);
     try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* private mode: the choice just isn't remembered */ }
   }, [lang]);
 

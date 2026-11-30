@@ -1,5 +1,10 @@
 const translations = {
   fr: {
+    seo: {
+      title: 'Mohamed Sekkar | Full-Stack Developer | Paris, France',
+      description: 'Full-Stack Developer based in Paris, France. 3+ ans à construire de vrais produits — React, Laravel, React Native. Disponible en alternance 2026.',
+    },
+
     nav: {
       home: 'Accueil',
       about: 'À propos',
@@ -249,6 +254,11 @@ const translations = {
   },
 
   en: {
+    seo: {
+      title: 'Mohamed Sekkar | Full-Stack Developer | Paris, France',
+      description: 'Full-Stack Developer based in Paris, France. 3+ years building real products with React, Laravel and React Native. Available for a work-study (alternance) from 2026.',
+    },
+
     nav: {
       home: 'Home',
       about: 'About',
@@ -500,6 +510,11 @@ const translations = {
   // Modern Standard Arabic (فصحى). Western digits (0-9) on purpose; tech and brand names stay in Latin script.
   // Arrays of objects (experience entries, tour steps) only hold the texts: the other fields come from French by position
   ar: {
+    seo: {
+      title: 'Mohamed Sekkar | مطوّر Full-Stack | باريس، فرنسا',
+      description: 'مطوّر Full-Stack مقيم في باريس، فرنسا. أكثر من 3 سنوات في بناء منتجات حقيقية بـ React وLaravel وReact Native. متاح لتكوين بالتناوب ابتداءً من 2026.',
+    },
+
     nav: {
       home: 'الرئيسية',
       about: 'نبذة عني',

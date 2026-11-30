@@ -1,6 +1,7 @@
 // Tiny client-side router: two kinds of pages (home and /projets/:slug) don't need a library.
 // The URL is the source of truth; navigate() pushes a history entry and tells subscribers.
 import { useSyncExternalStore } from 'react';
+import { LANG_PARAM, currentLangParam } from '../i18n/languages';
 
 const NAVIGATE_EVENT = 'app:navigate';
 
@@ -33,9 +34,12 @@ export const scrollToId = (id, behavior = 'smooth') => {
 
 export const navigate = (to) => {
   const url = new URL(to, window.location.href);
+  // Stay in the language the visitor is reading (links themselves carry no ?lang=)
+  const lang = currentLangParam();
+  if (lang && !url.searchParams.has(LANG_PARAM)) url.searchParams.set(LANG_PARAM, lang);
   const samePage = url.pathname === window.location.pathname;
   if (!samePage || url.hash !== window.location.hash) {
-    window.history.pushState(null, '', url.pathname + url.hash);
+    window.history.pushState(null, '', url.pathname + url.search + url.hash);
     window.dispatchEvent(new Event(NAVIGATE_EVENT));
   }
   if (url.hash) scrollToId(url.hash.slice(1), samePage ? 'smooth' : 'instant');
