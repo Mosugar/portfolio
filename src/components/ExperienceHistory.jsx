@@ -58,10 +58,6 @@ const ExperienceHistory = () => {
             {t.experience.h2a}<br />
             <span className="text-[var(--accent-light)]">{t.experience.h2b}</span>
           </h2>
-          <p
-            className="mt-5 mb-0 max-w-[680px] text-[1rem] leading-[1.75] text-[var(--text-2)]"
-            dangerouslySetInnerHTML={{ __html: t.experience.intro }}
-          />
         </motion.div>
 
         {/* Two-column layout, stacked under 700px */}

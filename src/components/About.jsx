@@ -95,10 +95,11 @@ const About = () => {
               <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
             </h1>
 
-            <p
-              className="m-0 max-w-[520px] text-[1.05rem] leading-[1.75] text-[var(--text-2)]"
-              dangerouslySetInnerHTML={{ __html: t.about.intro }}
-            />
+            <div className="flex flex-col gap-4 text-[1rem] leading-[1.75] text-[var(--text-2)]">
+              <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
+              <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p2 }} />
+              <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p3 }} />
+            </div>
 
             {/* Availability badge + CTAs */}
             <div className="flex flex-wrap items-center gap-2">
