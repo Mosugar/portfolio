@@ -5,6 +5,7 @@ import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
 import { AVATAR_URL, RESUME_FILENAME, RESUME_URL, socialLinks } from '../data/profile';
 import { scrollToId } from '../router/navigation';
+import AvailabilityBadge from './AvailabilityBadge';
 import { fadeUp } from '../lib/motion';
 
 const About = () => {
@@ -98,8 +99,9 @@ const About = () => {
               dangerouslySetInnerHTML={{ __html: t.about.intro }}
             />
 
-            {/* CTAs */}
+            {/* CTAs (+ availability badge on phones, where the top bar has no room for it) */}
             <div className="flex flex-wrap items-center gap-3">
+              <div className="basis-full md:hidden"><AvailabilityBadge /></div>
               <a
                 href="#works"
                 onClick={e => { e.preventDefault(); scrollToId('works'); }}

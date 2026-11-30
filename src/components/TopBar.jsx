@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import MoSugarLogo from './MoSugarLogo';
+import AvailabilityBadge from './AvailabilityBadge';
 
 // Fixed bar over the home page: logo (back to top) on the left, availability badge on the right
 const TopBar = () => {
@@ -18,18 +19,14 @@ const TopBar = () => {
       >
         <MoSugarLogo />
       </a>
-      {/* On phones the menu button takes this corner */}
+      {/* On phones the menu button takes this corner: the badge sits next to the About CTAs instead */}
       {!isMobile && (
         <motion.div
           initial={{ opacity: 0, x: 16 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.8, duration: 0.5 }}
-          className="flex items-center gap-2 rounded-full border border-[rgba(34,197,94,0.3)] bg-[rgba(34,197,94,0.07)] px-[0.9rem] py-[0.4rem]"
         >
-          <span className="inline-block size-[7px] animate-status-pulse rounded-full bg-[#22c55e] shadow-[0_0_8px_#22c55e]" />
-          <span className="text-[0.72rem] font-medium tracking-[0.03em] text-[#86efac]">
-            {t.hero.available}
-          </span>
+          <AvailabilityBadge />
         </motion.div>
       )}
     </div>
