@@ -176,6 +176,19 @@ body {
   100% { transform: translateX(0); }
 }
 
+/* Film grain (Noise.jsx): the oversized layer jumps between offsets so the grain seems to move */
+@keyframes noise-shift {
+  0%   { transform: translate(0, 0); }
+  25%  { transform: translate(-37px, 53px); }
+  50%  { transform: translate(61px, -29px); }
+  75%  { transform: translate(-83px, -71px); }
+  100% { transform: translate(19px, 97px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .noise { animation: noise-shift 0.5s steps(1) infinite; }
+}
+
 /* Fade in for page load */
 .app-container {
   opacity: 0;

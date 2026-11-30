@@ -1,20 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 
 // Fine pointer only, and never when the user asked for reduced motion.
 // Must match the cursor: none media query in globals.css
 const CURSOR_QUERY = '(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)';
-
-const useMediaQuery = (query) => {
-  const [matches, setMatches] = useState(() => window.matchMedia(query).matches);
-  useEffect(() => {
-    const mq = window.matchMedia(query);
-    const onChange = () => setMatches(mq.matches);
-    mq.addEventListener('change', onChange);
-    return () => mq.removeEventListener('change', onChange);
-  }, [query]);
-  return matches;
-};
 
 export default function Cursor() {
   const enabled = useMediaQuery(CURSOR_QUERY);

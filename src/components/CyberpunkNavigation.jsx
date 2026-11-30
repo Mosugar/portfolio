@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
 import { navigate } from '../router/navigation';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 
 const NAV_ITEMS = [
   { id: 'home',       key: 'home' },
@@ -17,18 +18,13 @@ const BottomNavigation = () => {
   const { lang, toggle, t } = useLanguage();
   const [activeSection, setActiveSection] = useState('home');
   const [scrolled, setScrolled] = useState(false);
-  const [isMobile, setIsMobile] = useState(false);
+  const isMobile = useMediaQuery('(max-width: 767px)');
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768);
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
-  }, []);
-
-  useEffect(() => {
-    const handleScroll = () => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
       setScrolled(window.scrollY > 60);
       let current = 'home';
       for (const item of NAV_ITEMS) {
@@ -40,8 +36,13 @@ const BottomNavigation = () => {
       }
       setActiveSection(current);
     };
+    // Scroll can fire several times per frame: measure the sections at most once per frame
+    const handleScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      cancelAnimationFrame(frame);
+    };
   }, []);
 
   useEffect(() => {

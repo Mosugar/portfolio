@@ -7,6 +7,7 @@ import Link from '../router/Link';
 import { projectPath } from '../router/navigation';
 import ProjectShot from '../components/ProjectFrame';
 import SEO from '../components/SEO';
+import { fadeUpSmall } from '../lib/motion';
 
 const SITE_URL = 'https://www.mohamedsekkar.com';
 
@@ -14,13 +15,8 @@ const SITE_URL = 'https://www.mohamedsekkar.com';
 // keeps its summary, stack, screenshots and links, and the unreviewed sections stay hidden.
 const SHOW_DRAFTS = import.meta.env.DEV;
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
-};
-
 const Section = ({ title, children }) => (
-  <motion.section variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }} className="mt-16">
+  <motion.section variants={fadeUpSmall} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }} className="mt-16">
     <h2 className="section-label m-0 mb-5">{title}</h2>
     {children}
   </motion.section>
@@ -119,18 +115,18 @@ const CaseStudyPage = ({ slug }) => {
 
         {/* Header */}
         <motion.header variants={{ show: { transition: { staggerChildren: 0.08 } } }} initial="hidden" animate="show" className="mt-8">
-          <motion.p variants={fadeUp} className="section-label m-0 mb-3">
+          <motion.p variants={fadeUpSmall} className="section-label m-0 mb-3">
             {project.type[lang]} · {project.year}
           </motion.p>
-          <motion.h1 variants={fadeUp} className="m-0 font-display text-[clamp(2.4rem,6vw,4.2rem)] leading-[1.05] font-bold tracking-[-0.03em] text-[var(--text)]">
+          <motion.h1 variants={fadeUpSmall} className="m-0 font-display text-[clamp(2.4rem,6vw,4.2rem)] leading-[1.05] font-bold tracking-[-0.03em] text-[var(--text)]">
             {project.name}
           </motion.h1>
-          <motion.p variants={fadeUp} className="mt-5 max-w-[720px] text-[1.05rem] leading-[1.7] text-[var(--text-2)]">
+          <motion.p variants={fadeUpSmall} className="mt-5 max-w-[720px] text-[1.05rem] leading-[1.7] text-[var(--text-2)]">
             {project.summary[lang]}
           </motion.p>
 
           {full && (
-            <motion.dl variants={fadeUp} className="mt-8 grid gap-5 sm:grid-cols-[repeat(auto-fit,minmax(220px,1fr))]">
+            <motion.dl variants={fadeUpSmall} className="mt-8 grid gap-5 sm:grid-cols-[repeat(auto-fit,minmax(220px,1fr))]">
               {[
                 [tp.role, project.role[lang]],
                 // Personal and learning projects have no client
@@ -144,7 +140,7 @@ const CaseStudyPage = ({ slug }) => {
             </motion.dl>
           )}
 
-          <motion.ul variants={fadeUp} aria-label={tp.stack} className="m-0 mt-6 flex list-none flex-wrap gap-2 p-0">
+          <motion.ul variants={fadeUpSmall} aria-label={tp.stack} className="m-0 mt-6 flex list-none flex-wrap gap-2 p-0">
             {project.stack.map((s) => (
               <li key={s} className="rounded-full border border-[var(--border-accent)] bg-[rgba(139,92,246,0.08)] px-3 py-1 text-xs font-medium text-[var(--accent-light)]">
                 {s}
@@ -153,7 +149,7 @@ const CaseStudyPage = ({ slug }) => {
           </motion.ul>
 
           {(project.url || project.repos.length > 0) && (
-            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
+            <motion.div variants={fadeUpSmall} className="mt-8 flex flex-wrap gap-3">
               {project.url && (
                 <ButtonLink href={project.url} primary>
                   {tp[project.linkLabel] ?? tp.visit}
@@ -171,7 +167,7 @@ const CaseStudyPage = ({ slug }) => {
         </motion.header>
 
         {/* Main screenshot */}
-        <motion.div variants={fadeUp} initial="hidden" animate="show" className={`mt-12 ${project.cover.kind === 'mobile' ? 'mx-auto max-w-[280px]' : ''}`}>
+        <motion.div variants={fadeUpSmall} initial="hidden" animate="show" className={`mt-12 ${project.cover.kind === 'mobile' ? 'mx-auto max-w-[280px]' : ''}`}>
           <ProjectShot shot={project.cover} alt={`${project.name} — ${project.cover.label[lang]}`} url={siteUrl} eager />
         </motion.div>
 
