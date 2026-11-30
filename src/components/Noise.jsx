@@ -1,51 +1,36 @@
-import { useEffect, useRef } from 'react';
+import { useMemo } from 'react';
 
+const TILE_SIZE = 128;
+
+// One small tile of random grey pixels, drawn once and repeated over the screen
+const noiseTile = () => {
+  const canvas = document.createElement('canvas');
+  canvas.width = TILE_SIZE;
+  canvas.height = TILE_SIZE;
+  const ctx = canvas.getContext('2d');
+  const imageData = ctx.createImageData(TILE_SIZE, TILE_SIZE);
+  const data = imageData.data;
+  for (let i = 0; i < data.length; i += 4) {
+    const v = (Math.random() * 255) | 0;
+    data[i] = v;
+    data[i + 1] = v;
+    data[i + 2] = v;
+    data[i + 3] = 255;
+  }
+  ctx.putImageData(imageData, 0, 0);
+  return canvas.toDataURL();
+};
+
+// Film grain over the whole page. The tile jumps to a new offset a few times per second (CSS steps),
+// which reads as moving grain without redrawing a full-screen canvas on every frame
 const Noise = ({ opacity = 0.025, blendMode = 'overlay' }) => {
-  const canvasRef = useRef(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-
-    const ctx = canvas.getContext('2d');
-    let animId;
-
-    const resize = () => {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    };
-
-    const draw = () => {
-      const w = canvas.width;
-      const h = canvas.height;
-      const imageData = ctx.createImageData(w, h);
-      const data = imageData.data;
-      for (let i = 0; i < data.length; i += 4) {
-        const v = (Math.random() * 255) | 0;
-        data[i] = v;
-        data[i + 1] = v;
-        data[i + 2] = v;
-        data[i + 3] = 255;
-      }
-      ctx.putImageData(imageData, 0, 0);
-      animId = requestAnimationFrame(draw);
-    };
-
-    resize();
-    window.addEventListener('resize', resize);
-    draw();
-
-    return () => {
-      cancelAnimationFrame(animId);
-      window.removeEventListener('resize', resize);
-    };
-  }, []);
+  const tile = useMemo(noiseTile, []);
 
   return (
-    <canvas
-      ref={canvasRef}
-      className="pointer-events-none fixed top-0 left-0 z-[1000] h-screen w-screen"
-      style={{ opacity, mixBlendMode: blendMode }}
+    <div
+      aria-hidden="true"
+      className="noise pointer-events-none fixed -inset-[128px] z-[1000]"
+      style={{ opacity, mixBlendMode: blendMode, backgroundImage: `url(${tile})` }}
     />
   );
 };
