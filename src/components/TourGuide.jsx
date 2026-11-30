@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, toolCount } from '../data/stats';
+import { useMediaQuery } from '../hooks/useMediaQuery';
 
 const TOUR_SECTIONS = [null, 'about', 'skills', 'experience', 'resume', 'works', 'contact'];
 
@@ -13,6 +14,9 @@ const HINT_DURATION = 6000;
 // Height of the corner Sugar sits in: when the projects section passes behind it, Sugar steps aside
 const CORNER_HEIGHT = 180;
 
+// On phones Sugar steps aside while the page scrolls, and comes back this long after it stops
+const SCROLL_IDLE_DELAY = 400;
+
 const SugarBot = ({ blinking, talking, sleeping }) => (
   <svg
     aria-hidden="true"
@@ -22,7 +26,7 @@ const SugarBot = ({ blinking, talking, sleeping }) => (
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
     // Smaller on phones so it hides as little of the page as possible
-    className="block h-auto w-16 [filter:drop-shadow(0_4px_16px_rgba(139,92,246,0.4))] md:w-24"
+    className="block h-auto w-12 [filter:drop-shadow(0_4px_16px_rgba(139,92,246,0.4))] md:w-24"
   >
     {/* Antenna */}
     <line x1="32" y1="6" x2="32" y2="14" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" />
@@ -119,6 +123,8 @@ const TourGuide = () => {
   const [easterEggText, setEasterEggText] = useState(null);
   const [hint, setHint] = useState(false);
   const [overProjects, setOverProjects] = useState(false);
+  const [scrolling, setScrolling] = useState(false);
+  const isMobile = useMediaQuery('(max-width: 767px)');
 
   const [typedTitle, setTypedTitle] = useState('');
   const [typedText,  setTypedText]  = useState('');
@@ -168,13 +174,21 @@ const TourGuide = () => {
       const rect = document.getElementById('works')?.getBoundingClientRect();
       setOverProjects(Boolean(rect) && rect.top < window.innerHeight && rect.bottom > window.innerHeight - CORNER_HEIGHT);
     };
+    let idleTimer = null;
     const onScroll = () => { if (frame === null) frame = requestAnimationFrame(check); };
+    const onPageScroll = () => {
+      onScroll();
+      setScrolling(true);
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(() => setScrolling(false), SCROLL_IDLE_DELAY);
+    };
     check();
-    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('scroll', onPageScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     return () => {
       cancelAnimationFrame(frame);
-      window.removeEventListener('scroll', onScroll);
+      clearTimeout(idleTimer);
+      window.removeEventListener('scroll', onPageScroll);
       window.removeEventListener('resize', onScroll);
     };
   }, []);
@@ -286,8 +300,9 @@ const TourGuide = () => {
   const bubbleVisible = easterEggText || visible;
   const bubbleMode    = easterEggText ? 'easter' : 'tour';
   const isAngry       = bubbleMode === 'easter';
-  // Never cover the projects, unless the visitor is in the middle of the tour they started
-  const hidden = overProjects && !(tourStarted && visible);
+  // Never cover the projects, unless the visitor is in the middle of the tour they started.
+  // On phones, also get out of the way while the page scrolls (but not with a bubble open: the tour scrolls too)
+  const hidden = (overProjects && !(tourStarted && visible)) || (isMobile && scrolling && !bubbleVisible);
 
   return (
     <div

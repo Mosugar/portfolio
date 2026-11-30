@@ -42,6 +42,8 @@
   --text-3: #4a4a6a;
   --border: rgba(255, 255, 255, 0.06);
   --border-accent: rgba(139, 92, 246, 0.2);
+  /* Height of the fixed top bar (py-6 + 34px language switch), which also covers the desktop nav */
+  --nav-height: 82px;
 }
 
 html {
@@ -65,6 +67,12 @@ html {
 :focus-visible {
   outline: 2px solid var(--accent-light);
   outline-offset: 3px;
+}
+
+/* Jumping to a section (nav, #anchors) stops below the fixed bar instead of hiding its label under it */
+section[id],
+footer[id] {
+  scroll-margin-top: var(--nav-height);
 }
 
 /* Skip link: hidden until focused with the keyboard */
