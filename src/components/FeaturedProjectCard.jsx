@@ -10,7 +10,7 @@ const MAX_BADGES = 5;
 // so keyboard users still get a single, clearly labelled tab stop.
 // wide: full-row card (screenshot left, text right on desktop), used when a row would be left half-empty
 const FeaturedProjectCard = ({ project, wide = false }) => {
-  const { t, lang } = useLanguage();
+  const { t, pick } = useLanguage();
   const { cover } = project;
   const extra = project.stack.length - MAX_BADGES;
 
@@ -41,10 +41,10 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
 
       <div className={`flex flex-1 flex-col gap-3 p-6 sm:p-7 ${wide ? 'md:justify-center md:py-10' : ''}`}>
         <p className="m-0 text-[0.65rem] font-semibold tracking-[0.14em] text-[var(--accent-light)] uppercase">
-          {project.type[lang]} · {project.year}
+          {pick(project.type)} · {project.year}
         </p>
         <h3 className="m-0 font-display text-2xl font-bold tracking-[-0.01em] text-[var(--text)]">{project.name}</h3>
-        <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{project.summary[lang]}</p>
+        <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{pick(project.summary)}</p>
 
         <ul className="m-0 mt-1 flex list-none flex-wrap gap-1.5 p-0">
           {project.stack.slice(0, MAX_BADGES).map((s) => (

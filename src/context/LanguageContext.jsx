@@ -4,6 +4,9 @@ import { LanguageContext } from './useLanguage';
 
 const STORAGE_KEY = 'lang';
 
+// Language shown for any text that isn't translated yet
+const FALLBACK_LANG = 'fr';
+
 // The visitor's last choice, if storage is available and holds a known language
 const savedLang = () => {
   try {
@@ -18,6 +21,8 @@ export const LanguageProvider = ({ children }) => {
   const [lang, setLang] = useState(savedLang);
   const languages = Object.keys(translations);
   const t = translations[lang];
+  // Text from the data files ({ fr, en, … }) in the current language, French until it's translated
+  const pick = (field) => field[lang] ?? field[FALLBACK_LANG];
 
   // Keep <html lang> in sync so screen readers and search engines get the right language
   useEffect(() => {
@@ -26,7 +31,7 @@ export const LanguageProvider = ({ children }) => {
   }, [lang]);
 
   return (
-    <LanguageContext.Provider value={{ lang, languages, setLang, t }}>
+    <LanguageContext.Provider value={{ lang, languages, setLang, t, pick }}>
       {children}
     </LanguageContext.Provider>
   );

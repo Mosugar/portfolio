@@ -49,7 +49,7 @@ const NotFound = ({ t }) => (
 );
 
 // Previous / next project, looping around the list
-const ProjectPager = ({ index, t, lang }) => {
+const ProjectPager = ({ index, t, pick }) => {
   const at = (offset) => projects[(index + offset + projects.length) % projects.length];
   const links = [
     { project: at(-1), label: t.project.previous, Icon: ArrowLeft, align: 'items-start text-left' },
@@ -69,7 +69,7 @@ const ProjectPager = ({ index, t, lang }) => {
             {Icon === ArrowRight && <Icon size={13} aria-hidden="true" />}
           </span>
           <span className="font-display text-lg font-bold text-[var(--text)] transition-colors group-hover:text-[var(--accent-light)]">{project.name}</span>
-          <span className="text-xs text-[var(--text-2)]">{project.type[lang]}</span>
+          <span className="text-xs text-[var(--text-2)]">{pick(project.type)}</span>
         </Link>
       ))}
     </nav>
@@ -77,7 +77,7 @@ const ProjectPager = ({ index, t, lang }) => {
 };
 
 const CaseStudyPage = ({ slug }) => {
-  const { t, lang } = useLanguage();
+  const { t, pick } = useLanguage();
   const index = projects.findIndex((p) => p.slug === slug);
   const project = projects[index];
   if (!project) return <NotFound t={t} />;
@@ -96,8 +96,8 @@ const CaseStudyPage = ({ slug }) => {
   return (
     <article className="relative px-[clamp(1.5rem,6vw,6rem)] pt-[clamp(2.5rem,6vw,4rem)] pb-[clamp(5rem,10vw,8rem)]">
       <SEO
-        title={`${project.name} — ${project.type[lang]} | Mohamed Sekkar`}
-        description={project.summary[lang]}
+        title={`${project.name} — ${pick(project.type)} | Mohamed Sekkar`}
+        description={pick(project.summary)}
         image={`${SITE_URL}/images/projets/${project.slug}/og.jpg`}
         url={SITE_URL + projectPath(project.slug)}
         type="article"
@@ -116,21 +116,21 @@ const CaseStudyPage = ({ slug }) => {
         {/* Header */}
         <motion.header variants={{ show: { transition: { staggerChildren: 0.08 } } }} initial="hidden" animate="show" className="mt-8">
           <motion.p variants={fadeUpSmall} className="section-label m-0 mb-3">
-            {project.type[lang]} · {project.year}
+            {pick(project.type)} · {project.year}
           </motion.p>
           <motion.h1 variants={fadeUpSmall} className="m-0 font-display text-[clamp(2.4rem,6vw,4.2rem)] leading-[1.05] font-bold tracking-[-0.03em] text-[var(--text)]">
             {project.name}
           </motion.h1>
           <motion.p variants={fadeUpSmall} className="mt-5 max-w-[720px] text-[1.05rem] leading-[1.7] text-[var(--text-2)]">
-            {project.summary[lang]}
+            {pick(project.summary)}
           </motion.p>
 
           {full && (
             <motion.dl variants={fadeUpSmall} className="mt-8 grid gap-5 sm:grid-cols-[repeat(auto-fit,minmax(220px,1fr))]">
               {[
-                [tp.role, project.role[lang]],
+                [tp.role, pick(project.role)],
                 // Personal and learning projects have no client
-                project.client && [tp.client, project.client[lang]],
+                project.client && [tp.client, pick(project.client)],
               ].filter(Boolean).map(([label, value]) => (
                 <div key={label} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
                   <dt className="text-[0.7rem] font-semibold tracking-[0.12em] text-[var(--text-2)] uppercase">{label}</dt>
@@ -168,25 +168,25 @@ const CaseStudyPage = ({ slug }) => {
 
         {/* Main screenshot */}
         <motion.div variants={fadeUpSmall} initial="hidden" animate="show" className={`mt-12 ${project.cover.kind === 'mobile' ? 'mx-auto max-w-[280px]' : ''}`}>
-          <ProjectShot shot={project.cover} alt={`${project.name} — ${project.cover.label[lang]}`} url={siteUrl} eager />
+          <ProjectShot shot={project.cover} alt={`${project.name} — ${pick(project.cover.label)}`} url={siteUrl} eager />
         </motion.div>
 
         <div className="max-w-[760px] text-[1rem] leading-[1.75] text-[var(--text-2)]">
           {full && (
             <>
               <Section title={tp.context}>
-                <p className="m-0">{project.context[lang]}</p>
+                <p className="m-0">{pick(project.context)}</p>
               </Section>
 
               <Section title={design ? tp.process : tp.built}>
                 <ul className="m-0 list-disc space-y-1.5 pl-5 marker:text-[var(--accent)]">
-                  {project.built[lang].map((item) => <li key={item}>{item}</li>)}
+                  {pick(project.built).map((item) => <li key={item}>{item}</li>)}
                 </ul>
                 {project.quality && (
                   <>
                     <h3 className="mt-7 mb-3 font-display text-base font-semibold text-[var(--text)]">{tp.quality}</h3>
                     <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
-                      {project.quality[lang].map((item) => (
+                      {pick(project.quality).map((item) => (
                         <li key={item} className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-sm">{item}</li>
                       ))}
                     </ul>
@@ -201,8 +201,8 @@ const CaseStudyPage = ({ slug }) => {
               <div className="flex flex-col gap-4">
                 {project.challenges.map((c) => (
                   <div key={c.title.en} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
-                    <h3 className="m-0 font-display text-lg font-semibold text-[var(--text)]">{c.title[lang]}</h3>
-                    <p className="m-0 mt-2 text-[0.95rem]">{c.text[lang]}</p>
+                    <h3 className="m-0 font-display text-lg font-semibold text-[var(--text)]">{pick(c.title)}</h3>
+                    <p className="m-0 mt-2 text-[0.95rem]">{pick(c.text)}</p>
                   </div>
                 ))}
               </div>
@@ -216,8 +216,8 @@ const CaseStudyPage = ({ slug }) => {
             <div className="grid gap-6 md:grid-cols-2">
               {desktopShots.map((shot) => (
                 <figure key={shot.src} className="m-0">
-                  <ProjectShot shot={shot} alt={`${project.name} — ${shot.label[lang]}`} url={siteUrl} />
-                  <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{shot.label[lang]}</figcaption>
+                  <ProjectShot shot={shot} alt={`${project.name} — ${pick(shot.label)}`} url={siteUrl} />
+                  <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{pick(shot.label)}</figcaption>
                 </figure>
               ))}
             </div>
@@ -226,8 +226,8 @@ const CaseStudyPage = ({ slug }) => {
             <div className={`grid grid-cols-2 gap-4 sm:grid-cols-4 ${desktopShots.length > 0 ? 'mt-8' : ''}`}>
               {mobileShots.map((shot) => (
                 <figure key={shot.src} className="m-0">
-                  <ProjectShot shot={shot} alt={`${project.name} — ${shot.label[lang]}`} />
-                  <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{shot.label[lang]}</figcaption>
+                  <ProjectShot shot={shot} alt={`${project.name} — ${pick(shot.label)}`} />
+                  <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{pick(shot.label)}</figcaption>
                 </figure>
               ))}
             </div>
@@ -237,12 +237,12 @@ const CaseStudyPage = ({ slug }) => {
         {full && (
           <div className="max-w-[760px] text-[1rem] leading-[1.75] text-[var(--text-2)]">
             <Section title={tp.result}>
-              <p className="m-0 text-[var(--text)]">{project.result[lang]}</p>
+              <p className="m-0 text-[var(--text)]">{pick(project.result)}</p>
             </Section>
           </div>
         )}
 
-        <ProjectPager index={index} t={t} lang={lang} />
+        <ProjectPager index={index} t={t} pick={pick} />
 
         <Link to="/#works" className="mt-8 inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--text)]">
           <ArrowLeft size={15} aria-hidden="true" /> {tp.back}
