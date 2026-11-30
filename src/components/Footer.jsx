@@ -78,6 +78,7 @@ const Footer = () => {
                   <div className="grid grid-cols-[1fr_1fr] gap-3">
                     <input
                       name="name"
+                      dir="auto"
                       type="text"
                       required
                       placeholder={t.footer.form.name}
@@ -87,17 +88,19 @@ const Footer = () => {
                     />
                     <input
                       name="email"
+                      dir="ltr"
                       type="email"
                       required
                       placeholder={t.footer.form.email}
                       aria-label={t.footer.form.email}
                       autoComplete="email"
-                      className={inputClass}
+                      className={`${inputClass} rtl:text-right`}
                     />
                     <ValidationError field="email" errors={state.errors} className="col-span-full text-[0.78rem] text-[#f87171]" />
                   </div>
                   <textarea
                     name="message"
+                    dir="auto"
                     required
                     rows={4}
                     placeholder={t.footer.form.message}
@@ -114,6 +117,14 @@ const Footer = () => {
                     <Send size={14} aria-hidden="true" />
                     {state.submitting ? t.footer.form.sending : t.footer.form.send}
                   </button>
+
+                  {/* Field errors above come from Formspree (in English); this one is in the visitor's language */}
+                  {state.errors && !state.submitting && (
+                    <p role="alert" className="m-0 flex items-center gap-2 text-[0.82rem] text-[#f87171]">
+                      <AlertCircle size={15} className="shrink-0" aria-hidden="true" />
+                      {t.footer.form.error}
+                    </p>
+                  )}
                 </motion.form>
               )}
             </AnimatePresence>
@@ -141,7 +152,7 @@ const Footer = () => {
                     <div className="text-[0.78rem] text-[var(--text-3)]">{sub}</div>
                   </div>
                   {href.startsWith('http') && <span className="sr-only">({t.a11y.newTab})</span>}
-                  <ArrowUpRight size={14} className="ml-auto text-[var(--text-3)] [transition:color_0.2s,transform_0.2s] group-hover:translate-x-[2px] group-hover:-translate-y-[2px] group-hover:text-[var(--accent-light)]" aria-hidden="true" />
+                  <ArrowUpRight size={14} className="flip-rtl ml-auto text-[var(--text-3)] [transition:color_0.2s,translate_0.2s] group-hover:translate-x-[2px] group-hover:-translate-y-[2px] rtl:group-hover:-translate-x-[2px] group-hover:text-[var(--accent-light)]" aria-hidden="true" />
                 </a>
               ))}
             </motion.div>
@@ -164,7 +175,7 @@ const Footer = () => {
               <MoSugarLogo className="h-5" />
             </a>
             <p className="m-0 text-[0.8rem] text-[var(--text-3)]">
-              © {new Date().getFullYear()} Mohamed Sekkar · {t.footer.copyright}
+              <bdi>© {new Date().getFullYear()} Mohamed Sekkar</bdi> · {t.footer.copyright}
             </p>
           </div>
 

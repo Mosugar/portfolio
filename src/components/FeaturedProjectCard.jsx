@@ -10,7 +10,7 @@ const MAX_BADGES = 5;
 // so keyboard users still get a single, clearly labelled tab stop.
 // wide: full-row card (screenshot left, text right on desktop), used when a row would be left half-empty
 const FeaturedProjectCard = ({ project, wide = false }) => {
-  const { t, lang } = useLanguage();
+  const { t, pick } = useLanguage();
   const { cover } = project;
   const extra = project.stack.length - MAX_BADGES;
 
@@ -41,10 +41,10 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
 
       <div className={`flex flex-1 flex-col gap-3 p-6 sm:p-7 ${wide ? 'md:justify-center md:py-10' : ''}`}>
         <p className="m-0 text-[0.65rem] font-semibold tracking-[0.14em] text-[var(--accent-light)] uppercase">
-          {project.type[lang]} · {project.year}
+          {pick(project.type)} · <bdi>{project.year}</bdi>
         </p>
-        <h3 className="m-0 font-display text-2xl font-bold tracking-[-0.01em] text-[var(--text)]">{project.name}</h3>
-        <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{project.summary[lang]}</p>
+        <h3 className="m-0 font-display text-2xl font-bold tracking-[-0.01em] text-[var(--text)]"><bdi>{project.name}</bdi></h3>
+        <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{pick(project.summary)}</p>
 
         <ul className="m-0 mt-1 flex list-none flex-wrap gap-1.5 p-0">
           {project.stack.slice(0, MAX_BADGES).map((s) => (
@@ -53,7 +53,7 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
             </li>
           ))}
           {extra > 0 && (
-            <li className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[0.7rem] text-[var(--text-2)]">+{extra}</li>
+            <li className="rounded-full border border-[var(--border)] px-2.5 py-0.5 text-[0.7rem] text-[var(--text-2)]"><bdi dir="ltr">+{extra}</bdi></li>
           )}
         </ul>
 
@@ -63,7 +63,7 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
           className={`mt-auto inline-flex w-fit items-center gap-2 rounded-full border border-[var(--border-accent)] px-5 py-2.5 text-sm font-medium text-[var(--accent-light)] no-underline transition-colors after:absolute after:inset-0 after:content-[''] group-hover:border-[rgba(139,92,246,0.55)] group-hover:bg-[rgba(139,92,246,0.12)] group-hover:text-[#c4b5fd] ${wide ? 'md:mt-4' : ''}`}
         >
           {t.works.viewCase}
-          <ArrowRight size={15} aria-hidden="true" className="transition-transform group-hover:translate-x-0.5" />
+          <ArrowRight size={15} aria-hidden="true" className="flip-rtl transition-[translate] group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5" />
         </Link>
       </div>
     </article>

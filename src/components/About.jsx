@@ -94,7 +94,8 @@ const About = () => {
             {/* First screen of the page: the name is its main heading, styled like the old Hero title */}
             <div className="flex flex-col gap-4">
               <h1 className="m-0 font-display text-[clamp(2.75rem,11cqi,5rem)] leading-[1] font-bold tracking-[-0.04em] text-[var(--accent-light)]">
-                Mohamed Sekkar.
+                {/* <bdi>: in Arabic (RTL) the final period would otherwise jump to the start of the name */}
+                <bdi>Mohamed Sekkar.</bdi>
               </h1>
               <h2 className="m-0 font-display text-[clamp(1.25rem,2vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.02em] text-[var(--text)]">
                 {t.about.h2a} <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
@@ -115,7 +116,7 @@ const About = () => {
                 className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text)] no-underline"
               >
                 {t.about.ctaProjects}
-                <ArrowRight size={16} aria-hidden="true" />
+                <ArrowRight size={16} aria-hidden="true" className="flip-rtl" />
               </a>
               <a
                 href="#contact"
@@ -137,7 +138,7 @@ const About = () => {
                   key={label}
                   className="rounded-xl border border-[var(--border)] bg-[var(--surface-2)] p-4"
                 >
-                  <div className="font-display text-[1.75rem] leading-none font-bold text-[var(--accent-light)]">{value}</div>
+                  <div className="font-display text-[1.75rem] leading-none font-bold text-[var(--accent-light)]"><bdi dir="ltr">{value}</bdi></div>
                   <div className="mt-[0.3rem] text-[0.78rem] text-[var(--text-3)]">{label}</div>
                 </div>
               ))}

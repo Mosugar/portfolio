@@ -425,7 +425,7 @@ const TourGuide = () => {
           }
           className="pointer-events-auto block cursor-pointer border-none bg-transparent p-0"
           onClick={handleBotClick}
-          title={sleeping ? 'Click to wake Sugar up' : undefined}
+          title={sleeping ? t.tour.wake : undefined}
         >
           <SugarBot blinking={blinking} talking={talking} sleeping={sleeping} />
         </motion.button>

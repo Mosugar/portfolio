@@ -87,7 +87,7 @@ const Works = () => {
             className="inline-flex items-center gap-2 rounded-full border border-[rgba(139,92,246,0.3)] px-6 py-2.5 text-sm font-medium text-[var(--accent-light)] no-underline transition-colors hover:border-[rgba(139,92,246,0.55)] hover:bg-[rgba(139,92,246,0.12)] hover:text-[#c4b5fd]"
           >
             {t.works.behance}
-            <ArrowUpRight size={15} aria-hidden="true" />
+            <ArrowUpRight size={15} aria-hidden="true" className="flip-rtl" />
           </a>
         </motion.div>
       </motion.div>
