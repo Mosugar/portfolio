@@ -222,7 +222,6 @@ const translations = {
     tour: {
       steps: [
         { title: "Salut, je suis Sugar ! 👋", text: "Le guide de Mohamed. Tu veux une visite guidée ?", isIntro: true },
-        { title: "Accueil", text: "Développeur full-stack, Paris, disponible en alternance. Voilà le pitch." },
         { title: "À propos", text: "25 ans, 3+ ans à construire de vrais produits pour de vrais clients." },
         { title: "Compétences", text: "{tools} outils en 5 domaines — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Parcours", text: "3 formations et 4 expériences, du stage au freelance." },
@@ -468,7 +467,6 @@ const translations = {
     tour: {
       steps: [
         { title: "Hey, I'm Sugar! 👋", text: "Mohamed's little guide. Want me to show you around?", isIntro: true },
-        { title: "Welcome", text: "Full-stack dev, Paris-based, looking for alternance. That's the pitch." },
         { title: "About", text: "25 y/o, 3+ years building real products for real clients." },
         { title: "Skills", text: "{tools} tools across 5 areas — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Career", text: "3 programs and 4 roles, from internship to freelance." },
