@@ -6,14 +6,10 @@ import { projectCount } from '../data/stats';
 import { useLanguage } from '../context/useLanguage';
 import FeaturedProjectCard from './FeaturedProjectCard';
 import OtherProjects from './OtherProjects';
+import { fadeUp } from '../lib/motion';
 
 const featured = projects.filter((p) => p.featured);
 const others = projects.filter((p) => !p.featured);
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 32 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } },
-};
 
 const Works = () => {
   const { t } = useLanguage();

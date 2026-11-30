@@ -4,11 +4,7 @@ import { Linkedin, Mail, MapPin } from 'lucide-react';
 import GithubIcon from './GithubIcon';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 32 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } },
-};
+import { fadeUp } from '../lib/motion';
 
 const About = () => {
   const { t } = useLanguage();

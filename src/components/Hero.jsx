@@ -5,6 +5,7 @@ import { useLanguage } from '../context/useLanguage';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import { scrollToId } from '../router/navigation';
 import MoSugarLogo from './MoSugarLogo';
+import { fadeUpSmall } from '../lib/motion';
 
 // matter-js physics — desktop only, so only fetched when it's actually shown
 const FolderFloat = lazy(() => import('./FolderFloat'));
@@ -12,11 +13,6 @@ const FolderFloat = lazy(() => import('./FolderFloat'));
 const stagger = {
   hidden: {},
   show: { transition: { staggerChildren: 0.1 } },
-};
-
-const item = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
 };
 
 const Hero = () => {
@@ -67,7 +63,7 @@ const Hero = () => {
         {/* Badge — mobile only, sits in content flow */}
         {isMobile && (
           <motion.div
-            variants={item}
+            variants={fadeUpSmall}
             className="mb-5 inline-flex items-center gap-2 rounded-full border border-[rgba(34,197,94,0.3)] bg-[rgba(34,197,94,0.07)] px-[0.85rem] py-[0.35rem]"
           >
             <span className="inline-block size-[6px] animate-status-pulse rounded-full bg-[#22c55e] shadow-[0_0_6px_#22c55e]" />
@@ -76,13 +72,13 @@ const Hero = () => {
         )}
 
         {/* Label */}
-        <motion.p variants={item} className="section-label mb-6">
+        <motion.p variants={fadeUpSmall} className="section-label mb-6">
           {t.hero.label}
         </motion.p>
 
         {/* Name */}
         <motion.h1
-          variants={item}
+          variants={fadeUpSmall}
           className="m-0 mb-8 font-display text-[clamp(3.5rem,10vw,9rem)] leading-[0.95] font-bold tracking-[-0.03em] text-[var(--text)]"
         >
           <span className="text-[var(--accent-light)]">Mohamed</span><br />
@@ -95,7 +91,7 @@ const Hero = () => {
         </p>
 
         {/* CTAs */}
-        <motion.div variants={item} className="flex flex-wrap gap-4">
+        <motion.div variants={fadeUpSmall} className="flex flex-wrap gap-4">
           <a
             href="#works"
             onClick={e => { e.preventDefault(); scrollToId('works'); }}

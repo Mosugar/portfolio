@@ -5,6 +5,7 @@ import GithubIcon from './GithubIcon';
 import MoSugarLogo from './MoSugarLogo';
 import { useForm, ValidationError } from '@formspree/react';
 import { useLanguage } from '../context/useLanguage';
+import { fadeUp } from '../lib/motion';
 
 const inputClass =
   'w-full rounded-[10px] border border-[var(--border)] bg-[var(--surface-2)] px-4 py-3 text-[0.88rem] text-[var(--text)] outline-none [transition:border-color_0.2s] focus:border-[var(--border-accent)]';
@@ -16,11 +17,6 @@ const BUILT_WITH = [
   { name: 'Tailwind CSS',  className: 'text-[#38bdf8] bg-[#38bdf812] border-[#38bdf828]' },
   { name: 'Formspree',     className: 'text-[#f97316] bg-[#f9731612] border-[#f9731628]' },
 ];
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 32 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] } },
-};
 
 const Footer = () => {
   const { t } = useLanguage();
