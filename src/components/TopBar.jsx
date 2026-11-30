@@ -42,10 +42,10 @@ const TopBar = () => {
         <MoSugarLogo />
       </a>
 
-      {/* max-md:mr: leaves room for the fixed menu button in the corner on phones */}
+      {/* max-md:me: leaves room for the fixed menu button in the corner on phones */}
       <div
         inert={switchHidden}
-        className={`[transition:opacity_0.3s] max-md:mr-12 ${switchHidden ? 'pointer-events-none opacity-0' : ''}`}
+        className={`[transition:opacity_0.3s] max-md:me-12 ${switchHidden ? 'pointer-events-none opacity-0' : ''}`}
       >
         <LanguageSwitch />
       </div>

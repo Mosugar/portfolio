@@ -52,8 +52,8 @@ const NotFound = ({ t }) => (
 const ProjectPager = ({ index, t, pick }) => {
   const at = (offset) => projects[(index + offset + projects.length) % projects.length];
   const links = [
-    { project: at(-1), label: t.project.previous, Icon: ArrowLeft, align: 'items-start text-left' },
-    { project: at(1), label: t.project.next, Icon: ArrowRight, align: 'items-end text-right' },
+    { project: at(-1), label: t.project.previous, Icon: ArrowLeft, align: 'items-start text-start' },
+    { project: at(1), label: t.project.next, Icon: ArrowRight, align: 'items-end text-end' },
   ];
   return (
     <nav aria-label={`${t.project.previous} / ${t.project.next}`} className="mt-20 grid gap-4 border-t border-[var(--border)] pt-10 sm:grid-cols-2">
@@ -179,7 +179,7 @@ const CaseStudyPage = ({ slug }) => {
               </Section>
 
               <Section title={design ? tp.process : tp.built}>
-                <ul className="m-0 list-disc space-y-1.5 pl-5 marker:text-[var(--accent)]">
+                <ul className="m-0 list-disc space-y-1.5 ps-5 marker:text-[var(--accent)]">
                   {pick(project.built).map((item) => <li key={item}>{item}</li>)}
                 </ul>
                 {project.quality && (

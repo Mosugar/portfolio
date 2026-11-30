@@ -82,12 +82,12 @@ const BottomNavigation = () => {
           aria-label={menuOpen ? t.a11y.closeMenu : t.a11y.openMenu}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
-          className="fixed top-[1.1rem] right-5 z-[200] flex size-[42px] cursor-pointer flex-col items-center justify-center gap-[5px] rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(17,17,24,0.9)] p-0 shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-[16px]"
+          className="fixed top-[1.1rem] end-5 z-[200] flex size-[42px] cursor-pointer flex-col items-center justify-center gap-[5px] rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(17,17,24,0.9)] p-0 shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-[16px]"
         >
           <motion.span aria-hidden="true" animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }}
             className="block h-[2px] w-[18px] rounded-[2px] bg-[#f4f4f8]" />
           <motion.span aria-hidden="true" animate={menuOpen ? { opacity: 0, scaleX: 0 } : { opacity: 1, scaleX: 1 }} transition={{ duration: 0.2 }}
-            className="mr-1 block h-[2px] w-[14px] self-end rounded-[2px] bg-[#8888a8]" />
+            className="me-1 block h-[2px] w-[14px] self-end rounded-[2px] bg-[#8888a8]" />
           <motion.span aria-hidden="true" animate={menuOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }}
             className="block h-[2px] w-[18px] rounded-[2px] bg-[#f4f4f8]" />
         </motion.button>
@@ -144,14 +144,14 @@ const BottomNavigation = () => {
   return (
     <AnimatePresence>
       {scrolled && (
-        // No -translate-x-1/2: framer's y animation owns `transform`, so the nav has always rendered from left: 50%
+        // No -translate-x-1/2: framer's y animation owns `transform`, so the nav renders from left: 50% (right: 50% in RTL, mirrored)
         <motion.nav
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           aria-label={t.a11y.mainNav}
-          className="fixed top-5 left-1/2 z-[100] flex items-center gap-[2px] rounded-[14px] border border-[rgba(255,255,255,0.07)] bg-[rgba(17,17,24,0.85)] p-[5px] shadow-[0_8px_32px_rgba(0,0,0,0.4)] backdrop-blur-[20px]"
+          className="fixed top-5 left-1/2 z-[100] rtl:right-1/2 rtl:left-auto flex items-center gap-[2px] rounded-[14px] border border-[rgba(255,255,255,0.07)] bg-[rgba(17,17,24,0.85)] p-[5px] shadow-[0_8px_32px_rgba(0,0,0,0.4)] backdrop-blur-[20px]"
         >
           {NAV_ITEMS.map(item => {
             const isActive = activeSection === item.id;

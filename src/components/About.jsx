@@ -55,7 +55,7 @@ const About = () => {
                   className="h-full w-full object-cover object-top"
                 />
               </div>
-              <AvailabilityBadge className="absolute bottom-3 left-3" />
+              <AvailabilityBadge className="absolute start-3 bottom-3" />
             </div>
 
             {/* Meta info */}
