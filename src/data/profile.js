@@ -2,7 +2,7 @@
 import { Linkedin, Mail } from 'lucide-react';
 import GithubIcon from '../components/GithubIcon';
 
-export const EMAIL = 'mohamedsekkar1110@gmail.com';
+export const EMAIL = 'contact@mohamedsekkar.com';
 
 // Resized by Cloudinary (900 px, WebP/AVIF when supported): sharp on retina at 340 px wide, ~40 KB instead of ~1 MB
 // CV served from public/, saved under a readable name when downloaded
