@@ -1,9 +1,11 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { MapPin } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
 import { AVATAR_URL, socialLinks } from '../data/profile';
+import { scrollToId } from '../router/navigation';
+import AvailabilityBadge from './AvailabilityBadge';
 import { fadeUp } from '../lib/motion';
 
 const About = () => {
@@ -15,7 +17,7 @@ const About = () => {
     <section
       id="about"
       ref={ref}
-      className="relative overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] py-[clamp(5rem,10vw,9rem)]"
+      className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] pt-24 pb-16"
     >
       {/* SVG dot-grid background */}
       <svg aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 h-full w-full opacity-[0.18]">
@@ -30,7 +32,8 @@ const About = () => {
         variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
         initial="hidden"
         animate={inView ? 'show' : 'hidden'}
-        className="relative z-[1] mx-auto max-w-[1100px]"
+        // w-full: in the centered flex column, mx-auto would otherwise shrink it and collapse the two columns
+        className="relative z-[1] mx-auto w-full max-w-[1100px]"
       >
         {/* Label */}
         <motion.p variants={fadeUp} className="section-label mb-4">
@@ -48,11 +51,11 @@ const About = () => {
                   alt="Mohamed Sekkar"
                   width={900}
                   height={892}
-                  loading="lazy"
-                  decoding="async"
+                  fetchPriority="high"
                   className="h-full w-full object-cover object-top"
                 />
               </div>
+              <AvailabilityBadge className="absolute bottom-3 left-3" />
             </div>
 
             {/* Meta info */}
@@ -86,16 +89,41 @@ const About = () => {
           </motion.div>
 
           {/* Right: text */}
-          <motion.div variants={fadeUp} className="flex flex-col gap-8">
-            <h2 className="m-0 font-display text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-bold tracking-[-0.02em] text-[var(--text)]">
-              {t.about.h2a}<br />
-              <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
-            </h2>
+          {/* @container: the name is sized from this column's width (cqi), so it stays on one line on desktop */}
+          <motion.div variants={fadeUp} className="@container flex flex-col gap-6">
+            {/* First screen of the page: the name is its main heading, styled like the old Hero title */}
+            <div className="flex flex-col gap-4">
+              <h1 className="m-0 font-display text-[clamp(2.75rem,11cqi,5rem)] leading-[1] font-bold tracking-[-0.04em] text-[var(--accent-light)]">
+                Mohamed Sekkar.
+              </h1>
+              <h2 className="m-0 font-display text-[clamp(1.25rem,2vw,1.75rem)] leading-[1.2] font-bold tracking-[-0.02em] text-[var(--text)]">
+                {t.about.h2a} <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
+              </h2>
+            </div>
 
-            <div className="flex flex-col gap-4 text-[1rem] leading-[1.75] text-[var(--text-2)]">
+            <div className="flex flex-col gap-3 text-[0.95rem] leading-[1.65] text-[var(--text-2)]">
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p2 }} />
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p3 }} />
+            </div>
+
+            {/* CTAs */}
+            <div className="flex flex-wrap items-center gap-2">
+              <a
+                href="#works"
+                onClick={e => { e.preventDefault(); scrollToId('works'); }}
+                className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text)] no-underline"
+              >
+                {t.about.ctaProjects}
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+              <a
+                href="#contact"
+                onClick={e => { e.preventDefault(); scrollToId('contact'); }}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border)] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text-2)] no-underline [transition:all_0.2s] hover:border-[var(--border-accent)] hover:text-[var(--text)]"
+              >
+                {t.about.ctaContact}
+              </a>
             </div>
 
             {/* Stats */}

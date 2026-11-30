@@ -1,6 +1,8 @@
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
-import Hero from './components/Hero.jsx';
+// Hero replaced by About as the first screen, kept in case it comes back
+// import Hero from './components/Hero.jsx';
+import TopBar from './components/TopBar.jsx';
 import GlobalBackground from './components/Layout.jsx';
 import Navigation from './components/CyberpunkNavigation.jsx';
 import About from './components/About.jsx';
@@ -57,7 +59,8 @@ function App() {
               </Suspense>
             ) : (
               <>
-                <Hero />
+                {/* <Hero /> */}
+                <TopBar />
                 <About />
                 <Suspense fallback={<div className="min-h-screen" aria-hidden="true" />}>
                   <Skills />

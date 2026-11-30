@@ -5,8 +5,8 @@ import { navigate } from '../router/navigation';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 
 const NAV_ITEMS = [
+  // The About section opens the page, so "home" (back to top) also covers it
   { id: 'home',       key: 'home' },
-  { id: 'about',      key: 'about' },
   { id: 'skills',     key: 'skills' },
   { id: 'experience', key: 'experience' },
   { id: 'resume',     key: 'resume' },

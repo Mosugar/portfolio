@@ -32,7 +32,7 @@ const translations = {
     },
 
     about: {
-      label: 'À propos',
+      label: 'Développeur Full-Stack · Paris',
       h2a: 'Je crée des choses',
       h2b: 'que les gens adorent.',
       age: '25 ans',
@@ -43,6 +43,9 @@ const translations = {
       stat1: 'Ans de code',
       stat2: 'Projets réalisés',
       stat3: 'Secteurs couverts',
+      availability: 'Disponible en alternance · 12 mois',
+      ctaProjects: 'Voir les projets',
+      ctaContact: 'Me contacter',
       folderLabel: 'Notes de Sugar 🍬',
       folderItems: [
         'Dispo dès 2026 🗓',
@@ -222,7 +225,6 @@ const translations = {
     tour: {
       steps: [
         { title: "Salut, je suis Sugar ! 👋", text: "Le guide de Mohamed. Tu veux une visite guidée ?", isIntro: true },
-        { title: "Accueil", text: "Développeur full-stack, Paris, disponible en alternance. Voilà le pitch." },
         { title: "À propos", text: "25 ans, 3+ ans à construire de vrais produits pour de vrais clients." },
         { title: "Compétences", text: "{tools} outils en 5 domaines — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Parcours", text: "3 formations et 4 expériences, du stage au freelance." },
@@ -278,7 +280,7 @@ const translations = {
     },
 
     about: {
-      label: 'About me',
+      label: 'Full-Stack Developer · Paris',
       h2a: 'Building things',
       h2b: 'people love to use.',
       age: '25 years old',
@@ -289,6 +291,9 @@ const translations = {
       stat1: 'Years coding',
       stat2: 'Projects built',
       stat3: 'Sectors served',
+      availability: 'Available for work-study · 12 months',
+      ctaProjects: 'View projects',
+      ctaContact: 'Get in touch',
       folderLabel: "Sugar's notes 🍬",
       folderItems: [
         'Available 2026 🗓',
@@ -468,7 +473,6 @@ const translations = {
     tour: {
       steps: [
         { title: "Hey, I'm Sugar! 👋", text: "Mohamed's little guide. Want me to show you around?", isIntro: true },
-        { title: "Welcome", text: "Full-stack dev, Paris-based, looking for alternance. That's the pitch." },
         { title: "About", text: "25 y/o, 3+ years building real products for real clients." },
         { title: "Skills", text: "{tools} tools across 5 areas — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Career", text: "3 programs and 4 roles, from internship to freelance." },

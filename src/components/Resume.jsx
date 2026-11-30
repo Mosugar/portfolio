@@ -3,9 +3,7 @@ import { motion, useInView } from 'framer-motion';
 import { FileDown } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import ProfileCard from './ProfileCard';
-import { AVATAR_URL } from '../data/profile';
-
-const RESUME_URL = '/mohamed-sekkar-cv-resume.pdf';
+import { AVATAR_URL, RESUME_FILENAME, RESUME_URL } from '../data/profile';
 
 const Resume = () => {
   const { t } = useLanguage();
@@ -50,7 +48,7 @@ const Resume = () => {
           <div className="flex flex-col gap-3">
             <a
               href={RESUME_URL}
-              download="Mohamed-Sekkar-CV.pdf"
+              download={RESUME_FILENAME}
               className="btn-electric inline-flex w-fit items-center gap-2 rounded-[10px] px-7 py-[0.8rem] text-[0.9rem] font-semibold text-[var(--text)] no-underline"
             >
               <FileDown size={15} aria-hidden="true" />

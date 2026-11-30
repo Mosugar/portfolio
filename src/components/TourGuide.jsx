@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, toolCount } from '../data/stats';
 
-const TOUR_SECTIONS = [null, 'home', 'about', 'skills', 'experience', 'resume', 'works', 'contact'];
+const TOUR_SECTIONS = [null, 'about', 'skills', 'experience', 'resume', 'works', 'contact'];
 
 // One small invitation next to Sugar on the first visit only, then never again
 const HINT_KEY = 'sugar-hint-seen';
