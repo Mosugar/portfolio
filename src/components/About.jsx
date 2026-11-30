@@ -15,7 +15,7 @@ const About = () => {
     <section
       id="about"
       ref={ref}
-      className="relative overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] py-[clamp(5rem,10vw,9rem)]"
+      className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] py-[clamp(6rem,10vw,9rem)]"
     >
       {/* SVG dot-grid background */}
       <svg aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 h-full w-full opacity-[0.18]">
@@ -48,8 +48,7 @@ const About = () => {
                   alt="Mohamed Sekkar"
                   width={900}
                   height={892}
-                  loading="lazy"
-                  decoding="async"
+                  fetchPriority="high"
                   className="h-full w-full object-cover object-top"
                 />
               </div>
@@ -87,10 +86,11 @@ const About = () => {
 
           {/* Right: text */}
           <motion.div variants={fadeUp} className="flex flex-col gap-8">
-            <h2 className="m-0 font-display text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-bold tracking-[-0.02em] text-[var(--text)]">
+            {/* First screen of the page, so its title is the page's main heading */}
+            <h1 className="m-0 font-display text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-bold tracking-[-0.02em] text-[var(--text)]">
               {t.about.h2a}<br />
               <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
-            </h2>
+            </h1>
 
             <div className="flex flex-col gap-4 text-[1rem] leading-[1.75] text-[var(--text-2)]">
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
