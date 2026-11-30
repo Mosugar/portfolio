@@ -4,8 +4,8 @@ import translations from './translations';
 // Language shown for any text that isn't translated yet, and the one at the bare URL
 export const FALLBACK_LANG = 'fr';
 
-// Arabic is being translated: offered in development only until every text has been reviewed
-const SHOW_ARABIC = import.meta.env.DEV;
+// Arabic is being reviewed: offered in development and on Vercel previews (see vite.config.js), not in production yet
+const SHOW_ARABIC = import.meta.env.DEV || import.meta.env.VITE_SHOW_ARABIC === 'true';
 export const LANGUAGES = Object.keys(translations).filter((l) => l !== 'ar' || SHOW_ARABIC);
 
 export const RTL_LANGUAGES = new Set(['ar']);
