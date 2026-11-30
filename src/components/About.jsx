@@ -88,12 +88,17 @@ const About = () => {
           </motion.div>
 
           {/* Right: text */}
-          <motion.div variants={fadeUp} className="flex flex-col gap-8">
-            {/* First screen of the page, so its title is the page's main heading */}
-            <h1 className="m-0 font-display text-[clamp(2rem,4vw,3rem)] leading-[1.1] font-bold tracking-[-0.02em] text-[var(--text)]">
-              {t.about.h2a}<br />
-              <span className="text-[var(--accent-light)]">{t.about.h2b}</span>
-            </h1>
+          {/* @container: the name is sized from this column's width (cqi), so "Mohamed" always fits on one line */}
+          <motion.div variants={fadeUp} className="@container flex flex-col gap-8">
+            {/* First screen of the page: the name is its main heading, styled like the old Hero title */}
+            <div className="flex flex-col gap-4">
+              <h1 className="m-0 font-display text-[clamp(2.75rem,19cqi,6rem)] leading-[0.95] font-bold tracking-[-0.03em] text-[var(--accent-light)]">
+                Mohamed<br />Sekkar.
+              </h1>
+              <h2 className="m-0 font-display text-[clamp(1.35rem,6cqi,1.9rem)] leading-[1.2] font-bold tracking-[-0.02em] text-[var(--text)]">
+                {t.about.h2a} {t.about.h2b}
+              </h2>
+            </div>
 
             <div className="flex flex-col gap-4 text-[1rem] leading-[1.75] text-[var(--text-2)]">
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
