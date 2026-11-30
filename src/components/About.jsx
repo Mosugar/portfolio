@@ -1,9 +1,10 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { MapPin } from 'lucide-react';
+import { ArrowRight, FileDown, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
-import { AVATAR_URL, socialLinks } from '../data/profile';
+import { AVATAR_URL, RESUME_FILENAME, RESUME_URL, socialLinks } from '../data/profile';
+import { scrollToId } from '../router/navigation';
 import { fadeUp } from '../lib/motion';
 
 const About = () => {
@@ -96,6 +97,33 @@ const About = () => {
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p1 }} />
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p2 }} />
               <p className="m-0" dangerouslySetInnerHTML={{ __html: t.about.p3 }} />
+            </div>
+
+            {/* CTAs */}
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href="#works"
+                onClick={e => { e.preventDefault(); scrollToId('works'); }}
+                className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-6 py-3 text-[0.9rem] font-semibold text-[var(--text)] no-underline"
+              >
+                {t.about.ctaProjects}
+                <ArrowRight size={16} aria-hidden="true" />
+              </a>
+              <a
+                href={RESUME_URL}
+                download={RESUME_FILENAME}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border-accent)] px-6 py-3 text-[0.9rem] font-semibold text-[var(--accent-light)] no-underline [transition:all_0.2s] hover:border-[rgba(139,92,246,0.55)] hover:bg-[rgba(139,92,246,0.12)]"
+              >
+                <FileDown size={15} aria-hidden="true" />
+                {t.about.ctaResume}
+              </a>
+              <a
+                href="#contact"
+                onClick={e => { e.preventDefault(); scrollToId('contact'); }}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border)] px-6 py-3 text-[0.9rem] font-semibold text-[var(--text-2)] no-underline [transition:all_0.2s] hover:border-[var(--border-accent)] hover:text-[var(--text)]"
+              >
+                {t.about.ctaContact}
+              </a>
             </div>
 
             {/* Stats */}

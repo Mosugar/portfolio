@@ -43,6 +43,9 @@ const translations = {
       stat1: 'Ans de code',
       stat2: 'Projets réalisés',
       stat3: 'Secteurs couverts',
+      ctaProjects: 'Voir les projets',
+      ctaResume: 'Télécharger mon CV',
+      ctaContact: 'Me contacter',
       folderLabel: 'Notes de Sugar 🍬',
       folderItems: [
         'Dispo dès 2026 🗓',
@@ -288,6 +291,9 @@ const translations = {
       stat1: 'Years coding',
       stat2: 'Projects built',
       stat3: 'Sectors served',
+      ctaProjects: 'View projects',
+      ctaResume: 'Download my CV',
+      ctaContact: 'Get in touch',
       folderLabel: "Sugar's notes 🍬",
       folderItems: [
         'Available 2026 🗓',
