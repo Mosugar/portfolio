@@ -22,7 +22,9 @@ const BottomNavigation = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
       setScrolled(window.scrollY > 60);
       let current = 'home';
       for (const item of NAV_ITEMS) {
@@ -34,8 +36,13 @@ const BottomNavigation = () => {
       }
       setActiveSection(current);
     };
+    // Scroll can fire several times per frame: measure the sections at most once per frame
+    const handleScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      cancelAnimationFrame(frame);
+    };
   }, []);
 
   useEffect(() => {
