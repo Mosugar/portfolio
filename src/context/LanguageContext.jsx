@@ -16,7 +16,7 @@ const savedLang = () => {
 
 export const LanguageProvider = ({ children }) => {
   const [lang, setLang] = useState(savedLang);
-  const toggle = () => setLang(l => (l === 'fr' ? 'en' : 'fr'));
+  const languages = Object.keys(translations);
   const t = translations[lang];
 
   // Keep <html lang> in sync so screen readers and search engines get the right language
@@ -26,7 +26,7 @@ export const LanguageProvider = ({ children }) => {
   }, [lang]);
 
   return (
-    <LanguageContext.Provider value={{ lang, toggle, t }}>
+    <LanguageContext.Provider value={{ lang, languages, setLang, t }}>
       {children}
     </LanguageContext.Provider>
   );

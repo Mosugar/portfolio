@@ -2,13 +2,12 @@ import { useEffect, useState } from 'react';
 import { useLanguage } from '../context/useLanguage';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import MoSugarLogo from './MoSugarLogo';
-
-const LANGS = ['fr', 'en'];
+import LanguageSwitch from './LanguageSwitch';
 
 // Fixed bar over the home page: logo (back to top) on the left, FR/EN switch on the right.
 // On desktop the switch steps aside once the scrolled nav (which has its own) shows up
 const TopBar = () => {
-  const { lang, toggle, t } = useLanguage();
+  const { t } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [navShown, setNavShown] = useState(false);
   const isDesktop = useMediaQuery('(min-width: 768px)');
@@ -44,27 +43,12 @@ const TopBar = () => {
       </a>
 
       {/* max-md:mr: leaves room for the fixed menu button in the corner on phones */}
-      <button
-        type="button"
-        onClick={toggle}
-        aria-label={t.a11y.switchLang}
-        tabIndex={switchHidden ? -1 : undefined}
-        aria-hidden={switchHidden || undefined}
-        className={`flex cursor-pointer items-center gap-0.5 rounded-[10px] border border-[rgba(139,92,246,0.2)] bg-[rgba(17,17,24,0.6)] p-[3px] text-[0.7rem] font-semibold tracking-[0.06em] [transition:opacity_0.3s] max-md:mr-12 ${
-          switchHidden ? 'pointer-events-none opacity-0' : ''
-        }`}
+      <div
+        inert={switchHidden}
+        className={`[transition:opacity_0.3s] max-md:mr-12 ${switchHidden ? 'pointer-events-none opacity-0' : ''}`}
       >
-        {LANGS.map((l) => (
-          <span
-            key={l}
-            className={`rounded-[7px] px-2 py-1 uppercase [transition:background-color_0.2s,color_0.2s] ${
-              l === lang ? 'bg-[rgba(139,92,246,0.22)] text-[#f4f4f8]' : 'text-[var(--text-2)]'
-            }`}
-          >
-            {l}
-          </span>
-        ))}
-      </button>
+        <LanguageSwitch />
+      </div>
     </div>
   );
 };

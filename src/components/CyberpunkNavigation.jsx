@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
 import { navigate } from '../router/navigation';
 import { useMediaQuery } from '../hooks/useMediaQuery';
+import LanguageSwitch from './LanguageSwitch';
 
 const NAV_ITEMS = [
   // The About section opens the page, so "home" (back to top) also covers it
@@ -15,7 +16,7 @@ const NAV_ITEMS = [
 ];
 
 const BottomNavigation = () => {
-  const { lang, toggle, t } = useLanguage();
+  const { t } = useLanguage();
   const [activeSection, setActiveSection] = useState('home');
   const [scrolled, setScrolled] = useState(false);
   const isMobile = useMediaQuery('(max-width: 767px)');
@@ -123,18 +124,16 @@ const BottomNavigation = () => {
                 );
               })}
 
-              {/* Language toggle */}
-              <motion.button
+              {/* Language switch */}
+              <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ delay: NAV_ITEMS.length * 0.05 + 0.1 }}
-                onClick={toggle}
-                aria-label={t.a11y.switchLang}
-                className="mt-6 cursor-pointer rounded-[10px] border border-[rgba(139,92,246,0.25)] bg-[rgba(139,92,246,0.12)] px-6 py-[0.6rem] text-[0.85rem] font-semibold tracking-[0.08em] text-[#a78bfa]"
+                className="mt-6"
               >
-                {lang === 'fr' ? 'EN' : 'FR'}
-              </motion.button>
+                <LanguageSwitch large />
+              </motion.div>
             </motion.nav>
           )}
         </AnimatePresence>
@@ -179,13 +178,7 @@ const BottomNavigation = () => {
 
           <div aria-hidden="true" className="mx-1 h-5 w-px bg-[rgba(255,255,255,0.08)]" />
 
-          <button
-            onClick={toggle}
-            aria-label={t.a11y.switchLang}
-            className="relative cursor-pointer rounded-[10px] border border-[rgba(139,92,246,0.2)] bg-[rgba(139,92,246,0.1)] px-3 py-[0.45rem] text-[0.72rem] font-semibold tracking-[0.05em] text-[#a78bfa] [transition:all_0.2s] hover:bg-[rgba(139,92,246,0.2)]"
-          >
-            {lang === 'fr' ? 'EN' : 'FR'}
-          </button>
+          <LanguageSwitch />
         </motion.nav>
       )}
     </AnimatePresence>

@@ -13,7 +13,7 @@ const translations = {
     a11y: {
       skipToContent: 'Aller au contenu principal',
       mainNav: 'Navigation principale',
-      switchLang: 'Passer le site en anglais',
+      language: 'Langue du site',
       openMenu: 'Ouvrir le menu',
       closeMenu: 'Fermer le menu',
       backToTop: 'Retour en haut de page',
@@ -261,7 +261,7 @@ const translations = {
     a11y: {
       skipToContent: 'Skip to main content',
       mainNav: 'Main navigation',
-      switchLang: 'Switch the site to French',
+      language: 'Site language',
       openMenu: 'Open menu',
       closeMenu: 'Close menu',
       backToTop: 'Back to top',
