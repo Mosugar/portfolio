@@ -29,8 +29,6 @@ function App() {
   const slug = projectSlugFrom(usePathname());
 
   useEffect(() => {
-    document.body.style.backgroundColor = '#09090f';
-    document.documentElement.style.backgroundColor = '#09090f';
     requestAnimationFrame(() => setVisible(true));
     // Sections load lazily, so the browser can't jump to a shared /#works or /#contact link on its own
     if (window.location.hash) scrollToId(window.location.hash.slice(1), 'instant');
