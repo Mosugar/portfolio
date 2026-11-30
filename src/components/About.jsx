@@ -101,12 +101,12 @@ const About = () => {
             />
 
             {/* CTAs (+ availability badge on phones, where the top bar has no room for it) */}
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2">
               <div className="basis-full md:hidden"><AvailabilityBadge /></div>
               <a
                 href="#works"
                 onClick={e => { e.preventDefault(); scrollToId('works'); }}
-                className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-6 py-3 text-[0.9rem] font-semibold text-[var(--text)] no-underline"
+                className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text)] no-underline"
               >
                 {t.about.ctaProjects}
                 <ArrowRight size={16} aria-hidden="true" />
@@ -114,7 +114,7 @@ const About = () => {
               <a
                 href={RESUME_URL}
                 download={RESUME_FILENAME}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border-accent)] px-6 py-3 text-[0.9rem] font-semibold text-[var(--accent-light)] no-underline [transition:all_0.2s] hover:border-[rgba(139,92,246,0.55)] hover:bg-[rgba(139,92,246,0.12)]"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border-accent)] px-5 py-3 text-[0.875rem] font-semibold text-[var(--accent-light)] no-underline [transition:all_0.2s] hover:border-[rgba(139,92,246,0.55)] hover:bg-[rgba(139,92,246,0.12)]"
               >
                 <FileDown size={15} aria-hidden="true" />
                 {t.about.ctaResume}
@@ -122,7 +122,7 @@ const About = () => {
               <a
                 href="#contact"
                 onClick={e => { e.preventDefault(); scrollToId('contact'); }}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border)] px-6 py-3 text-[0.9rem] font-semibold text-[var(--text-2)] no-underline [transition:all_0.2s] hover:border-[var(--border-accent)] hover:text-[var(--text)]"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border)] px-5 py-3 text-[0.875rem] font-semibold text-[var(--text-2)] no-underline [transition:all_0.2s] hover:border-[var(--border-accent)] hover:text-[var(--text)]"
               >
                 {t.about.ctaContact}
               </a>
