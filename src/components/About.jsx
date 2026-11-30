@@ -100,9 +100,9 @@ const About = () => {
               dangerouslySetInnerHTML={{ __html: t.about.intro }}
             />
 
-            {/* CTAs (+ availability badge on phones, where the top bar has no room for it) */}
+            {/* Availability badge + CTAs */}
             <div className="flex flex-wrap items-center gap-2">
-              <div className="basis-full md:hidden"><AvailabilityBadge /></div>
+              <div className="basis-full"><AvailabilityBadge /></div>
               <a
                 href="#works"
                 onClick={e => { e.preventDefault(); scrollToId('works'); }}

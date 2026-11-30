@@ -1,13 +1,10 @@
-import { motion } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
-import { useMediaQuery } from '../hooks/useMediaQuery';
 import MoSugarLogo from './MoSugarLogo';
-import AvailabilityBadge from './AvailabilityBadge';
 
-// Fixed bar over the home page: logo (back to top) on the left, availability badge on the right
+// Fixed logo over the home page, back to top on click.
+// Nothing on the right: the menu button (phones) and the scrolled nav (desktop) take that corner
 const TopBar = () => {
   const { t } = useLanguage();
-  const isMobile = useMediaQuery('(max-width: 767px)');
 
   return (
     <div className="fixed top-0 right-0 left-0 z-50 flex items-center justify-between px-[clamp(1.5rem,6vw,6rem)] py-6">
@@ -19,16 +16,6 @@ const TopBar = () => {
       >
         <MoSugarLogo />
       </a>
-      {/* On phones the menu button takes this corner: the badge sits next to the About CTAs instead */}
-      {!isMobile && (
-        <motion.div
-          initial={{ opacity: 0, x: 16 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ delay: 0.8, duration: 0.5 }}
-        >
-          <AvailabilityBadge />
-        </motion.div>
-      )}
     </div>
   );
 };
