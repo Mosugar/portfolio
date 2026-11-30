@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { useMediaQuery } from '../hooks/useMediaQuery';
+import { scrollToId } from '../router/navigation';
 
 // matter-js physics — desktop only, so only fetched when it's actually shown
 const FolderFloat = lazy(() => import('./FolderFloat'));
@@ -110,7 +111,7 @@ const Hero = () => {
         <motion.div variants={item} className="flex flex-wrap gap-4">
           <a
             href="#works"
-            onClick={e => { e.preventDefault(); document.getElementById('works')?.scrollIntoView({ behavior: 'smooth' }); }}
+            onClick={e => { e.preventDefault(); scrollToId('works'); }}
             className="btn-electric inline-flex cursor-pointer items-center gap-2 rounded-[10px] px-7 py-3 text-[0.9rem] font-semibold text-[var(--text)] no-underline [transition:opacity_0.2s]"
           >
             {t.hero.cta1}
@@ -119,7 +120,7 @@ const Hero = () => {
 
           <a
             href="#contact"
-            onClick={e => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); }}
+            onClick={e => { e.preventDefault(); scrollToId('contact'); }}
             className="inline-flex cursor-pointer items-center gap-2 rounded-[10px] border border-[var(--border)] px-7 py-3 text-[0.9rem] font-semibold text-[var(--text-2)] no-underline [transition:all_0.2s] hover:border-[var(--border-accent)] hover:text-[var(--text)]"
           >
             {t.hero.cta2}
