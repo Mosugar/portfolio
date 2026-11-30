@@ -17,7 +17,7 @@ const About = () => {
     <section
       id="about"
       ref={ref}
-      className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] py-[clamp(6rem,10vw,9rem)]"
+      className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[var(--surface)] px-[clamp(1.5rem,6vw,6rem)] pt-24 pb-16"
     >
       {/* SVG dot-grid background */}
       <svg aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 h-full w-full opacity-[0.18]">
@@ -90,7 +90,7 @@ const About = () => {
 
           {/* Right: text */}
           {/* @container: the name is sized from this column's width (cqi), so it stays on one line on desktop */}
-          <motion.div variants={fadeUp} className="@container flex flex-col gap-8">
+          <motion.div variants={fadeUp} className="@container flex flex-col gap-6">
             {/* First screen of the page: the name is its main heading, styled like the old Hero title */}
             <div className="flex flex-col gap-4">
               <h1 className="m-0 font-display text-[clamp(2.75rem,11cqi,5rem)] leading-[1] font-bold tracking-[-0.04em] text-[var(--accent-light)]">
