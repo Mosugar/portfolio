@@ -114,6 +114,14 @@ const Footer = () => {
                     <Send size={14} aria-hidden="true" />
                     {state.submitting ? t.footer.form.sending : t.footer.form.send}
                   </button>
+
+                  {/* Field errors above come from Formspree (in English); this one is in the visitor's language */}
+                  {state.errors && !state.submitting && (
+                    <p role="alert" className="m-0 flex items-center gap-2 text-[0.82rem] text-[#f87171]">
+                      <AlertCircle size={15} className="shrink-0" aria-hidden="true" />
+                      {t.footer.form.error}
+                    </p>
+                  )}
                 </motion.form>
               )}
             </AnimatePresence>

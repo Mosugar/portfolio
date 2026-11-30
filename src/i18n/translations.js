@@ -237,6 +237,7 @@ const translations = {
       skip: "Passer",
       next: "Suivant →",
       close: "Merci Sugar !",
+      wake: "Clique pour réveiller Sugar",
       easterEgg: [
         "Arrête de cliquer sur moi !! Je suis pas un bouton 😤",
         "Aïe... ça fait mal tu sais.",
@@ -485,6 +486,7 @@ const translations = {
       skip: "Skip",
       next: "Next →",
       close: "Thanks Sugar!",
+      wake: "Click to wake Sugar up",
       easterEgg: [
         "Stop clicking me!! I'm not a button 😤",
         "Ouch... that actually hurts you know.",
@@ -495,9 +497,219 @@ const translations = {
     },
   },
 
-  // Modern Standard Arabic, in progress: every key left out shows the French text.
-  // Only offered in development until the whole site is translated and reviewed (see LanguageContext)
-  ar: {},
+  // Modern Standard Arabic (فصحى). Western digits (0-9) on purpose; tech and brand names stay in Latin script.
+  // Arrays of objects (experience entries, tour steps) only hold the texts: the other fields come from French by position
+  ar: {
+    nav: {
+      home: 'الرئيسية',
+      about: 'نبذة عني',
+      skills: 'المهارات',
+      experience: 'المسار',
+      resume: 'السيرة الذاتية',
+      works: 'المشاريع',
+      contact: 'تواصل',
+    },
+
+    a11y: {
+      skipToContent: 'الانتقال إلى المحتوى الرئيسي',
+      mainNav: 'التنقل الرئيسي',
+      language: 'لغة الموقع',
+      openMenu: 'فتح القائمة',
+      closeMenu: 'إغلاق القائمة',
+      backToTop: 'العودة إلى أعلى الصفحة',
+      newTab: 'يُفتح في علامة تبويب جديدة',
+      tourBot: 'Sugar، دليل الموقع',
+      selectExperience: 'عرض التفاصيل',
+    },
+
+    hero: {
+      label: 'مطوّر Full-Stack · باريس، إيل دو فرانس',
+      available: 'متاح لتكوين بالتناوب',
+      tagline: 'أصمّم تطبيقات ويب وجوّال سريعة ومتقنة، من التجارة الإلكترونية إلى التطبيقات المجتمعية. React وLaravel وReact Native. أبحث عن تكوين بالتناوب لمدة 12 شهرًا في فرنسا.',
+      cta1: 'عرض المشاريع',
+      cta2: 'تواصل معي',
+      scroll: 'مرّر للأسفل',
+    },
+
+    about: {
+      label: 'مطوّر Full-Stack · باريس',
+      h2a: 'أصنع منتجات',
+      h2b: 'يحبّها الناس.',
+      age: '25 سنة',
+      location: 'باريس، إيل دو فرانس',
+      p1: 'أنا <strong>مطوّر Full-Stack أبلغ من العمر 25 عامًا</strong>، مقيم في باريس بمنطقة إيل دو فرانس. أتخصّص في React وLaravel وReact Native، وأبني كل شيء، من منصات التجارة الإلكترونية إلى التطبيقات المجتمعية على الجوّال.',
+      p2: 'شاركتُ في تأسيس <strong>Wardd Studios</strong>، حيث قدتُ تطوير منتجات حقيقية لعملاء في مجالات الأزياء والموسيقى والفعاليات، ولشركات محلية (تصوير، تصميم، ويب، جوّال، شبكات اجتماعية). وأحضّر حاليًا <strong>شهادة CDA المهنية (المستوى 6)</strong> في SCHOLIA.',
+      p3: 'أبحث عن <strong>تكوين بالتناوب لمدة 12 شهرًا</strong> في فرنسا: أسبوع في المدرسة، و3 أسابيع معكم.',
+      stat1: 'سنوات من البرمجة',
+      stat2: 'مشاريع منجزة',
+      stat3: 'قطاعات مختلفة',
+      availability: 'متاح لتكوين بالتناوب · 12 شهرًا',
+      ctaProjects: 'عرض المشاريع',
+      ctaContact: 'تواصل معي',
+      folderLabel: 'ملاحظات Sugar 🍬',
+      folderItems: [
+        'متاح ابتداءً من 2026 🗓',
+        'باريس وعن بُعد ✈',
+        'React + Laravel 💻',
+        'تطبيقات iOS/Android 📱',
+        'تكوين بالتناوب 12 شهرًا 🤝',
+        'شهادة CDA المستوى 6 🎓',
+      ],
+    },
+
+    skills: {
+      label: 'التقنيات',
+      h2a: 'أدوات',
+      h2b: 'عملي.',
+      groups: { frontend: 'الواجهة الأمامية', mobile: 'تطبيقات الجوّال', backend: 'الواجهة الخلفية', data: 'البيانات', tools: 'الأدوات' },
+    },
+
+    experience: {
+      label: 'المسار',
+      h2a: 'مساري',
+      h2b: 'المهني والدراسي.',
+      current: '● جارٍ',
+      completed: 'منتهٍ',
+      past: 'سابق',
+      visit: 'زيارة',
+      kinds: { education: 'دراسة', experience: 'خبرة' },
+      entries: [
+        {
+          title: 'مطوّر Full-Stack – برنامج CDA',
+          location: 'Thiais، فرنسا',
+          description: 'التحضير للشهادة المهنية «مصمّم ومطوّر تطبيقات» (CDA، المستوى 6، ما يعادل Bac+3): هندسة البرمجيات، وتطوير الويب والجوّال، وقواعد بيانات SQL وNoSQL، والتطوير الآمن، والاختبارات والنشر. أبحث عن تكوين بالتناوب لمدة 12 شهرًا (أسبوع في المدرسة / 3 أسابيع في الشركة).',
+        },
+        {
+          title: 'مطوّر Full-Stack مستقل',
+          company: 'عمل حر',
+          location: 'عن بُعد',
+          period: '2023 – اليوم',
+          description: 'مواقع وتطبيقات ويب لعملاء بصفتي مستقلًا: المحاماة (CSBA Law Firm)، وطب الأسنان (Smiley Dentist)، والمطاعم (Gourmet & Grove)، والتكوين والتوظيف (Repère RH)، وتصميم UI/UX (Tirryaq).',
+        },
+        {
+          title: 'شريك مؤسس ومسؤول التطوير',
+          location: 'القنيطرة، المغرب',
+          period: 'سبتمبر 2024 – أكتوبر 2025',
+          description: 'الإدارة التقنية وتطوير مواقع التجارة الإلكترونية وتطبيقات الويب ومواقع العرض الاحترافية. إنشاء متجر ElJamai Couture لسوق الإمارات مع Stripe وApple Pay. مشاريع لعملاء في الأزياء والموسيقى والفعاليات، ولشركات محلية: تصوير، وتصميم، وويب، وجوّال، وشبكات اجتماعية.',
+        },
+        {
+          title: 'هندسة المعلوميات والرقمنة',
+          company: 'ENSA القنيطرة',
+          location: 'القنيطرة، المغرب',
+          description: 'إجازة مهنية في هندسة المعلوميات والرقمنة: هندسة البرمجيات، والتحوّل الرقمي، وتصميم الأنظمة، وتحسين الأداء الرقمي.',
+        },
+        {
+          title: 'متخصّص في تطوير تقنية المعلومات والشبكات',
+          location: 'حضوريًا',
+          period: 'سبتمبر 2023 – فبراير 2025',
+          description: 'تطوير تطبيقات ويب متكاملة (Full-Stack) بتقنيات حديثة، والعمل على الواجهتين الأمامية والخلفية مع التركيز على البنية التحتية للشبكات.',
+        },
+        {
+          title: 'مطوّر واجهات أمامية (Frontend)',
+          location: 'عن بُعد',
+          period: 'يونيو 2023 – أغسطس 2023',
+          description: 'إنشاء واجهات مستخدم تفاعلية ومتجاوبة بتقنيات الواجهة الأمامية الحديثة: صفحات هبوط متحركة ومكتبات مكوّنات.',
+        },
+        {
+          title: 'مطوّر Full-Stack متدرّب (مشروع التخرّج)',
+          location: 'القنيطرة، المغرب',
+          period: 'مايو 2023 – يوليو 2023',
+          description: 'مشروع نهاية الدراسة: تصميم المنصة الإلكترونية لوكالة تصميم مواقع وتطويرها بالكامل، من الواجهة الخلفية بـ Node.js ونمذجة قاعدة بيانات SQL، إلى الواجهة الأمامية والاختبارات والنشر.',
+        },
+      ],
+    },
+
+    resume: {
+      label: 'السيرة الذاتية',
+      h2a: 'كل ما تحتاج معرفته',
+      h2b: 'في صفحة واحدة.',
+      tagline: 'أكثر من 3 سنوات في بناء منتجات حقيقية. React وLaravel وReact Native. متاح لتكوين بالتناوب لمدة 12 شهرًا في فرنسا ابتداءً من 2026.',
+      download: 'تحميل ملف PDF',
+      available: 'متوفرة بالإنجليزية · آخر تحديث: نوفمبر 2026',
+      viewResume: 'عرض السيرة الذاتية',
+      role: 'مطوّر Full-Stack',
+    },
+
+    works: {
+      label: 'مشاريع مختارة',
+      h2a: 'أعمال',
+      h2b: 'أنجزتُها.',
+      count: '{n} مشروعًا منجزًا',
+      viewCase: 'عرض دراسة الحالة',
+      others: 'مشاريع أخرى',
+      inProgress: 'قيد التطوير',
+      behance: 'أعمال التصميم على Behance',
+    },
+
+    project: {
+      back: 'العودة إلى المشاريع',
+      year: 'السنة',
+      role: 'دوري',
+      client: 'العميل',
+      stack: 'التقنيات',
+      context: 'السياق والحاجة',
+      built: 'ما أنجزتُه',
+      quality: 'تحسين محركات البحث والجودة',
+      challenges: 'التحديات التقنية والحلول',
+      process: 'منهجيتي',
+      uxChoices: 'خيارات تجربة المستخدم',
+      gallery: 'لقطات الشاشة على الحاسوب والجوّال',
+      result: 'النتيجة',
+      visit: 'زيارة الموقع',
+      visitBehance: 'العرض على Behance',
+      code: 'الشيفرة',
+      previous: 'المشروع السابق',
+      next: 'المشروع التالي',
+      draft: 'مسودة: نص قيد المراجعة (يظهر في وضع التطوير فقط)',
+      notFound: 'المشروع غير موجود',
+      notFoundText: 'هذا المشروع غير موجود أو تغيّر رابطه.',
+    },
+
+    footer: {
+      label: 'لنعمل معًا',
+      h2a: 'لديك مشروع',
+      h2b: 'في ذهنك؟',
+      tagline: 'أبحث عن تكوين بالتناوب لمدة 12 شهرًا في فرنسا، ومنفتح على وظائف Full-Stack أو الواجهة الأمامية أو تطبيقات الجوّال.',
+      cta: 'إرسال بريد إلكتروني',
+      findMe: 'تجدونني على',
+      copyright: 'صمّمتُه وطوّرتُه بنفسي',
+      builtWith: 'بُني باستخدام',
+      form: {
+        name: 'اسمك',
+        email: 'بريدك الإلكتروني',
+        message: 'رسالتك…',
+        send: 'إرسال الرسالة',
+        sending: 'جارٍ الإرسال…',
+        success: 'تم إرسال رسالتك! سأردّ عليك قريبًا.',
+        error: 'عذرًا، حدث خطأ. يُرجى المحاولة مرة أخرى.',
+      },
+    },
+
+    tour: {
+      steps: [
+        { title: 'مرحبًا، أنا Sugar! 👋', text: 'دليل محمد. هل تريد جولة تعريفية؟' },
+        { title: 'نبذة عني', text: '25 سنة، وأكثر من 3 سنوات في بناء منتجات حقيقية لعملاء حقيقيين.' },
+        { title: 'المهارات', text: '{tools} أداة في 5 مجالات: React وReact Native وLaravel وSpring Boot وPostgreSQL…' },
+        { title: 'المسار', text: '3 مسارات دراسية و4 تجارب مهنية، من التدريب إلى العمل الحر.' },
+        { title: 'السيرة الذاتية', text: 'سيرة ذاتية كاملة للتحميل، ومتاح لتكوين بالتناوب ابتداءً من 2026.' },
+        { title: 'المشاريع', text: '{projects} مشروعًا منجزًا. انقر على أي مشروع لقراءة دراسة الحالة.' },
+        { title: 'هذا كل شيء! 🎉', text: 'انتهت الجولة. محمد متاح لتكوين بالتناوب ابتداءً من 2026. أقول هذا فقط… 😉' },
+      ],
+      takeTour: 'جولة تعريفية',
+      hint: 'هل تحتاج إلى جولة؟ 👋',
+      skip: 'تخطٍّ',
+      next: 'التالي ←',
+      close: 'شكرًا يا Sugar!',
+      wake: 'انقر لإيقاظ Sugar',
+      easterEgg: [
+        'توقّف عن النقر عليّ!! لستُ زرًّا 😤',
+        'آه… هذا يؤلم، أتعلم؟',
+        'حسنًا، فهمت، تريد اللعب. لكن لديّ عمل!',
+        'استمرّ وسأنادي محمدًا. إنه ليس بعيدًا… 👀',
+        'خمس نقرات. نقرتَ خمس مرات. لماذا؟! 😭',
+      ],
+    },
+  },
 };
 
 export default translations;

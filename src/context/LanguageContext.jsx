@@ -25,11 +25,16 @@ const savedLang = () => {
 
 const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
-// The fallback texts with every translated one laid over them, so a missing key shows French, never nothing
+// The fallback texts with every translated one laid over them, so a missing key shows French, never nothing.
+// Arrays are merged by position: a translated list entry only needs its texts, the other fields come from French
 const withFallback = (base, translated) => {
+  if (Array.isArray(base) && Array.isArray(translated)) {
+    return base.map((item, i) => (i in translated ? withFallback(item, translated[i]) : item));
+  }
+  if (!isPlainObject(base) || !isPlainObject(translated)) return translated;
   const merged = { ...base };
   for (const [key, value] of Object.entries(translated)) {
-    merged[key] = isPlainObject(value) && isPlainObject(base[key]) ? withFallback(base[key], value) : value;
+    merged[key] = key in base ? withFallback(base[key], value) : value;
   }
   return merged;
 };
