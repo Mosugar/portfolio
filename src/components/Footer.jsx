@@ -1,10 +1,10 @@
 import React, { useRef } from 'react';
 import { motion, useInView, AnimatePresence } from 'framer-motion';
-import { Linkedin, Mail, ArrowUpRight, Send, CheckCircle, AlertCircle } from 'lucide-react';
-import GithubIcon from './GithubIcon';
+import { ArrowUpRight, Send, CheckCircle, AlertCircle } from 'lucide-react';
 import MoSugarLogo from './MoSugarLogo';
 import { useForm, ValidationError } from '@formspree/react';
 import { useLanguage } from '../context/useLanguage';
+import { socialLinks } from '../data/profile';
 import { fadeUp } from '../lib/motion';
 
 const inputClass =
@@ -125,11 +125,7 @@ const Footer = () => {
               {t.footer.findMe}
             </motion.p>
             <motion.div variants={fadeUp} className="flex flex-col gap-3">
-              {[
-                { href: 'https://github.com/Mosugar', label: 'GitHub', sub: 'github.com/Mosugar', icon: GithubIcon },
-                { href: 'https://www.linkedin.com/in/mohamedsekkar/', label: 'LinkedIn', sub: 'in/mohamedsekkar', icon: Linkedin },
-                { href: 'mailto:mohamedsekkar1110@gmail.com', label: 'Email', sub: 'mohamedsekkar1110@gmail.com', icon: Mail },
-              ].map(({ href, label, sub, icon: Icon }) => (
+              {socialLinks.map(({ href, label, sub, icon: Icon }) => (
                 <a
                   key={label}
                   href={href}

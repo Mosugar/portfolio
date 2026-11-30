@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { visibleSkills } from '../data/skills';
+import { EMAIL } from '../data/profile';
 
 const SEO = ({
   title = "Mohamed Sekkar | Full-Stack Developer | Paris, France",
@@ -144,7 +145,7 @@ const addSectionStructuredData = (section, title, description, url) => {
         "mainEntity": {
           "@type": "ContactPoint",
           "contactType": "Professional Services",
-          "email": "mohamedsekkar1110@gmail.com",
+          "email": EMAIL,
           "areaServed": "Worldwide"
         }
       };

@@ -1,9 +1,9 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Linkedin, Mail, MapPin } from 'lucide-react';
-import GithubIcon from './GithubIcon';
+import { MapPin } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
+import { AVATAR_URL, socialLinks } from '../data/profile';
 import { fadeUp } from '../lib/motion';
 
 const About = () => {
@@ -44,7 +44,7 @@ const About = () => {
             <div className="relative w-full max-w-[340px]">
               <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-[var(--border)]">
                 <img
-                  src="https://res.cloudinary.com/dylpck2et/image/upload/v1752367825/sugar_copy_2_tdpniz.jpg"
+                  src={AVATAR_URL}
                   alt="Mohamed Sekkar"
                   className="h-full w-full object-cover object-top"
                 />
@@ -65,11 +65,7 @@ const About = () => {
 
             {/* Social */}
             <div className="flex gap-3">
-              {[
-                { href: 'https://github.com/Mosugar', icon: GithubIcon, label: 'GitHub' },
-                { href: 'https://www.linkedin.com/in/mohamedsekkar/', icon: Linkedin, label: 'LinkedIn' },
-                { href: 'mailto:mohamedsekkar1110@gmail.com', icon: Mail, label: 'Email' },
-              ].map(({ href, icon: Icon, label }) => (
+              {socialLinks.map(({ href, icon: Icon, label }) => (
                 <a
                   key={label}
                   href={href}

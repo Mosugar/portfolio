@@ -3,6 +3,7 @@ import { motion, useInView } from 'framer-motion';
 import { FileDown } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import ProfileCard from './ProfileCard';
+import { AVATAR_URL } from '../data/profile';
 
 const RESUME_URL = '/mohamed-sekkar-cv-resume.pdf';
 
@@ -69,7 +70,7 @@ const Resume = () => {
           className="flex justify-center"
         >
           <ProfileCard
-            avatarUrl="https://res.cloudinary.com/dylpck2et/image/upload/v1752367825/sugar_copy_2_tdpniz.jpg"
+            avatarUrl={AVATAR_URL}
             name="Mohamed Sekkar"
             title={t.resume.role}
             handle=""
