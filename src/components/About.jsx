@@ -32,7 +32,8 @@ const About = () => {
         variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
         initial="hidden"
         animate={inView ? 'show' : 'hidden'}
-        className="relative z-[1] mx-auto max-w-[1100px]"
+        // w-full: in the centered flex column, mx-auto would otherwise shrink it and collapse the two columns
+        className="relative z-[1] mx-auto w-full max-w-[1100px]"
       >
         {/* Label */}
         <motion.p variants={fadeUp} className="section-label mb-4">
