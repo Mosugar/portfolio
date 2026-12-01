@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build && node scripts/prerender.mjs",
     "lint": "eslint .",
+    "ar:review": "node scripts/ar-review.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.2.8",
     "@formspree/react": "^3.0.0",
     "@tailwindcss/vite": "^4.1.11",
     "framer-motion": "^12.23.0",

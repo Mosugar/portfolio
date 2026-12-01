@@ -110,7 +110,7 @@ const ExperienceHistory = () => {
                 </div>
                 {/* Active indicator bar */}
                 {active === i && (
-                  <div className="absolute top-0 bottom-0 left-0 w-[2px] rounded-l-[2px] bg-[linear-gradient(to_bottom,#7c3aed,#a78bfa)]" />
+                  <div className="absolute start-0 top-0 bottom-0 w-[2px] rounded-s-[2px] bg-[linear-gradient(to_bottom,#7c3aed,#a78bfa)]" />
                 )}
               </SpotlightCard>
             ))}
