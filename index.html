@@ -77,8 +77,35 @@
     <link rel="dns-prefetch" href="//www.google-analytics.com" />
     <link rel="dns-prefetch" href="//www.googletagmanager.com" />
     
-    <!-- Your existing structured data scripts... -->
-    <!-- (keeping them as they are) -->
+    <!-- Structured data: who the site is about, so search engines can link the name to the profiles -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.mohamedsekkar.com/#person",
+            "name": "Mohamed Sekkar",
+            "alternateName": "MoSugar",
+            "jobTitle": "Full-Stack Developer",
+            "url": "https://www.mohamedsekkar.com/",
+            "image": "https://res.cloudinary.com/dylpck2et/image/upload/f_auto,q_auto,w_900/v1752367825/sugar_copy_2_tdpniz.jpg",
+            "email": "mailto:contact@mohamedsekkar.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressRegion": "Île-de-France", "addressCountry": "FR" },
+            "knowsAbout": ["React", "Laravel", "React Native", "JavaScript", "Full-Stack Development"],
+            "sameAs": ["https://github.com/Mosugar", "https://www.linkedin.com/in/mohamedsekkar/"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.mohamedsekkar.com/#website",
+            "name": "Mohamed Sekkar",
+            "url": "https://www.mohamedsekkar.com/",
+            "inLanguage": ["fr", "en", "ar"],
+            "author": { "@id": "https://www.mohamedsekkar.com/#person" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
