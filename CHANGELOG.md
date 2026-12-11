@@ -1,0 +1,77 @@
+# Changelog
+
+What changed on [mohamedsekkar.com](https://www.mohamedsekkar.com), newest first.
+Each entry links to its pull request on GitHub.
+
+## December 2026
+
+### SEO — structured data · [#40](https://github.com/Mosugar/portfolio/pull/40)
+- `Person` and `WebSite` JSON-LD added to `index.html`, so search engines know who the site is about and link it to GitHub and LinkedIn.
+
+### Arabic version · [#34](https://github.com/Mosugar/portfolio/pull/34), [#36](https://github.com/Mosugar/portfolio/pull/36), [#37](https://github.com/Mosugar/portfolio/pull/37)
+- Third language: the whole interface and all 13 projects and case studies translated into Modern Standard Arabic.
+- Right-to-left layout using logical CSS properties (start/end instead of left/right); arrows and directional icons flip in Arabic.
+- Latin names, numbers and dates isolated with `<bdi>` so they read correctly inside Arabic text.
+- IBM Plex Sans Arabic, self-hosted and loaded only when Arabic is selected, with adapted line height.
+- One URL per language (`?lang=fr|en|ar`) with translated title, description, `og:locale` and `hreflang` tags.
+- Any text not yet translated falls back to French.
+- `npm run ar:review` generates `RELECTURE_ARABE.md` to proofread every Arabic string in one place.
+- Shared button-style language switcher in the top bar, navigation and mobile menu.
+
+## November 2026
+
+### Top bar, Sugar and navigation fixes · [#32](https://github.com/Mosugar/portfolio/pull/32)
+- Top bar gets a blurred background as soon as the page scrolls, and an FR/EN switcher on the first screen.
+- Sugar is smaller on mobile and hides while scrolling.
+- Navigation links stop sections right below the fixed bar.
+- Public email changed to `contact@mohamedsekkar.com`.
+
+### About becomes the first screen · [#30](https://github.com/Mosugar/portfolio/pull/30)
+- The Hero is replaced by the About section: the name is now the main heading, the tagline the subtitle.
+- Glass “Available for work-study” badge placed on the profile photo.
+- Projects, resume and contact buttons under the intro text; the top bar is its own component.
+
+### Code quality and performance · [#28](https://github.com/Mosugar/portfolio/pull/28)
+- Email, photo and social links centralised in `src/data/profile.js`.
+- Shared reveal animations and a `useMediaQuery` hook instead of resize listeners.
+- Profile photo served resized and lazy-loaded; film grain drawn once instead of every frame.
+- Navigation measures sections at most once per frame.
+
+### Skills redesign · [#26](https://github.com/Mosugar/portfolio/pull/26)
+- Skills section reorganised into 5 specialised groups.
+
+### Repository tooling · [#7](https://github.com/Mosugar/portfolio/pull/7), [#9](https://github.com/Mosugar/portfolio/pull/9), [#11](https://github.com/Mosugar/portfolio/pull/11), [#13](https://github.com/Mosugar/portfolio/pull/13), [#17](https://github.com/Mosugar/portfolio/pull/17), [#24](https://github.com/Mosugar/portfolio/pull/24)
+- GitHub Actions CI runs lint and build on every pull request.
+- npm audit vulnerabilities fixed; Dependabot set up for npm and GitHub Actions.
+- Dead code removed (ElectricBorder, GridDistortion, three.js).
+- README rewritten with screenshots, CI badge and scripts; issue and pull request templates added.
+
+### Small fixes · [#2](https://github.com/Mosugar/portfolio/pull/2), [#3](https://github.com/Mosugar/portfolio/pull/3), [#4](https://github.com/Mosugar/portfolio/pull/4), [#5](https://github.com/Mosugar/portfolio/pull/5)
+- Journey section titled “My journey” with Education / Experience labels; freelance start date corrected to 2023.
+- Real GitHub logo and visible hover effects on icons.
+
+### Case studies redesign (23 Nov)
+- One page per project at `/projets/:slug`: context, role, approach, UX choices, screenshots in browser and phone frames, previous/next project navigation.
+- Tiny custom router (History API) with a Vercel fallback for direct links.
+- Build step prerenders one HTML page per project with its own meta tags and Open Graph image, and adds it to the sitemap.
+- The 3D carousel is replaced by a grid of featured projects plus a compact list of other projects, with an “In progress” badge.
+- New projects and screenshots: Recur, Repère RH, Wardd Studio, Nexly, ElJamai Couture and more; ScoreLift removed.
+- Project, sector and tool counts computed from the data instead of written by hand.
+- Scripts to capture project screenshots (Playwright + WebP) and build 1200×630 social images.
+- Sugar: no more blocking intro, bubble opens on click only, one-time hint on first visit, hidden over the projects grid.
+- Self-hosted fonts instead of Google Fonts; better contrast on small labels and buttons.
+- Chosen language remembered in the browser.
+
+### Recruiter UX and accessibility (9–10 Nov)
+- Skippable intro, case studies, Behance work merged into the projects.
+- Sections code-split, unused dependencies and images dropped, all lint errors fixed.
+- Styles moved to Tailwind.
+- Keyboard access, focus styles and `prefers-reduced-motion` support.
+- SEO fixes: correct domain, `hreflang` and social preview image.
+
+### Redesign (7 Nov)
+- New components, updated experience and about sections, custom cursor, responsive fixes for small screens.
+- MIT License added ([#1](https://github.com/Mosugar/portfolio/pull/1)).
+
+## July 2025
+- First version of the portfolio.
