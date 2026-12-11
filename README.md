@@ -29,7 +29,7 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 - **Sections:** Home, About, Skills, Journey (education & experience), Resume, Projects, Contact
 - **Case studies** — one page per project (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code
 - **Sugar, the guide** — a small robot that offers an optional guided tour of the page
-- **FR / EN** — full content translated, language remembered per visitor, no library
+- **FR / EN / AR** — full content translated, Arabic in right-to-left, one URL per language (`?lang=`), language remembered per visitor, no library
 - **Interactive details** — physics-driven folder (Matter.js), spotlight cards, holographic profile card, custom cursor, bubble sounds on skill hover (Web Audio API)
 - **Contact form** via Formspree, and the resume available to download
 - **SEO** — prerendered HTML per project with its own Open Graph image, sitemap, JSON-LD structured data
@@ -51,7 +51,7 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 | Icons | Lucide React |
 | Forms | Formspree (`@formspree/react`) |
 | Routing | Tiny custom router (History API) |
-| i18n | React Context — custom, FR / EN |
+| i18n | React Context — custom, FR / EN / AR |
 | Tooling | ESLint, Playwright (screenshots), GitHub Actions, Dependabot |
 | Hosting | Vercel |
 
@@ -81,6 +81,10 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 Every pull request runs lint and build in GitHub Actions and gets a Vercel preview.
 
+## Changelog
+
+The history of updates to the site is in [CHANGELOG.md](CHANGELOG.md).
+
 ## Project structure
 
 ```
@@ -89,7 +93,7 @@ src/
   context/      # Language context
   data/         # Projects, skills and computed stats (single source of truth)
   hooks/        # Custom hooks
-  i18n/         # FR / EN translations
+  i18n/         # FR / EN / AR translations
   pages/        # Case study page
   router/       # Minimal client-side router
   styles/       # Global and component styles
