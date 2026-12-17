@@ -17,8 +17,8 @@ const LabCard = ({ piece, t, pick }) => (
       <img
         src={piece.poster}
         alt=""
-        width={720}
-        height={1280}
+        width={1080}
+        height={1920}
         loading="lazy"
         decoding="async"
         className="size-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"

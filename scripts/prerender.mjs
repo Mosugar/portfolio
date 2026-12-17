@@ -57,7 +57,7 @@ for (const project of projects) {
   });
 }
 
-// Lab: the list page shares the first piece's poster; posters are portrait (720×1280)
+// Lab: the list page shares the first piece's poster; posters are portrait (1080×1920)
 const { lab } = translations.fr;
 const labPages = [
   {
@@ -76,7 +76,7 @@ const labPages = [
     imageAlt: `${piece.word} — ${piece.title.fr}`,
   })),
 ];
-for (const { path, ...page } of labPages) writePage(path, { ...page, imageSize: [720, 1280] });
+for (const { path, ...page } of labPages) writePage(path, { ...page, imageSize: [1080, 1920] });
 
 // List the project pages in the sitemap copied from public/
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
