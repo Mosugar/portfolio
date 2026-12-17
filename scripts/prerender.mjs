@@ -1,4 +1,5 @@
-// Runs after `vite build`: writes dist/projets/<slug>/index.html for every project, a copy of the
+// Runs after `vite build`: writes dist/projets/<slug>/index.html for every project (and dist/lab/…/index.html
+// for the Lab pages), a copy of the
 // app shell with that project's title, description, canonical URL and Open Graph tags.
 // Social crawlers (LinkedIn, WhatsApp, X…) don't run JavaScript, so they need these in the HTML.
 // The French text is used, as it's the site's default language.
@@ -6,6 +7,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { projects } from '../src/data/projects.js';
+import { labPieces } from '../src/data/lab.js';
+import translations from '../src/i18n/translations.js';
 
 const SITE_URL = 'https://www.mohamedsekkar.com';
 const shell = readFileSync('dist/index.html', 'utf8');
@@ -18,18 +21,18 @@ const setTag = (html, pattern, replacement) => {
   return html.replace(pattern, replacement);
 };
 
-for (const project of projects) {
-  const url = `${SITE_URL}/projets/${project.slug}`;
-  const title = escape(`${project.name} — ${project.type.fr} | Mohamed Sekkar`);
-  const description = escape(project.summary.fr);
-  const image = `${SITE_URL}/images/projets/${project.slug}/og.jpg`;
+// Write dist/<path>/index.html: the app shell with this page's title, description, canonical URL and share image
+const writePage = (path, { title, description, image, imageAlt, imageSize = [1200, 630], type = 'article' }) => {
+  const url = SITE_URL + path;
+  title = escape(title);
+  description = escape(description);
 
   let html = shell;
   html = setTag(html, /<title>[^<]*<\/title>/, `<title>${title}</title>`);
   for (const name of ['title', 'description']) {
     html = setTag(html, new RegExp(`<meta name="${name}" content="[^"]*"`), `<meta name="${name}" content="${name === 'title' ? title : description}"`);
   }
-  const og = { type: 'article', url, title, description, image, 'image:alt': escape(`${project.name} — ${project.cover.label.fr}`) };
+  const og = { type, url, title, description, image, 'image:alt': escape(imageAlt), 'image:width': imageSize[0], 'image:height': imageSize[1] };
   for (const [key, value] of Object.entries(og)) {
     html = setTag(html, new RegExp(`<meta property="og:${key}" content="[^"]*"`), `<meta property="og:${key}" content="${value}"`);
   }
@@ -40,17 +43,47 @@ for (const project of projects) {
   // The share images are JPEGs, not the home page's PNG
   html = html.replace('<meta property="og:image:type" content="image/png" />', '<meta property="og:image:type" content="image/jpeg" />');
 
-  const dir = join('dist/projets', project.slug);
+  const dir = join('dist', path);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'index.html'), html);
+};
+
+for (const project of projects) {
+  writePage(`/projets/${project.slug}`, {
+    title: `${project.name} — ${project.type.fr} | Mohamed Sekkar`,
+    description: project.summary.fr,
+    image: `${SITE_URL}/images/projets/${project.slug}/og.jpg`,
+    imageAlt: `${project.name} — ${project.cover.label.fr}`,
+  });
 }
+
+// Lab: the list page shares the first piece's poster; posters are portrait (720×1280)
+const { lab } = translations.fr;
+const labPages = [
+  {
+    path: '/lab',
+    title: lab.seoTitle,
+    description: lab.seoDescription,
+    image: SITE_URL + labPieces[0].poster,
+    imageAlt: `${labPieces[0].word} — ${labPieces[0].title.fr}`,
+    type: 'website',
+  },
+  ...labPieces.map((piece) => ({
+    path: `/lab/${piece.slug}`,
+    title: `${piece.word} — ${piece.title.fr} | Lab · Mohamed Sekkar`,
+    description: piece.line.fr,
+    image: SITE_URL + piece.poster,
+    imageAlt: `${piece.word} — ${piece.title.fr}`,
+  })),
+];
+for (const { path, ...page } of labPages) writePage(path, { ...page, imageSize: [720, 1280] });
 
 // List the project pages in the sitemap copied from public/
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
 const today = new Date().toISOString().slice(0, 10);
-const entries = projects
-  .map((p) => `  <url>\n    <loc>${SITE_URL}/projets/${p.slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`)
+const entries = [...projects.map((p) => `/projets/${p.slug}`), ...labPages.map((p) => p.path)]
+  .map((path) => `  <url>\n    <loc>${SITE_URL}${path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`)
   .join('');
 writeFileSync('dist/sitemap.xml', setTag(sitemap, /<\/urlset>/, `${entries}</urlset>`));
 
-console.log(`prerender: ${projects.length} pages projets générées dans dist/projets/ et ajoutées au sitemap`);
+console.log(`prerender: ${projects.length} pages projets et ${labPages.length} pages Lab générées et ajoutées au sitemap`);

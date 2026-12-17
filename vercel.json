@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/projets/:slug", "destination": "/projets/:slug/index.html" }
+    { "source": "/projets/:slug", "destination": "/projets/:slug/index.html" },
+    { "source": "/lab", "destination": "/lab/index.html" },
+    { "source": "/lab/:slug", "destination": "/lab/:slug/index.html" }
   ]
 }
