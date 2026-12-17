@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useLanguage } from '../context/useLanguage';
-import { navigate } from '../router/navigation';
+import { navigate, usePathname, labRouteFrom, LAB_PATH } from '../router/navigation';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import LanguageSwitch from './LanguageSwitch';
 
@@ -12,12 +12,17 @@ const NAV_ITEMS = [
   { id: 'experience', key: 'experience' },
   { id: 'resume',     key: 'resume' },
   { id: 'works',      key: 'works' },
+  // A page of its own, not a section of the home page
+  { id: 'lab',        key: 'lab', path: LAB_PATH },
   { id: 'contact',    key: 'contact' },
 ];
 
 const BottomNavigation = () => {
   const { t } = useLanguage();
-  const [activeSection, setActiveSection] = useState('home');
+  const [scrollSection, setScrollSection] = useState('home');
+  const onLab = labRouteFrom(usePathname()) !== null;
+  // On a Lab page no home section is in view, except the footer (contact)
+  const activeSection = onLab && scrollSection === 'home' ? 'lab' : scrollSection;
   const [scrolled, setScrolled] = useState(false);
   const isMobile = useMediaQuery('(max-width: 767px)');
   const [menuOpen, setMenuOpen] = useState(false);
@@ -35,7 +40,7 @@ const BottomNavigation = () => {
           if (rect.top <= 120 && rect.bottom >= 120) current = item.id;
         }
       }
-      setActiveSection(current);
+      setScrollSection(current);
     };
     // Scroll can fire several times per frame: measure the sections at most once per frame
     const handleScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
@@ -59,14 +64,19 @@ const BottomNavigation = () => {
 
   const scrollTo = (id) => {
     setMenuOpen(false);
+    const page = NAV_ITEMS.find((item) => item.id === id)?.path;
     setTimeout(() => {
+      if (page) {
+        navigate(page);
+        return;
+      }
       const onHome = window.location.pathname === '/';
       const el = document.getElementById(id);
       // On a project page, sections other than the footer live on the home page
       if (!onHome && (id === 'home' || !el)) navigate(id === 'home' ? '/' : `/#${id}`);
       else if (id === 'home') window.scrollTo({ top: 0, behavior: 'smooth' });
       else el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      setActiveSection(id);
+      setScrollSection(id);
     }, menuOpen ? 300 : 0);
   };
 
