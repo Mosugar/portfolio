@@ -4,9 +4,9 @@ import { ArrowUpRight, Send, CheckCircle, AlertCircle } from 'lucide-react';
 import MoSugarLogo from './MoSugarLogo';
 import { useForm, ValidationError } from '@formspree/react';
 import { useLanguage } from '../context/useLanguage';
-import { socialLinks } from '../data/profile';
+import { isEmailLink, socialLinks } from '../data/profile';
 import { fadeUp } from '../lib/motion';
-import { analyticsEnabled, openConsent } from '../lib/analytics';
+import { analyticsEnabled, openConsent, trackEvent } from '../lib/analytics';
 
 const inputClass =
   'w-full rounded-[10px] border border-[var(--border)] bg-[var(--surface-2)] px-4 py-3 text-[0.88rem] text-[var(--text)] outline-none [transition:border-color_0.2s] focus:border-[var(--border-accent)]';
@@ -141,6 +141,7 @@ const Footer = () => {
                 <a
                   key={label}
                   href={href}
+                  onClick={isEmailLink(href) ? () => trackEvent('contact_email_click', { link_location: 'footer' }) : undefined}
                   target={href.startsWith('http') ? '_blank' : undefined}
                   rel="noopener noreferrer"
                   className="group flex cursor-pointer items-center gap-4 rounded-xl border border-[var(--border)] bg-[var(--surface-2)] px-5 py-4 no-underline [transition:border-color_0.2s,background-color_0.2s,transform_0.2s] hover:-translate-y-[2px] hover:border-[rgba(139,92,246,0.5)] hover:bg-[rgba(139,92,246,0.06)] focus-visible:border-[rgba(139,92,246,0.5)]"

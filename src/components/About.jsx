@@ -3,7 +3,8 @@ import { motion, useInView } from 'framer-motion';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import { projectCount, sectorCount } from '../data/stats';
-import { AVATAR_URL, socialLinks } from '../data/profile';
+import { AVATAR_URL, isEmailLink, socialLinks } from '../data/profile';
+import { trackEvent } from '../lib/analytics';
 import { scrollToId } from '../router/navigation';
 import AvailabilityBadge from './AvailabilityBadge';
 import { fadeUp } from '../lib/motion';
@@ -76,6 +77,7 @@ const About = () => {
                 <a
                   key={label}
                   href={href}
+                  onClick={isEmailLink(href) ? () => trackEvent('contact_email_click', { link_location: 'about' }) : undefined}
                   target={href.startsWith('http') ? '_blank' : undefined}
                   rel="noopener noreferrer"
                   title={label}

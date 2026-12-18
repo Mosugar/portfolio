@@ -59,3 +59,9 @@ export const setConsent = (choice) => {
 
 // Shows the banner again (footer "Cookies" link), so the choice can be changed at any time
 export const openConsent = () => window.dispatchEvent(new Event(CONSENT_OPEN_EVENT));
+
+// Custom events (outbound links and file downloads are already tracked by Enhanced Measurement).
+// Without consent, gtag sends them without cookies, as Consent Mode decides
+export const trackEvent = (name, params) => {
+  if (analyticsEnabled) window.gtag?.('event', name, params);
+};

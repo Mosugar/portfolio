@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../context/useLanguage';
 import Link from '../router/Link';
 import { projectPath } from '../router/navigation';
+import { trackEvent } from '../lib/analytics';
 
 // Compact list for the projects that aren't featured: one row each, linking to its case study
 const OtherProjects = ({ projects }) => {
@@ -13,6 +14,7 @@ const OtherProjects = ({ projects }) => {
         <li key={project.slug} className="border-b border-[var(--border)]">
           <Link
             to={projectPath(project.slug)}
+            onClick={() => trackEvent('project_click', { project_name: project.name, link_location: 'list' })}
             className="group flex items-center gap-4 py-4 no-underline"
           >
             <span className="flex min-w-0 flex-1 flex-col gap-0.5">
