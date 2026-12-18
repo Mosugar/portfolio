@@ -41,7 +41,7 @@ export const labPieces = [
     year: 2026,
     video: '/lab/rose/rose.mp4',
     poster: '/lab/rose/poster.jpg',
-    code: 'https://github.com/Mosugar/Love_rose_by_py/tree/main/rose',
+    code: 'https://github.com/Mosugar/rose-uhibbuk',
   },
   {
     slug: 'black-hole',
@@ -79,7 +79,7 @@ export const labPieces = [
     year: 2026,
     video: '/lab/black-hole/black-hole.mp4',
     poster: '/lab/black-hole/poster.jpg',
-    code: 'https://github.com/Mosugar/Love_rose_by_py/tree/main/black-hole',
+    code: 'https://github.com/Mosugar/black-hole',
   },
 ];
 
