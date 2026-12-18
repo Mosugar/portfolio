@@ -92,7 +92,7 @@ const BottomNavigation = () => {
           aria-label={menuOpen ? t.a11y.closeMenu : t.a11y.openMenu}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
-          className="fixed top-[1.1rem] end-5 z-[200] flex size-[42px] cursor-pointer flex-col items-center justify-center gap-[5px] rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(17,17,24,0.9)] p-0 shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-[16px]"
+          className="fixed top-[1.1rem] end-5 z-[1002] flex size-[42px] cursor-pointer flex-col items-center justify-center gap-[5px] rounded-xl border border-[rgba(255,255,255,0.08)] bg-[rgba(17,17,24,0.9)] p-0 shadow-[0_4px_20px_rgba(0,0,0,0.4)] backdrop-blur-[16px]"
         >
           <motion.span aria-hidden="true" animate={menuOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} transition={{ duration: 0.25 }}
             className="block h-[2px] w-[18px] rounded-[2px] bg-[#f4f4f8]" />
@@ -102,7 +102,7 @@ const BottomNavigation = () => {
             className="block h-[2px] w-[18px] rounded-[2px] bg-[#f4f4f8]" />
         </motion.button>
 
-        {/* Full-screen overlay menu */}
+        {/* Full-screen overlay menu, above Sugar (z-999) and the cookie banner (z-1000) */}
         <AnimatePresence>
           {menuOpen && (
             <motion.nav
@@ -112,7 +112,7 @@ const BottomNavigation = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.25 }}
-              className="fixed inset-0 z-[150] flex flex-col items-center justify-center gap-1 bg-[rgba(9,9,15,0.97)] backdrop-blur-[24px]"
+              className="fixed inset-0 z-[1001] flex flex-col items-center justify-center gap-1 bg-[rgba(9,9,15,0.97)] backdrop-blur-[24px]"
             >
               {NAV_ITEMS.map((item, i) => {
                 const isActive = activeSection === item.id;

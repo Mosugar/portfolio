@@ -8,6 +8,7 @@ import { projectPath } from '../router/navigation';
 import ProjectShot from '../components/ProjectFrame';
 import SEO from '../components/SEO';
 import { fadeUpSmall } from '../lib/motion';
+import { trackEvent } from '../lib/analytics';
 
 const SITE_URL = 'https://www.mohamedsekkar.com';
 
@@ -61,6 +62,7 @@ const ProjectPager = ({ index, t, pick }) => {
         <Link
           key={label}
           to={projectPath(project.slug)}
+          onClick={() => trackEvent('project_click', { project_name: project.name, link_location: 'pager' })}
           className={`group flex flex-col gap-1 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-5 no-underline transition-colors hover:border-[var(--border-accent)] ${align}`}
         >
           <span className="inline-flex items-center gap-1.5 text-[0.7rem] font-semibold tracking-[0.12em] text-[var(--text-2)] uppercase">

@@ -32,6 +32,28 @@ export const syncUrlLang = (lang) => {
   }
 };
 
+export const LANG_STORAGE_KEY = 'lang';
+
+// The language in the URL (?lang=…) first, then the visitor's last choice if storage holds one offered here
+export const initialLang = () => {
+  const fromUrl = langFromUrl();
+  if (fromUrl) return fromUrl;
+  try {
+    const saved = localStorage.getItem(LANG_STORAGE_KEY);
+    return LANGUAGES.includes(saved) ? saved : FALLBACK_LANG;
+  } catch {
+    return FALLBACK_LANG;
+  }
+};
+
+// Before the first render: save the language and put it in the URL right away. Saving it first matters,
+// because a French link loses its ?lang=fr here, and the provider then finds French in storage
+export const settleInitialLang = () => {
+  const lang = initialLang();
+  try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch { /* private mode: the URL alone carries it */ }
+  syncUrlLang(lang);
+};
+
 // The ?lang= of the current page, to carry over to the next one
 export const currentLangParam = () => new URLSearchParams(window.location.search).get(PARAM);
 export const LANG_PARAM = PARAM;

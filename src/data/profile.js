@@ -11,6 +11,9 @@ export const RESUME_FILENAME = 'Mohamed-Sekkar-CV.pdf';
 
 export const AVATAR_URL = 'https://res.cloudinary.com/dylpck2et/image/upload/f_auto,q_auto,w_900/v1752367825/sugar_copy_2_tdpniz.jpg';
 
+// Email link clicks, sent as a custom event (GA doesn't track mailto: links on its own)
+export const isEmailLink = (href) => href.startsWith('mailto:');
+
 // sub: the short address shown under the name in the contact links
 export const socialLinks = [
   { href: 'https://github.com/Mosugar', label: 'GitHub', sub: 'github.com/Mosugar', icon: GithubIcon },

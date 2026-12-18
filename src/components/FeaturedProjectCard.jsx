@@ -3,6 +3,7 @@ import { useLanguage } from '../context/useLanguage';
 import Link from '../router/Link';
 import { projectPath } from '../router/navigation';
 import ProjectShot from './ProjectFrame';
+import { trackEvent } from '../lib/analytics';
 
 const MAX_BADGES = 5;
 
@@ -59,6 +60,7 @@ const FeaturedProjectCard = ({ project, wide = false }) => {
 
         <Link
           to={projectPath(project.slug)}
+          onClick={() => trackEvent('project_click', { project_name: project.name, link_location: 'featured' })}
           aria-label={`${t.works.viewCase} — ${project.name}`}
           className={`mt-auto inline-flex w-fit items-center gap-2 rounded-full border border-[var(--border-accent)] px-5 py-2.5 text-sm font-medium text-[var(--accent-light)] no-underline transition-colors after:absolute after:inset-0 after:content-[''] group-hover:border-[rgba(139,92,246,0.55)] group-hover:bg-[rgba(139,92,246,0.12)] group-hover:text-[#c4b5fd] ${wide ? 'md:mt-4' : ''}`}
         >

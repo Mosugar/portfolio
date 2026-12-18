@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Environment variables (the real values live in Vercel; see .env.example)
+.env
+.env.*
+!.env.example
+
 # Claude Code
 .claude/
 
