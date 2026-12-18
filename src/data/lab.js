@@ -41,7 +41,7 @@ export const labPieces = [
     year: 2026,
     video: '/lab/rose/rose.mp4',
     poster: '/lab/rose/poster.jpg',
-    code: 'https://github.com/Mosugar/Love_rose_by_py/tree/main/rose',
+    code: 'https://github.com/Mosugar/rose-uhibbuk',
   },
   {
     slug: 'black-hole',
@@ -79,7 +79,83 @@ export const labPieces = [
     year: 2026,
     video: '/lab/black-hole/black-hole.mp4',
     poster: '/lab/black-hole/poster.jpg',
-    code: 'https://github.com/Mosugar/Love_rose_by_py/tree/main/black-hole',
+    code: 'https://github.com/Mosugar/black-hole',
+  },
+  {
+    slug: 'market-night',
+    title: {
+      fr: 'Un marché de Noël, du crépuscule à la nuit',
+      en: 'A Christmas market, from dusk to night',
+      ar: 'سوق عيد الميلاد، من الغروب إلى الليل',
+    },
+    line: {
+      fr: 'Une vraie photo redessinée en caractères, où les 5 537 ampoules s’allument une par une en Python.',
+      en: 'A real photo redrawn in characters, where its 5,537 bulbs switch on one by one in Python.',
+      ar: 'صورة حقيقية مُعاد رسمها بالحروف، تُضاء مصابيحها الـ5537 واحدًا تلو الآخر بلغة Python.',
+    },
+    about: {
+      fr: [
+        'Le point de départ est une vraie photo de marché de Noël. Le script y repère chaque ampoule et le ciel, puis redessine toute l’image avec des caractères.',
+        'Au fil de la vidéo, le ciel s’assombrit, les 5 537 ampoules s’allument une par une et la neige tombe, pendant qu’un compteur affiche l’heure et le nombre de lampes.',
+        'L’image pivote de 90° pour remplir l’écran pendant que le code s’efface, puis revient, et les caractères se dispersent à la fin pour boucler.',
+        'Ça marche avec n’importe quelle photo de nuit. Photo de Korng Sok sur Unsplash.',
+      ],
+      en: [
+        'It starts from a real photo of a Christmas market. The script finds every bulb and the sky in it, then redraws the whole picture with characters.',
+        'Through the video the sky goes dark, the 5,537 bulbs switch on one by one and snow falls, while a counter shows the time and the number of lamps.',
+        'The picture turns 90° to fill the screen while the code slides away, then comes back, and the characters scatter at the end so it loops.',
+        'It works with any night photo. Photo by Korng Sok on Unsplash.',
+      ],
+      ar: [
+        'نقطة الانطلاق صورة حقيقية لسوق عيد الميلاد. يحدّد السكربت فيها كل مصباح والسماء، ثم يعيد رسم الصورة كلها بالحروف.',
+        'مع مرور الفيديو تُظلم السماء، وتُضاء المصابيح الـ5537 واحدًا تلو الآخر ويتساقط الثلج، بينما يعرض عدّاد الوقت وعدد المصابيح.',
+        'تدور الصورة 90° لتملأ الشاشة بينما تنسحب الشيفرة، ثم تعود، وتتناثر الحروف في النهاية ليتكرّر المشهد.',
+        'يعمل مع أي صورة ليلية. الصورة لـ Korng Sok على Unsplash.',
+      ],
+    },
+    tags: ['Python', 'OpenCV', 'ASCII'],
+    year: 2026,
+    video: '/lab/market-night/market-night.mp4',
+    poster: '/lab/market-night/poster.jpg',
+    code: 'https://github.com/Mosugar/market-night',
+  },
+  {
+    slug: 'love-bouquet',
+    title: {
+      fr: '« Je t’aime », un bouquet en 124 langues',
+      en: '“I love you”, a bouquet in 124 languages',
+      ar: '«أحبك»، باقة بـ124 لغة',
+    },
+    line: {
+      fr: 'Un bouquet en Three.js où chaque fleur est une langue et chaque pétale est écrit « Je t’aime ».',
+      en: 'A Three.js bouquet where every flower is a language and every petal reads “I love you”.',
+      ar: 'باقة بـ Three.js كل زهرة فيها لغة، وكل بتلة مكتوب عليها «أحبك».',
+    },
+    about: {
+      fr: [
+        'Chaque fleur est une langue : ses pétales sont « Je t’aime » écrit du centre vers l’extérieur, de la darija et du tamazight au japonais, au cherokee, au vieil anglais et au latin.',
+        'Les feuilles et le papier d’emballage sont écrits eux aussi. Les fleurs s’ouvrent une par une, la caméra passe entre les mots, puis recule sur « I love you · أحبك · je t’aime ».',
+        'La scène est en Three.js, avec la liste des 124 langues dans un fichier à part. La page met le film en haut et le code qui défile en dessous.',
+        'Un petit script la filme image par image dans Chrome sans interface, puis assemble la vidéo avec ffmpeg.',
+      ],
+      en: [
+        'Every flower is a language: its petals are “I love you” written from the centre out, from Darija and Tamazight to Japanese, Cherokee, Old English and Latin.',
+        'The leaves and the wrapping paper are written too. The flowers open one by one, the camera goes in among the words, then backs off to “I love you · أحبك · je t’aime”.',
+        'The scene is Three.js, with the list of 124 languages in its own file. The page puts the film on top and the scrolling code under it.',
+        'A small script films it frame by frame in headless Chrome, then puts the video together with ffmpeg.',
+      ],
+      ar: [
+        'كل زهرة لغة: بتلاتها «أحبك» مكتوبة من المركز إلى الخارج، من الدارجة والأمازيغية إلى اليابانية والشيروكي والإنجليزية القديمة واللاتينية.',
+        'الأوراق وورق التغليف مكتوبة أيضًا. تتفتّح الأزهار واحدة تلو الأخرى، وتدخل الكاميرا بين الكلمات، ثم تبتعد على «I love you · أحبك · je t’aime».',
+        'المشهد مبني بـ Three.js، وقائمة اللغات الـ124 في ملف مستقل. تعرض الصفحة الفيلم في الأعلى والشيفرة المتحركة تحته.',
+        'يصوّره سكربت صغير إطارًا بإطار في Chrome دون واجهة، ثم يجمع الفيديو باستخدام ffmpeg.',
+      ],
+    },
+    tags: ['Three.js', 'JavaScript', 'WebGL'],
+    year: 2026,
+    video: '/lab/love-bouquet/love-bouquet.mp4',
+    poster: '/lab/love-bouquet/poster.jpg',
+    code: 'https://github.com/Mosugar/love-bouquet',
   },
 ];
 
