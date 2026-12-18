@@ -223,6 +223,14 @@ const translations = {
       notFoundText: "Cette pièce n'existe pas ou a changé d'adresse.",
     },
 
+    consent: {
+      label: 'Cookies et mesure d’audience',
+      text: "J'utilise Google Analytics pour savoir combien de personnes visitent le site et quelles pages les intéressent. Rien n'est enregistré sans votre accord.",
+      accept: 'Accepter',
+      refuse: 'Refuser',
+      manage: 'Cookies',
+    },
+
     footer: {
       label: 'Travaillons ensemble',
       h2a: 'Un projet',
@@ -493,6 +501,14 @@ const translations = {
       notFoundText: "This piece doesn't exist or has moved.",
     },
 
+    consent: {
+      label: 'Cookies and analytics',
+      text: 'I use Google Analytics to see how many people visit the site and which pages they read. Nothing is stored unless you agree.',
+      accept: 'Accept',
+      refuse: 'Refuse',
+      manage: 'Cookies',
+    },
+
     footer: {
       label: "Let's connect",
       h2a: 'Have a project',
@@ -726,6 +742,14 @@ const translations = {
       home: 'العودة إلى الرئيسية',
       notFound: 'العمل غير موجود',
       notFoundText: 'هذا العمل غير موجود أو تغيّر رابطه.',
+    },
+
+    consent: {
+      label: 'ملفات تعريف الارتباط وقياس الزيارات',
+      text: 'أستخدم Google Analytics لمعرفة عدد زوّار الموقع والصفحات التي تهمّهم. لا يُحفظ أي شيء دون موافقتك.',
+      accept: 'قبول',
+      refuse: 'رفض',
+      manage: 'ملفات تعريف الارتباط',
     },
 
     footer: {

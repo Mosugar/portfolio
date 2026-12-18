@@ -10,6 +10,7 @@ import SEO from './components/SEO.jsx';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { useLanguage } from './context/useLanguage';
 import Cursor from './components/Cursor.jsx';
+import CookieConsent from './components/CookieConsent.jsx';
 import { usePathname, projectSlugFrom, labRouteFrom, scrollToId } from './router/navigation';
 
 // Below-the-fold sections (gsap, carousel, contact form…) load in their own chunks
@@ -79,6 +80,7 @@ function App() {
             )}
           </main>
         </GlobalBackground>
+        <CookieConsent />
       </div>
       </MotionConfig>
     </LanguageProvider>

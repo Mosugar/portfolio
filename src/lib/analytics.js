@@ -21,6 +21,8 @@ export const initAnalytics = () => {
     ad_personalization: 'denied',
     analytics_storage: 'denied',
   });
+  // A visitor who already said yes on an earlier visit is measured from the first page
+  if (getConsent() === 'granted') window.gtag('consent', 'update', { analytics_storage: 'granted' });
   window.gtag('js', new Date());
   window.gtag('config', GA_ID);
 
@@ -29,3 +31,31 @@ export const initAnalytics = () => {
   script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
   document.head.appendChild(script);
 };
+
+// The visitor's choice, kept in localStorage: 'granted', 'denied', or null while they haven't chosen
+const CONSENT_KEY = 'analytics-consent';
+export const CONSENT_OPEN_EVENT = 'app:consent-open';
+
+export const getConsent = () => {
+  try {
+    const saved = localStorage.getItem(CONSENT_KEY);
+    return saved === 'granted' || saved === 'denied' ? saved : null;
+  } catch {
+    return null;
+  }
+};
+
+export const setConsent = (choice) => {
+  try { localStorage.setItem(CONSENT_KEY, choice); } catch { /* private mode: the banner will ask again next visit */ }
+  window.gtag?.('consent', 'update', { analytics_storage: choice });
+  // Taking consent back also removes the cookies GA already set (_ga, _ga_<id>)
+  if (choice === 'denied') {
+    const domain = window.location.hostname.replace(/^www\./, '');
+    for (const name of document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => n.startsWith('_ga'))) {
+      for (const d of ['', `; domain=.${domain}`]) document.cookie = `${name}=; max-age=0; path=/${d}`;
+    }
+  }
+};
+
+// Shows the banner again (footer "Cookies" link), so the choice can be changed at any time
+export const openConsent = () => window.dispatchEvent(new Event(CONSENT_OPEN_EVENT));

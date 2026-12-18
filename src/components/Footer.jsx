@@ -6,6 +6,7 @@ import { useForm, ValidationError } from '@formspree/react';
 import { useLanguage } from '../context/useLanguage';
 import { socialLinks } from '../data/profile';
 import { fadeUp } from '../lib/motion';
+import { analyticsEnabled, openConsent } from '../lib/analytics';
 
 const inputClass =
   'w-full rounded-[10px] border border-[var(--border)] bg-[var(--surface-2)] px-4 py-3 text-[0.88rem] text-[var(--text)] outline-none [transition:border-color_0.2s] focus:border-[var(--border-accent)]';
@@ -176,6 +177,19 @@ const Footer = () => {
             </a>
             <p className="m-0 text-[0.8rem] text-[var(--text-3)]">
               <bdi>© {new Date().getFullYear()} Mohamed Sekkar</bdi> · {t.footer.copyright}
+              {/* Lets visitors change their analytics choice at any time */}
+              {analyticsEnabled && (
+                <>
+                  {' · '}
+                  <button
+                    type="button"
+                    onClick={openConsent}
+                    className="cursor-pointer border-none bg-transparent p-0 text-inherit underline-offset-2 [transition:color_0.2s] hover:text-[var(--accent-light)] hover:underline"
+                  >
+                    {t.consent.manage}
+                  </button>
+                </>
+              )}
             </p>
           </div>
 
