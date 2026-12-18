@@ -157,6 +157,44 @@ export const labPieces = [
     poster: '/lab/love-bouquet/poster.jpg',
     code: 'https://github.com/Mosugar/love-bouquet',
   },
+  {
+    slug: 'eiffel-tower',
+    title: {
+      fr: 'Elle voulait voir la tour Eiffel',
+      en: 'She wanted to see the Eiffel Tower',
+      ar: 'أرادت أن ترى برج إيفل',
+    },
+    line: {
+      fr: 'Paris d’un après-midi brumeux à la nuit, en un seul plan, autour d’une tour Eiffel de 5 000 poutres en Three.js.',
+      en: 'Paris from a hazy afternoon to the night in one take, around an Eiffel Tower of 5,000 beams in Three.js.',
+      ar: 'باريس من ظهيرة ضبابية إلى الليل في لقطة واحدة، حول برج إيفل من 5000 عارضة بـ Three.js.',
+    },
+    about: {
+      fr: [
+        'La tour suit sa vraie courbe, 324 m avec une demi-largeur exponentielle, construite avec environ 5 000 poutres et un fin treillis ajouré sur chaque face, les arches, les étages et les restaurants.',
+        'Autour : des immeubles haussmanniens avec cours, mansardes en zinc et cheminées, des boulevards arborés avec la circulation de nuit, le Champ-de-Mars, le Trocadéro et la Seine avec de vrais reflets et deux bateaux.',
+        'La caméra passe au ras de la Seine, sous la tour, monte à travers le premier étage pendant que les lumières grimpent le treillis, puis redescend vers le fleuve pour le scintillement de l’heure pile, et chaque ampoule s’envole pour écrire « for you ».',
+        'L’image est rendue à 1,5× puis réduite pour que le fer fin ne scintille pas, et un petit script la filme image par image dans Chrome sans interface.',
+      ],
+      en: [
+        'The tower follows its real curve, 324 m with an exponential half-width, built from about 5,000 beams plus a fine see-through lattice on every face, the arches, the floors and the restaurants.',
+        'Around it: Haussmann blocks with courtyards, zinc mansards and chimneys, tree-lined boulevards with traffic at night, the Champ de Mars, the Trocadéro and the Seine with real reflections and two boats.',
+        'The camera goes low over the Seine, under the tower, up through the first floor while the lights climb the lattice, then back down to the river for the sparkle on the hour, and every bulb flies up to write “for you”.',
+        'It is drawn at 1.5× and shrunk so the thin iron doesn’t shimmer, and a small script films it frame by frame in headless Chrome.',
+      ],
+      ar: [
+        'يتبع البرج منحناه الحقيقي، 324 مترًا بنصف عرض أُسّي، ومبني من نحو 5000 عارضة مع شبكة دقيقة شفافة على كل وجه، والأقواس والطوابق والمطاعم.',
+        'وحوله: عمارات هوسمانية بأفنيتها وسقوفها الزنكية ومداخنها، وشوارع مشجّرة بحركة المرور ليلًا، وحقل المريخ والتروكاديرو ونهر السين بانعكاسات حقيقية وقاربين.',
+        'تمرّ الكاميرا على مستوى السين، ثم تحت البرج، وتصعد عبر الطابق الأول بينما تتسلّق الأضواء الشبكة، ثم تنزل نحو النهر لوميض رأس الساعة، فيطير كل مصباح ليكتب «for you».',
+        'تُرسم الصورة بدقة 1.5× ثم تُصغَّر كي لا يرتجف الحديد الرفيع، ويصوّرها سكربت صغير إطارًا بإطار في Chrome دون واجهة.',
+      ],
+    },
+    tags: ['Three.js', 'JavaScript', 'WebGL'],
+    year: 2026,
+    video: '/lab/eiffel-tower/eiffel-tower.mp4',
+    poster: '/lab/eiffel-tower/poster.jpg',
+    code: 'https://github.com/Mosugar/eiffel-tower',
+  },
 ];
 
 // Full title as text (page title, labels): the Arabic word first when the piece has one
