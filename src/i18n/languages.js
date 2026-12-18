@@ -46,6 +46,14 @@ export const initialLang = () => {
   }
 };
 
+// Before the first render: save the language and put it in the URL right away. Saving it first matters,
+// because a French link loses its ?lang=fr here, and the provider then finds French in storage
+export const settleInitialLang = () => {
+  const lang = initialLang();
+  try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch { /* private mode: the URL alone carries it */ }
+  syncUrlLang(lang);
+};
+
 // The ?lang= of the current page, to carry over to the next one
 export const currentLangParam = () => new URLSearchParams(window.location.search).get(PARAM);
 export const LANG_PARAM = PARAM;
