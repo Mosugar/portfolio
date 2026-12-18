@@ -10,7 +10,7 @@ import SEO from './components/SEO.jsx';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { useLanguage } from './context/useLanguage';
 import Cursor from './components/Cursor.jsx';
-import { usePathname, projectSlugFrom, scrollToId } from './router/navigation';
+import { usePathname, projectSlugFrom, labRouteFrom, scrollToId } from './router/navigation';
 
 // Below-the-fold sections (gsap, carousel, contact form…) load in their own chunks
 const Skills = lazy(() => import('./components/Skills.jsx'));
@@ -20,6 +20,8 @@ const Work = lazy(() => import('./components/Work.jsx'));
 const Footer = lazy(() => import('./components/Footer.jsx'));
 const TourGuide = lazy(() => import('./components/TourGuide.jsx'));
 const CaseStudyPage = lazy(() => import('./pages/CaseStudyPage.jsx'));
+const LabPage = lazy(() => import('./pages/LabPage.jsx'));
+const LabPiecePage = lazy(() => import('./pages/LabPiecePage.jsx'));
 
 const SkipLink = () => {
   const { t } = useLanguage();
@@ -28,7 +30,10 @@ const SkipLink = () => {
 
 function App() {
   const [visible, setVisible] = useState(false);
-  const slug = projectSlugFrom(usePathname());
+  const pathname = usePathname();
+  const slug = projectSlugFrom(pathname);
+  const lab = labRouteFrom(pathname);
+  const home = !slug && !lab;
 
   useEffect(() => {
     requestAnimationFrame(() => setVisible(true));
@@ -42,19 +47,20 @@ function App() {
       <Cursor />
       <div className={`app-container ${visible ? 'visible' : ''}`}>
         <SkipLink />
-        {/* Project pages set their own title, description and preview image */}
-        {!slug && <SEO />}
+        {/* Project and Lab pages set their own title, description and preview image */}
+        {home && <SEO />}
         <GlobalBackground>
           <Navigation />
-          {!slug && (
+          {home && (
             <Suspense fallback={null}>
               <TourGuide />
             </Suspense>
           )}
           <main id="main" tabIndex={-1} className="outline-none">
-            {slug ? (
+            {slug || lab ? (
               <Suspense fallback={<div className="min-h-screen" aria-hidden="true" />}>
-                <CaseStudyPage slug={slug} />
+                {slug && <CaseStudyPage slug={slug} />}
+                {lab && (lab.slug ? <LabPiecePage key={lab.slug} slug={lab.slug} /> : <LabPage />)}
                 <Footer />
               </Suspense>
             ) : (

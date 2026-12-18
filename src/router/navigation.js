@@ -1,4 +1,4 @@
-// Tiny client-side router: two kinds of pages (home and /projets/:slug) don't need a library.
+// Tiny client-side router: a few kinds of pages (home, /projets/:slug, /lab and /lab/:slug) don't need a library.
 // The URL is the source of truth; navigate() pushes a history entry and tells subscribers.
 import { useSyncExternalStore } from 'react';
 import { LANG_PARAM, currentLangParam } from '../i18n/languages';
@@ -20,6 +20,15 @@ export const projectPath = (slug) => `/projets/${slug}`;
 
 // Slug of a case study URL, or null for any other page
 export const projectSlugFrom = (pathname) => pathname.match(/^\/projets\/([^/]+)\/?$/)?.[1] ?? null;
+
+export const LAB_PATH = '/lab';
+export const labPath = (slug) => `${LAB_PATH}/${slug}`;
+
+// /lab → { slug: null }, /lab/<slug> → { slug }, any other page → null
+export const labRouteFrom = (pathname) => {
+  const match = pathname.match(/^\/lab(?:\/([^/]+))?\/?$/);
+  return match ? { slug: match[1] ?? null } : null;
+};
 
 // Home sections load lazily, so the target may not exist yet: keep looking for a couple of seconds
 export const scrollToId = (id, behavior = 'smooth') => {
