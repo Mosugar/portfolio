@@ -1,21 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import translations from '../i18n/translations';
-import { FALLBACK_LANG, LANGUAGES, RTL_LANGUAGES, langFromUrl, syncUrlLang } from '../i18n/languages';
+import { FALLBACK_LANG, LANGUAGES, LANG_STORAGE_KEY, RTL_LANGUAGES, initialLang, syncUrlLang } from '../i18n/languages';
 import { LanguageContext } from './useLanguage';
-
-const STORAGE_KEY = 'lang';
-
-// The language in the URL (?lang=…) first, then the visitor's last choice if storage holds one offered here
-const initialLang = () => {
-  const fromUrl = langFromUrl();
-  if (fromUrl) return fromUrl;
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    return LANGUAGES.includes(saved) ? saved : FALLBACK_LANG;
-  } catch {
-    return FALLBACK_LANG;
-  }
-};
 
 const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
@@ -47,7 +33,7 @@ export const LanguageProvider = ({ children }) => {
     document.documentElement.lang = lang;
     document.documentElement.dir = RTL_LANGUAGES.has(lang) ? 'rtl' : 'ltr';
     syncUrlLang(lang);
-    try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* private mode: the choice just isn't remembered */ }
+    try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch { /* private mode: the choice just isn't remembered */ }
   }, [lang]);
 
   return (

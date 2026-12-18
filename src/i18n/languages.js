@@ -32,6 +32,20 @@ export const syncUrlLang = (lang) => {
   }
 };
 
+export const LANG_STORAGE_KEY = 'lang';
+
+// The language in the URL (?lang=…) first, then the visitor's last choice if storage holds one offered here
+export const initialLang = () => {
+  const fromUrl = langFromUrl();
+  if (fromUrl) return fromUrl;
+  try {
+    const saved = localStorage.getItem(LANG_STORAGE_KEY);
+    return LANGUAGES.includes(saved) ? saved : FALLBACK_LANG;
+  } catch {
+    return FALLBACK_LANG;
+  }
+};
+
 // The ?lang= of the current page, to carry over to the next one
 export const currentLangParam = () => new URLSearchParams(window.location.search).get(PARAM);
 export const LANG_PARAM = PARAM;
