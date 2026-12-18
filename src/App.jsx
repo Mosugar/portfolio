@@ -79,8 +79,9 @@ function App() {
               </>
             )}
           </main>
+          {/* Same stacking context as the nav and Sugar, so the open mobile menu covers it */}
+          <CookieConsent />
         </GlobalBackground>
-        <CookieConsent />
       </div>
       </MotionConfig>
     </LanguageProvider>
