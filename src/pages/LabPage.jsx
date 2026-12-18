@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Instagram } from 'lucide-react';
 import { labPieces, labTitle } from '../data/lab';
 import { useLanguage } from '../context/useLanguage';
 import Link from '../router/Link';
@@ -8,6 +8,7 @@ import SEO from '../components/SEO';
 import { fadeUpSmall } from '../lib/motion';
 
 const SITE_URL = 'https://www.mohamedsekkar.com';
+const INSTAGRAM_URL = 'https://www.instagram.com/mosugar.dev/';
 
 // The whole card is clickable through the link's ::after overlay, like the featured project cards
 const LabCard = ({ piece, t, pick }) => (
@@ -69,9 +70,19 @@ const LabPage = () => {
         url={SITE_URL + LAB_PATH}
       />
       <div className="mx-auto max-w-[1100px]">
-        <Link to="/" className="inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--text)]">
-          <ArrowLeft size={15} aria-hidden="true" className="flip-rtl" /> {t.lab.home}
-        </Link>
+        <div className="flex items-center justify-between gap-4">
+          <Link to="/" className="inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--text)]">
+            <ArrowLeft size={15} aria-hidden="true" className="flip-rtl" /> {t.lab.home}
+          </Link>
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-sm text-[var(--text-2)] no-underline transition-colors hover:text-[var(--accent-light)]"
+          >
+            <Instagram size={15} aria-hidden="true" /> Instagram
+          </a>
+        </div>
 
         <motion.header variants={{ show: { transition: { staggerChildren: 0.08 } } }} initial="hidden" animate="show" className="mt-8">
           <motion.p variants={fadeUpSmall} className="section-label m-0 mb-3">
