@@ -7,7 +7,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { projects } from '../src/data/projects.js';
-import { labPieces } from '../src/data/lab.js';
+import { labPieces, labTitle } from '../src/data/lab.js';
 import translations from '../src/i18n/translations.js';
 
 const SITE_URL = 'https://www.mohamedsekkar.com';
@@ -65,15 +65,15 @@ const labPages = [
     title: lab.seoTitle,
     description: lab.seoDescription,
     image: SITE_URL + labPieces[0].poster,
-    imageAlt: `${labPieces[0].word} — ${labPieces[0].title.fr}`,
+    imageAlt: labTitle(labPieces[0], labPieces[0].title.fr),
     type: 'website',
   },
   ...labPieces.map((piece) => ({
     path: `/lab/${piece.slug}`,
-    title: `${piece.word} — ${piece.title.fr} | Lab · Mohamed Sekkar`,
+    title: `${labTitle(piece, piece.title.fr)} | Lab · Mohamed Sekkar`,
     description: piece.line.fr,
     image: SITE_URL + piece.poster,
-    imageAlt: `${piece.word} — ${piece.title.fr}`,
+    imageAlt: labTitle(piece, piece.title.fr),
   })),
 ];
 for (const { path, ...page } of labPages) writePage(path, { ...page, imageSize: [1080, 1920] });

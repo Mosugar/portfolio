@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { labPieces } from '../data/lab';
+import { labPieces, labTitle } from '../data/lab';
 import { useLanguage } from '../context/useLanguage';
 import Link from '../router/Link';
 import { LAB_PATH, labPath } from '../router/navigation';
@@ -30,10 +30,11 @@ const LabCard = ({ piece, t, pick }) => (
       <h2 className="m-0 font-display text-xl font-bold tracking-[-0.01em] text-[var(--text)]">
         <Link
           to={labPath(piece.slug)}
-          aria-label={`${t.lab.open} — ${piece.word} — ${pick(piece.title)}`}
+          aria-label={`${t.lab.open} — ${labTitle(piece, pick(piece.title))}`}
           className="text-inherit no-underline transition-colors after:absolute after:inset-0 after:content-[''] group-hover:text-[var(--accent-light)]"
         >
-          <bdi lang="ar" className="font-['IBM_Plex_Sans_Arabic',sans-serif]">{piece.word}</bdi> — {pick(piece.title)}
+          {piece.word && <><bdi lang="ar" className="font-['IBM_Plex_Sans_Arabic',sans-serif]">{piece.word}</bdi> — </>}
+          {pick(piece.title)}
         </Link>
       </h2>
       <p className="m-0 text-[0.92rem] leading-[1.65] text-[var(--text-2)]">{pick(piece.line)}</p>

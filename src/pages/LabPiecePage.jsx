@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft } from 'lucide-react';
 import GithubIcon from '../components/GithubIcon';
-import { labPieces } from '../data/lab';
+import { labPieces, labTitle } from '../data/lab';
 import { useLanguage } from '../context/useLanguage';
 import { useMediaQuery } from '../hooks/useMediaQuery';
 import Link from '../router/Link';
@@ -80,7 +80,7 @@ const LabPiecePage = ({ slug }) => {
   const piece = labPieces.find((p) => p.slug === slug);
   if (!piece) return <NotFound t={t} />;
 
-  const title = `${piece.word} — ${pick(piece.title)}`;
+  const title = labTitle(piece, pick(piece.title));
 
   return (
     <article className="relative px-[clamp(1.5rem,6vw,6rem)] pt-[clamp(2.5rem,6vw,4rem)] pb-[clamp(5rem,10vw,8rem)]">
@@ -108,7 +108,8 @@ const LabPiecePage = ({ slug }) => {
               {t.lab.title} · <bdi>{piece.year}</bdi>
             </p>
             <h1 className="m-0 font-display text-[clamp(2rem,4.6vw,3.2rem)] leading-[1.1] font-bold tracking-[-0.03em] text-[var(--text)]">
-              <bdi lang="ar" className="font-['IBM_Plex_Sans_Arabic',sans-serif] text-[var(--accent-light)]">{piece.word}</bdi> — {pick(piece.title)}
+              {piece.word && <><bdi lang="ar" className="font-['IBM_Plex_Sans_Arabic',sans-serif] text-[var(--accent-light)]">{piece.word}</bdi> — </>}
+              {pick(piece.title)}
             </h1>
           </motion.header>
 
