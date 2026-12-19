@@ -53,7 +53,7 @@ for (const project of projects) {
     title: `${project.name} — ${project.type.fr} | Mohamed Sekkar`,
     description: project.summary.fr,
     image: `${SITE_URL}/images/projets/${project.slug}/og.jpg`,
-    imageAlt: `${project.name} — ${project.cover.label.fr}`,
+    imageAlt: project.cover.alt?.fr ?? `${project.name} — ${project.cover.label.fr}`,
   });
 }
 

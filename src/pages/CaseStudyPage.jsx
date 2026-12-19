@@ -94,6 +94,7 @@ const CaseStudyPage = ({ slug }) => {
   const shots = project.gallery.filter((s) => s.src !== project.cover.src);
   const desktopShots = shots.filter((s) => s.kind === 'desktop');
   const mobileShots = shots.filter((s) => s.kind === 'mobile');
+  const altOf = (shot) => (shot.alt ? pick(shot.alt) : `${project.name} — ${pick(shot.label)}`);
 
   return (
     <article className="relative px-[clamp(1.5rem,6vw,6rem)] pt-[clamp(2.5rem,6vw,4rem)] pb-[clamp(5rem,10vw,8rem)]">
@@ -170,7 +171,7 @@ const CaseStudyPage = ({ slug }) => {
 
         {/* Main screenshot */}
         <motion.div variants={fadeUpSmall} initial="hidden" animate="show" className={`mt-12 ${project.cover.kind === 'mobile' ? 'mx-auto max-w-[280px]' : ''}`}>
-          <ProjectShot shot={project.cover} alt={`${project.name} — ${pick(project.cover.label)}`} url={siteUrl} eager />
+          <ProjectShot shot={project.cover} alt={altOf(project.cover)} url={siteUrl} eager />
         </motion.div>
 
         <div className="max-w-[760px] text-[1rem] leading-[1.75] text-[var(--text-2)]">
@@ -218,7 +219,7 @@ const CaseStudyPage = ({ slug }) => {
             <div className="grid gap-6 md:grid-cols-2">
               {desktopShots.map((shot) => (
                 <figure key={shot.src} className="m-0">
-                  <ProjectShot shot={shot} alt={`${project.name} — ${pick(shot.label)}`} url={siteUrl} />
+                  <ProjectShot shot={shot} alt={altOf(shot)} url={siteUrl} />
                   <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{pick(shot.label)}</figcaption>
                 </figure>
               ))}
@@ -228,7 +229,7 @@ const CaseStudyPage = ({ slug }) => {
             <div className={`grid grid-cols-2 gap-4 sm:grid-cols-4 ${desktopShots.length > 0 ? 'mt-8' : ''}`}>
               {mobileShots.map((shot) => (
                 <figure key={shot.src} className="m-0">
-                  <ProjectShot shot={shot} alt={`${project.name} — ${pick(shot.label)}`} />
+                  <ProjectShot shot={shot} alt={altOf(shot)} />
                   <figcaption className="mt-2 text-center text-xs text-[var(--text-2)]">{pick(shot.label)}</figcaption>
                 </figure>
               ))}
