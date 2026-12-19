@@ -257,9 +257,18 @@ const CaseStudyPage = ({ slug }) => {
 
         {full && (
           <div className="max-w-[760px] text-[1rem] leading-[1.75] text-[var(--text-2)]">
-            <Section title={tp.result}>
-              <p className="m-0 text-[var(--text)]">{pick(project.result)}</p>
-            </Section>
+            {/* Unfinished projects list what comes next instead of a result */}
+            {project.nextSteps ? (
+              <Section title={tp.nextSteps}>
+                <ul className="m-0 list-disc space-y-1.5 ps-5 marker:text-[var(--accent)]">
+                  {pick(project.nextSteps).map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              </Section>
+            ) : (
+              <Section title={tp.result}>
+                <p className="m-0 text-[var(--text)]">{pick(project.result)}</p>
+              </Section>
+            )}
           </div>
         )}
 

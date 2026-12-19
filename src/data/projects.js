@@ -8,13 +8,14 @@
 // discipline 'design' for UI/UX-only work: sections read "Ma démarche" / "Choix UX"
 // status     'in-progress' shows an "En cours" badge on the card (live, still being improved)
 // sector     client's sector, counted in About's "Secteurs couverts" (null: personal project or not counted)
-// url        live site (null when there is none) · linkLabel: translation key when the link isn't the live site (e.g. Behance)
+// url        live site (null when there is none) · linkLabel: translation key when the link isn't the live site (e.g. Behance, or 'visitPreview' for a preview)
 // repos      public repositories only ("Code" buttons)
 // cover      main screenshot · gallery: { src, kind: 'desktop' | 'mobile', label, alt? }
 //            alt: what the screenshot shows, for screen readers (falls back to "<name> — <label>")
 // steps      optional { title, text } pairs, in order: how the project was run, from brief to launch
 // built      what was built · quality: SEO / quality checklist (optional)
 // challenges { title, text } pairs: the problem and how it was solved
+// result     what the project achieved · nextSteps: replaces it with a list while the project isn't finished
 
 const shot = (slug, file, kind, fr, en, ar, alt) => ({
   src: `/images/projets/${slug}/${file}.webp`,
