@@ -15,10 +15,11 @@ Sources utilisées : les sites en ligne (pages, sections, balises, langue, respo
 | Réalisé avec Wardd Studios | ElJamai Couture | « Réalisé avec Wardd Studios » dans le rôle |
 | Clients freelance (2021 – aujourd'hui) | Repère RH, Sky Services Maroc, CSBA Law Firm, Smiley Dentist, Gourmet & Grove, Tirryaq (UI/UX design, validé) | « Projet freelance » dans le rôle, champ « Client » affiché. Le parcours cite ces projets |
 | Employeur | Stretched Web (poste de Développeur Frontend) | Pas de secteur |
+| Projet client en cours | Foodle (agence social media pour restaurants, aperçu Vercel) | Badge « En cours », lien « Voir l'aperçu », « Prochaines étapes » à la place du résultat. Écrit « Projet client » : à passer en « Freelance » si c'est le cas |
 | Projets personnels | Recur, Nexly | « Projet personnel », pas de secteur |
 | Projets d'apprentissage | Pristine Dental, TL Global | Type « Projet personnel · Apprentissage », pas de champ client, aucun formulaire ni prise de rendez-vous présentés, pas de secteur |
 
-Chiffres calculés : **14 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
+Chiffres calculés : **15 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
 
 ---
 

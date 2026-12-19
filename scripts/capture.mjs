@@ -16,6 +16,7 @@ const VIEWPORTS = {
 };
 
 // path: page to open · section: CSS selector to scroll to (top of the page when omitted)
+// offset: space left above the section, 90px by default for sticky headers
 // wait: ms to let intros, preloaders and scroll animations finish
 // reducedMotion: 'reduce' stops autoplaying sliders from being caught mid-fade
 const PROJECTS = {
@@ -39,6 +40,20 @@ const PROJECTS = {
       { name: 'offres', vp: 'desktop', path: '/services', section: '#offres-sms' },
       { name: 'devis', vp: 'desktop', path: '/demander-un-devis', section: 'form' },
       { name: 'devis-mobile', vp: 'mobile', path: '/demander-un-devis', section: 'form' },
+    ],
+  },
+  // Vercel preview while the site is being built. The Hollywood Café page still has placeholder results, so it isn't shot.
+  foodle: {
+    url: 'https://foodle-website-eight.vercel.app',
+    wait: 3000,
+    reducedMotion: 'reduce',
+    shots: [
+      { name: 'accueil', vp: 'desktop' },
+      { name: 'accueil-mobile', vp: 'mobile' },
+      { name: 'services', vp: 'desktop', section: '#services h2', offset: 40 },
+      { name: 'realisations', vp: 'desktop', path: '/work' },
+      { name: 'devis', vp: 'desktop', path: '/contact' },
+      { name: 'devis-mobile', vp: 'mobile', path: '/contact', section: 'form' },
     ],
   },
   // warddstudio.ma is the Wardd Music studio's site (repo WARDD-V3). The Wardd Studio agency's
@@ -167,9 +182,9 @@ const capture = async (browser, slug, { url, wait = 2500, reducedMotion = 'no-pr
     await warmUp(page);
     if (shot.section) {
       // Land just above the section so a sticky header doesn't cover its title
-      await page.locator(shot.section).first().evaluate((el) => {
-        window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 90);
-      });
+      await page.locator(shot.section).first().evaluate((el, offset) => {
+        window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - offset);
+      }, shot.offset ?? 90);
     }
     await page.waitForTimeout(1500);
 
