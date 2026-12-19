@@ -123,6 +123,131 @@ export const projects = [
     ],
   },
   {
+    slug: 'sky-services-maroc',
+    name: 'Sky Services Maroc',
+    featured: true,
+    draft: false,
+    year: '2026',
+    sector: 'marketing-communication',
+    url: 'https://skyservicesmaroc.com',
+    repos: [],
+    type: { fr: 'Site vitrine · Laravel', en: 'Showcase website · Laravel', ar: 'موقع تعريفي · Laravel' },
+    summary: {
+      fr: "Site vitrine pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis avec e-mails automatiques, WhatsApp et accès à l'espace client.",
+      en: 'Showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests with automatic emails, WhatsApp and access to the client area.',
+      ar: 'موقع تعريفي لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلب عرض سعر مع رسائل بريد إلكتروني تلقائية، وWhatsApp، والوصول إلى فضاء العملاء.',
+    },
+    client: {
+      fr: 'Agence de marketing mobile à Casablanca (Maroc), depuis 2013 · Freelance',
+      en: 'Mobile marketing agency in Casablanca (Morocco), since 2013 · Freelance',
+      ar: 'وكالة للتسويق عبر الهاتف المحمول في الدار البيضاء (المغرب) منذ 2013 · عمل حر',
+    },
+    role: {
+      fr: 'Développeur full-stack, du brief à la mise en ligne, retours du client compris.',
+      en: "Full-stack developer, from the brief to launch, including the client's feedback rounds.",
+      ar: 'مطوّر Full-Stack، من استلام المتطلبات إلى إطلاق الموقع، بما في ذلك تعديلات العميل.',
+    },
+    stack: ['Laravel 13', 'PHP 8.3', 'Blade', 'Tailwind CSS 4', 'Alpine.js', 'Vite', 'MySQL', 'Pest'],
+    context: {
+      fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.",
+      en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests, while keeping its clients’ access to their sending platform.',
+      ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.',
+    },
+    built: {
+      fr: [
+        '5 pages : accueil, services, à propos, contact et politique de confidentialité',
+        "Exemples de SMS dans le hero (clinique, livraison, boutique), affichés comme sur un téléphone",
+        "Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier",
+        "4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi",
+        'Formulaire de devis (service souhaité, volume estimé) : demande enregistrée, e-mail à l’agence et accusé de réception au client, anti-spam (honeypot + limite d’envois)',
+        'Bouton WhatsApp flottant avec message prérempli, et lien « Espace client » vers la plateforme d’envoi',
+        'FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi',
+      ],
+      en: [
+        '5 pages: home, services, about, contact and privacy policy',
+        'SMS examples in the hero (clinic, delivery, shop), shown as on a phone',
+        'Use-case tabs (prospecting, loyalty, debt collection, notifications), keyboard accessible',
+        '4 SMS offers: Morocco, international, custom sender name and delivery report',
+        'Quote form (service, estimated volume): request saved, email to the agency and acknowledgement to the client, anti-spam (honeypot + rate limit)',
+        'Floating WhatsApp button with a prefilled message, and a “Client area” link to the sending platform',
+        'FAQ and “How it works” steps, up to the delivery report',
+      ],
+      ar: [
+        '5 صفحات: الرئيسية، والخدمات، ومن نحن، والتواصل، وسياسة الخصوصية',
+        'أمثلة لرسائل قصيرة في الواجهة (عيادة، توصيل، متجر)، معروضة كما تظهر على الهاتف',
+        'تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح',
+        '4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال',
+        'نموذج طلب عرض سعر (الخدمة المطلوبة، الحجم التقديري): يُحفظ الطلب، وتُرسل رسالة إلى الوكالة وإشعار استلام إلى العميل، مع حماية من الرسائل المزعجة (honeypot وحدّ لعدد الإرسالات)',
+        'زر WhatsApp عائم برسالة مُعدّة مسبقًا، ورابط «فضاء العملاء» نحو منصة الإرسال',
+        'أسئلة شائعة وخطوات «كيف تجري العملية؟» حتى تقرير الإرسال',
+      ],
+    },
+    quality: {
+      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '87 tests automatisés (Pest)', 'CI GitHub Actions'],
+      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '87 automated tests (Pest)', 'GitHub Actions CI'],
+      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '87 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions'],
+    },
+    challenges: [
+      {
+        title: { fr: 'Ne jamais perdre une demande de devis', en: 'Never losing a quote request', ar: 'عدم ضياع أي طلب عرض سعر' },
+        text: {
+          fr: "La demande est enregistrée en base avant tout envoi d'e-mail. Les deux e-mails (agence et client) partent chacun de leur côté : si l'un échoue, l'autre part quand même, l'erreur est journalisée et le visiteur arrive bien sur la page de remerciement.",
+          en: 'The request is saved to the database before any email is sent. The two emails (agency and client) are sent separately: if one fails, the other still goes out, the error is logged and the visitor still reaches the thank-you page.',
+          ar: 'يُحفظ الطلب في قاعدة البيانات قبل إرسال أي بريد إلكتروني. وتُرسل الرسالتان (إلى الوكالة وإلى العميل) كلٌّ على حدة: إذا فشلت إحداهما تُرسل الأخرى، ويُسجَّل الخطأ، ويصل الزائر إلى صفحة الشكر.',
+        },
+      },
+      {
+        title: { fr: 'Une mise en ligne sans SSH', en: 'Deploying without SSH', ar: 'النشر دون SSH' },
+        text: {
+          fr: "L'hébergeur cPanel ne donne ni SSH ni Node. J'ai écrit des scripts qui construisent le paquet complet (application et dossier public séparés, schéma SQL pour phpMyAdmin), puis des paquets correctifs qui ne contiennent que les fichiers modifiés depuis la version en ligne.",
+          en: 'The cPanel host provides neither SSH nor Node. I wrote scripts that build the full package (application and public folder kept apart, SQL schema for phpMyAdmin), then patch packages that only contain the files changed since the live version.',
+          ar: 'لا توفّر استضافة cPanel لا SSH ولا Node. لذلك كتبتُ سكربتات تبني الحزمة الكاملة (التطبيق والمجلد العام منفصلان، ومخطط SQL لـ phpMyAdmin)، ثم حزمًا تصحيحية لا تضم إلا الملفات المعدَّلة منذ النسخة المنشورة.',
+        },
+      },
+      {
+        title: { fr: 'Suivre les retours du client', en: "Following the client's feedback", ar: 'مواكبة ملاحظات العميل' },
+        text: {
+          fr: "Après la première version, l'agence a ajouté les SMS internationaux, abandonné l'e-mailing et retiré son adresse et ses horaires. Chaque retour a fait l'objet d'une pull request testée, et les tests vérifient que les mentions retirées n'apparaissent plus nulle part.",
+          en: 'After the first version, the agency added international SMS, dropped emailing and removed its address and opening hours. Each change went through its own tested pull request, and the tests check that the removed mentions no longer appear anywhere.',
+          ar: 'بعد النسخة الأولى، أضافت الوكالة الرسائل الدولية، وتخلّت عن التسويق عبر البريد الإلكتروني، وحذفت عنوانها ومواعيد عملها. خُصّص لكل تعديل طلب دمج (pull request) مُختبَر، وتتحقق الاختبارات من أن العناصر المحذوفة لم تعد تظهر في أي مكان.',
+        },
+      },
+    ],
+    result: {
+      fr: 'Site en ligne et en production depuis décembre 2026.',
+      en: 'Site live in production since December 2026.',
+      ar: 'الموقع منشور في بيئة الإنتاج منذ ديسمبر 2026.',
+    },
+    cover: shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', {
+      fr: "Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et Espace client, et trois exemples de SMS (clinique, livraison, boutique)",
+      en: 'Sky Services Maroc home page: headline “Reach your customers by SMS, in Morocco and abroad”, Request a quote and Client area buttons, and three SMS examples (clinic, delivery, shop)',
+      ar: 'الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وفضاء العملاء، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)',
+    }),
+    gallery: [
+      shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية'),
+      shot('sky-services-maroc', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
+        fr: "Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien Espace client et bouton WhatsApp flottant",
+        en: 'Sky Services Maroc home page on mobile: collapsed menu, headline, Request a quote button, Client area link and floating WhatsApp button',
+        ar: 'الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط فضاء العملاء، وزر WhatsApp العائم',
+      }),
+      shot('sky-services-maroc', 'offres', 'desktop', 'Offres SMS', 'SMS offers', 'عروض SMS', {
+        fr: "Page Services de Sky Services Maroc : quatre cartes numérotées pour les offres SMS au Maroc, SMS internationaux, nom d'expéditeur personnalisé et rapport d'envoi",
+        en: 'Sky Services Maroc services page: four numbered cards for the SMS offers in Morocco, international SMS, custom sender name and delivery report',
+        ar: 'صفحة الخدمات لـ Sky Services Maroc: أربع بطاقات مرقّمة لعروض SMS داخل المغرب، والرسائل الدولية، واسم المرسِل المخصّص، وتقرير الإرسال',
+      }),
+      shot('sky-services-maroc', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
+        fr: 'Formulaire de demande de devis de Sky Services Maroc : nom, société, téléphone, e-mail, service souhaité, volume estimé et message, avec les étapes « Comment ça se passe ? » et un encadré WhatsApp',
+        en: 'Sky Services Maroc quote request form: name, company, phone, email, service, estimated volume and message, next to the “How it works” steps and a WhatsApp box',
+        ar: 'نموذج طلب عرض سعر لدى Sky Services Maroc: الاسم، والشركة، والهاتف، والبريد الإلكتروني، والخدمة المطلوبة، والحجم التقديري، والرسالة، إلى جانب خطوات «كيف تجري العملية؟» وإطار WhatsApp',
+      }),
+      shot('sky-services-maroc', 'devis-mobile', 'mobile', 'Demande de devis sur mobile', 'Quote request on mobile', 'طلب عرض سعر على الجوّال', {
+        fr: 'Formulaire de demande de devis de Sky Services Maroc sur mobile, champs empilés sur une colonne',
+        en: 'Sky Services Maroc quote request form on mobile, fields stacked in a single column',
+        ar: 'نموذج طلب عرض سعر لدى Sky Services Maroc على الجوّال، بحقول مرتّبة في عمود واحد',
+      }),
+    ],
+  },
+  {
     slug: 'wardd-music',
     name: 'Wardd Music',
     featured: true,
