@@ -10,14 +10,16 @@
 // sector     client's sector, counted in About's "Secteurs couverts" (null: personal project or not counted)
 // url        live site (null when there is none) · linkLabel: translation key when the link isn't the live site (e.g. Behance)
 // repos      public repositories only ("Code" buttons)
-// cover      main screenshot · gallery: { src, kind: 'desktop' | 'mobile', label }
+// cover      main screenshot · gallery: { src, kind: 'desktop' | 'mobile', label, alt? }
+//            alt: what the screenshot shows, for screen readers (falls back to "<name> — <label>")
 // built      what was built · quality: SEO / quality checklist (optional)
 // challenges { title, text } pairs: the problem and how it was solved
 
-const shot = (slug, file, kind, fr, en, ar) => ({
+const shot = (slug, file, kind, fr, en, ar, alt) => ({
   src: `/images/projets/${slug}/${file}.webp`,
   kind,
   label: { fr, en, ar },
+  ...(alt && { alt }),
 });
 
 export const projects = [
