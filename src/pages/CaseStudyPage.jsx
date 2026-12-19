@@ -181,6 +181,24 @@ const CaseStudyPage = ({ slug }) => {
                 <p className="m-0">{pick(project.context)}</p>
               </Section>
 
+              {project.steps && (
+                <Section title={tp.steps}>
+                  <ol className="m-0 flex list-none flex-col gap-4 p-0">
+                    {project.steps.map((step, i) => (
+                      <li key={step.title.en} className="flex gap-4">
+                        <span aria-hidden="true" className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full border border-[var(--border-accent)] font-display text-sm font-semibold text-[var(--accent-light)]">
+                          {i + 1}
+                        </span>
+                        <div>
+                          <h3 className="m-0 font-display text-base font-semibold text-[var(--text)]">{pick(step.title)}</h3>
+                          <p className="m-0 mt-1 text-[0.95rem]">{pick(step.text)}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </Section>
+              )}
+
               <Section title={design ? tp.process : tp.built}>
                 <ul className="m-0 list-disc space-y-1.5 ps-5 marker:text-[var(--accent)]">
                   {pick(project.built).map((item) => <li key={item}>{item}</li>)}

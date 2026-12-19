@@ -12,6 +12,7 @@
 // repos      public repositories only ("Code" buttons)
 // cover      main screenshot · gallery: { src, kind: 'desktop' | 'mobile', label, alt? }
 //            alt: what the screenshot shows, for screen readers (falls back to "<name> — <label>")
+// steps      optional { title, text } pairs, in order: how the project was run, from brief to launch
 // built      what was built · quality: SEO / quality checklist (optional)
 // challenges { title, text } pairs: the problem and how it was solved
 
@@ -133,9 +134,9 @@ export const projects = [
     repos: [],
     type: { fr: 'Site vitrine · Laravel', en: 'Showcase website · Laravel', ar: 'موقع تعريفي · Laravel' },
     summary: {
-      fr: "Site vitrine pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis avec e-mails automatiques, WhatsApp et accès à l'espace client.",
-      en: 'Showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests with automatic emails, WhatsApp and access to the client area.',
-      ar: 'موقع تعريفي لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلب عرض سعر مع رسائل بريد إلكتروني تلقائية، وWhatsApp، والوصول إلى فضاء العملاء.',
+      fr: "Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, WhatsApp et espace client. Déployé sur un hébergement cPanel.",
+      en: 'Laravel showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests saved to a MySQL database with automatic emails, WhatsApp and client area. Deployed on cPanel hosting.',
+      ar: 'موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وWhatsApp، وفضاء العملاء. منشور على استضافة cPanel.',
     },
     client: {
       fr: 'Agence de marketing mobile à Casablanca (Maroc), depuis 2013 · Freelance',
@@ -147,12 +148,62 @@ export const projects = [
       en: "Full-stack developer, from the brief to launch, including the client's feedback rounds.",
       ar: 'مطوّر Full-Stack، من استلام المتطلبات إلى إطلاق الموقع، بما في ذلك تعديلات العميل.',
     },
-    stack: ['Laravel 13', 'PHP 8.3', 'Blade', 'Tailwind CSS 4', 'Alpine.js', 'Vite', 'MySQL', 'Pest'],
+    stack: ['Laravel 13', 'PHP 8.3', 'Blade', 'Tailwind CSS 4', 'Alpine.js', 'MySQL', 'Vite', 'Pest', 'GitHub Actions', 'cPanel'],
     context: {
       fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.",
       en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests, while keeping its clients’ access to their sending platform.',
       ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.',
     },
+    steps: [
+      {
+        title: { fr: 'Brief et contenus', en: 'Brief and content', ar: 'المتطلبات والمحتوى' },
+        text: {
+          fr: "Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp, adresse de la plateforme d'envoi pour l'espace client.",
+          en: "Gathering the company's information (business, offers, contact details) and a checklist of what the client had to send: logo, phone, WhatsApp number, address of the sending platform for the client area.",
+          ar: 'جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، وعنوان منصة الإرسال الخاصة بفضاء العملاء.',
+        },
+      },
+      {
+        title: { fr: 'Identité visuelle et maquette', en: 'Visual identity and layout', ar: 'الهوية البصرية والتصميم' },
+        text: {
+          fr: "Palette de bleus tirée du logo, logo redessiné en SVG, motif de bandes diagonales, polices Manrope et Inter auto-hébergées, favicons et image de partage générés à partir du logo.",
+          en: 'Blue palette taken from the logo, logo redrawn as SVG, diagonal stripes motif, self-hosted Manrope and Inter fonts, favicons and sharing image generated from the logo.',
+          ar: 'لوحة ألوان زرقاء مستوحاة من الشعار، وإعادة رسم الشعار بصيغة SVG، ونقشة خطوط مائلة، وخطوط Manrope وInter مستضافة ذاتيًا، وأيقونات وصورة مشاركة مولَّدة من الشعار.',
+        },
+      },
+      {
+        title: { fr: 'Développement Laravel', en: 'Laravel development', ar: 'التطوير بـ Laravel' },
+        text: {
+          fr: "Laravel 13 et PHP 8.3, vues Blade en composants réutilisables (bulle SMS, onglets, formulaires), Tailwind CSS 4 et Alpine.js compilés avec Vite. Base MySQL pour les demandes de devis, les sessions, le cache et la file d'attente. E-mails HTML lisibles même en mode sombre.",
+          en: 'Laravel 13 and PHP 8.3, Blade views built from reusable components (SMS bubble, tabs, forms), Tailwind CSS 4 and Alpine.js compiled with Vite. MySQL database for quote requests, sessions, cache and queue. HTML emails that stay readable in dark mode.',
+          ar: 'Laravel 13 وPHP 8.3، وواجهات Blade مبنية من مكوّنات قابلة لإعادة الاستخدام (فقاعة SMS، والتبويبات، والنماذج)، وTailwind CSS 4 وAlpine.js مُجمَّعة بـ Vite. قاعدة بيانات MySQL لطلبات عروض الأسعار والجلسات والتخزين المؤقت وقائمة الانتظار. ورسائل بريد بصيغة HTML تبقى مقروءة في الوضع الداكن.',
+        },
+      },
+      {
+        title: { fr: 'Tests, CI et SEO', en: 'Tests, CI and SEO', ar: 'الاختبارات والتكامل المستمر وتحسين محركات البحث' },
+        text: {
+          fr: "87 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : JSON-LD LocalBusiness, FAQPage et BreadcrumbList, sitemap et robots.txt générés, Open Graph.",
+          en: '87 Pest tests, code style checked by Laravel Pint, and GitHub Actions running the build and tests on PHP 8.3 (production) and 8.5 on every pull request. SEO: LocalBusiness, FAQPage and BreadcrumbList JSON-LD, generated sitemap and robots.txt, Open Graph.',
+          ar: '87 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: JSON-LD من نوع LocalBusiness وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.',
+        },
+      },
+      {
+        title: { fr: 'Retours du client', en: 'Client feedback', ar: 'ملاحظات العميل' },
+        text: {
+          fr: "Une session de retours après la première version : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, rapport d'envoi mis en avant. Une pull request par sujet.",
+          en: 'One feedback round after the first version: international SMS added, emailing removed, address and opening hours hidden, delivery report highlighted. One pull request per topic.',
+          ar: 'جولة ملاحظات بعد النسخة الأولى: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإبراز تقرير الإرسال. طلب دمج واحد لكل موضوع.',
+        },
+      },
+      {
+        title: { fr: 'Mise en ligne sur cPanel', en: 'Going live on cPanel', ar: 'النشر على cPanel' },
+        text: {
+          fr: "Hébergement mutualisé cPanel sans SSH : PHP 8.3 via MultiPHP, base MySQL créée dans cPanel et schéma importé avec phpMyAdmin, application envoyée en archive par le gestionnaire de fichiers, certificat SSL Let's Encrypt (AutoSSL) et redirection vers https, boîte e-mail en SMTP sécurisé avec SPF, DKIM et DMARC.",
+          en: "Shared cPanel hosting with no SSH: PHP 8.3 through MultiPHP, MySQL database created in cPanel and schema imported with phpMyAdmin, app uploaded as an archive through the file manager, Let's Encrypt SSL certificate (AutoSSL) and https redirect, mailbox on secure SMTP with SPF, DKIM and DMARC.",
+          ar: 'استضافة مشتركة عبر cPanel دون SSH: PHP 8.3 عبر MultiPHP، وقاعدة بيانات MySQL أُنشئت في cPanel مع استيراد المخطط عبر phpMyAdmin، ورفع التطبيق كأرشيف عبر مدير الملفات، وشهادة SSL من Let\'s Encrypt (AutoSSL) مع إعادة التوجيه إلى https، وصندوق بريد عبر SMTP آمن مع SPF وDKIM وDMARC.',
+        },
+      },
+    ],
     built: {
       fr: [
         '5 pages : accueil, services, à propos, contact et politique de confidentialité',
@@ -183,9 +234,9 @@ export const projects = [
       ],
     },
     quality: {
-      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '87 tests automatisés (Pest)', 'CI GitHub Actions'],
-      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '87 automated tests (Pest)', 'GitHub Actions CI'],
-      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '87 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions'],
+      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '87 tests automatisés (Pest)', 'CI GitHub Actions', 'SSL Let’s Encrypt et HTTPS', 'SPF, DKIM et DMARC'],
+      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '87 automated tests (Pest)', 'GitHub Actions CI', 'Let’s Encrypt SSL and HTTPS', 'SPF, DKIM and DMARC'],
+      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '87 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions', 'شهادة SSL من Let’s Encrypt وHTTPS', 'SPF وDKIM وDMARC'],
     },
     challenges: [
       {
