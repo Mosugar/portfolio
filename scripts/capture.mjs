@@ -30,6 +30,17 @@ const PROJECTS = {
       { name: 'devis-mobile', vp: 'mobile', path: '/contact', section: '#devis' },
     ],
   },
+  'sky-services-maroc': {
+    url: 'https://skyservicesmaroc.com',
+    reducedMotion: 'reduce',
+    shots: [
+      { name: 'accueil', vp: 'desktop' },
+      { name: 'accueil-mobile', vp: 'mobile' },
+      { name: 'offres', vp: 'desktop', path: '/services', section: '#offres-sms' },
+      { name: 'devis', vp: 'desktop', path: '/demander-un-devis', section: 'form' },
+      { name: 'devis-mobile', vp: 'mobile', path: '/demander-un-devis', section: 'form' },
+    ],
+  },
   // warddstudio.ma is the Wardd Music studio's site (repo WARDD-V3). The Wardd Studio agency's
   // old site is offline, so its screenshots come from Behance instead (not captured here).
   'wardd-music': {
