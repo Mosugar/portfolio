@@ -12,6 +12,7 @@
 // repos      public repositories only ("Code" buttons)
 // cover      main screenshot · gallery: { src, kind: 'desktop' | 'mobile', label, alt? }
 //            alt: what the screenshot shows, for screen readers (falls back to "<name> — <label>")
+// steps      optional { title, text } pairs, in order: how the project was run, from brief to launch
 // built      what was built · quality: SEO / quality checklist (optional)
 // challenges { title, text } pairs: the problem and how it was solved
 
