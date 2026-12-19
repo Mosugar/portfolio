@@ -703,7 +703,7 @@ const translations = {
       count: '{n} مشروعًا منجزًا',
       viewCase: 'عرض دراسة الحالة',
       others: 'مشاريع أخرى',
-      inProgress: 'قيد التطوير',
+      inProgress: 'قيد الإنجاز',
       behance: 'أعمال التصميم على Behance',
     },
 
