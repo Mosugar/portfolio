@@ -414,7 +414,7 @@ export const projects = [
   {
     slug: 'recur',
     name: 'Recur',
-    featured: true,
+    featured: false,
     draft: false,
     year: '2026',
     sector: null,
