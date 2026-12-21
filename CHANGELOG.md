@@ -5,6 +5,31 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Foodle, in progress · [#55](https://github.com/Mosugar/portfolio/pull/55)
+- New featured project with an “In progress” badge, a preview link and a “Next steps” section instead of the result.
+- Recur moves from the featured cards to the other projects list; its case study stays online.
+
+### Sky Services Maroc · [#51](https://github.com/Mosugar/portfolio/pull/51), [#53](https://github.com/Mosugar/portfolio/pull/53)
+- New featured project with its case study, screenshots and share image, in FR, EN and AR.
+- Screenshots can carry a descriptive `alt` text, also used for `og:image:alt`.
+- New optional “Project steps” section on case studies, first used for Sky Services Maroc.
+
+### Lab — new pieces · [#49](https://github.com/Mosugar/portfolio/pull/49), [#50](https://github.com/Mosugar/portfolio/pull/50)
+- Three new pieces: market night, the love bouquet and the Eiffel Tower.
+- Each piece links to its own repository; small Instagram link at the top of `/lab`.
+
+### Google Analytics with consent · [#47](https://github.com/Mosugar/portfolio/pull/47)
+- Google Analytics 4, loaded only after the visitor clicks “Accept” in the new cookie banner (strict CNIL mode).
+- Consent can be withdrawn at any time from the “Cookies” link in the footer.
+
+### Lab · [#45](https://github.com/Mosugar/portfolio/pull/45)
+- New `/lab` page: a grid of creative coding pieces, each with its own page (`/lab/:slug`), video, explanation and link to the code.
+- First pieces: the rose and the black hole.
+- Lab added to the navigation, in FR, EN and AR, with prerendered pages and their own share image.
+
+### Dependencies · [#41](https://github.com/Mosugar/portfolio/pull/41)
+- Minor and patch updates from Dependabot, including React 19.3, Tailwind CSS 4.3 and GSAP 3.15.
+
 ### SEO — structured data · [#40](https://github.com/Mosugar/portfolio/pull/40)
 - `Person` and `WebSite` JSON-LD added to `index.html`, so search engines know who the site is about and link it to GitHub and LinkedIn.
 

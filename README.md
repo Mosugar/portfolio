@@ -27,12 +27,14 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 ## Features
 
 - **Sections:** Home, About, Skills, Journey (education & experience), Resume, Projects, Contact
-- **Case studies** — one page per project (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code
+- **Case studies** — one page per project (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code, plus an optional steps section and an “In progress” badge for unfinished projects
+- **Lab** — creative coding pieces (`/lab`), each with a video, a short explanation and a link to its code
 - **Sugar, the guide** — a small robot that offers an optional guided tour of the page
 - **FR / EN / AR** — full content translated, Arabic in right-to-left, one URL per language (`?lang=`), language remembered per visitor, no library
 - **Interactive details** — physics-driven folder (Matter.js), spotlight cards, holographic profile card, custom cursor, bubble sounds on skill hover (Web Audio API)
 - **Contact form** via Formspree, and the resume available to download
 - **SEO** — prerendered HTML per project with its own Open Graph image, sitemap, JSON-LD structured data
+- **Analytics** — Google Analytics 4, loaded only after consent in the cookie banner, consent can be withdrawn from the footer
 - **Accessibility** — keyboard focus styles, skip link, `prefers-reduced-motion` respected, labelled icon links
 - **Responsive** — checked at 375 px and 1440 px
 
@@ -68,6 +70,8 @@ npm run dev
 
 Then open [http://localhost:5173](http://localhost:5173).
 
+To turn on Google Analytics locally, copy `.env.example` to `.env` and set `VITE_GA_ID`. Left empty, analytics stays off.
+
 ### Scripts
 
 | Command | What it does |
@@ -76,6 +80,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 | `npm run lint` | ESLint |
 | `npm run build` | Production build, then `scripts/prerender.mjs` writes one HTML page per project (with its meta tags) and updates the sitemap |
 | `npm run preview` | Serves the production build locally |
+| `npm run ar:review` | Writes `RELECTURE_ARABE.md` with every Arabic string, to proofread them in one place |
 | `node scripts/capture.mjs [slug…]` | Takes the project screenshots from the live sites (WebP, needs `cwebp`) |
 | `node scripts/og-images.mjs` | Builds each project's 1200×630 social preview image |
 
@@ -91,13 +96,14 @@ The history of updates to the site is in [CHANGELOG.md](CHANGELOG.md).
 src/
   components/   # Page sections and reusable components
   context/      # Language context
-  data/         # Projects, skills and computed stats (single source of truth)
+  data/         # Projects, Lab pieces, skills and computed stats (single source of truth)
   hooks/        # Custom hooks
   i18n/         # FR / EN / AR translations
-  pages/        # Case study page
+  lib/          # Analytics and shared animation settings
+  pages/        # Case study, Lab and Lab piece pages
   router/       # Minimal client-side router
   styles/       # Global and component styles
-scripts/        # Prerender, screenshots and social images
+scripts/        # Prerender, screenshots, social images and Arabic review
 public/         # Static assets (fonts, images, resume)
 docs/           # README screenshots
 ```
