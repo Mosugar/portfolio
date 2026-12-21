@@ -96,13 +96,14 @@ The history of updates to the site is in [CHANGELOG.md](CHANGELOG.md).
 src/
   components/   # Page sections and reusable components
   context/      # Language context
-  data/         # Projects, skills and computed stats (single source of truth)
+  data/         # Projects, Lab pieces, skills and computed stats (single source of truth)
   hooks/        # Custom hooks
   i18n/         # FR / EN / AR translations
-  pages/        # Case study page
+  lib/          # Analytics and shared animation settings
+  pages/        # Case study, Lab and Lab piece pages
   router/       # Minimal client-side router
   styles/       # Global and component styles
-scripts/        # Prerender, screenshots and social images
+scripts/        # Prerender, screenshots, social images and Arabic review
 public/         # Static assets (fonts, images, resume)
 docs/           # README screenshots
 ```
