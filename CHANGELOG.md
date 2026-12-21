@@ -5,6 +5,9 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Dependencies · [#41](https://github.com/Mosugar/portfolio/pull/41)
+- Minor and patch updates from Dependabot, including React 19.3, Tailwind CSS 4.3 and GSAP 3.15.
+
 ### SEO — structured data · [#40](https://github.com/Mosugar/portfolio/pull/40)
 - `Person` and `WebSite` JSON-LD added to `index.html`, so search engines know who the site is about and link it to GitHub and LinkedIn.
 
