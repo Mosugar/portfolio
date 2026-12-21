@@ -5,6 +5,10 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Google Analytics with consent · [#47](https://github.com/Mosugar/portfolio/pull/47)
+- Google Analytics 4, loaded only after the visitor clicks “Accept” in the new cookie banner (strict CNIL mode).
+- Consent can be withdrawn at any time from the “Cookies” link in the footer.
+
 ### Lab · [#45](https://github.com/Mosugar/portfolio/pull/45)
 - New `/lab` page: a grid of creative coding pieces, each with its own page (`/lab/:slug`), video, explanation and link to the code.
 - First pieces: the rose and the black hole.
