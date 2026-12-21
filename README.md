@@ -78,6 +78,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 | `npm run lint` | ESLint |
 | `npm run build` | Production build, then `scripts/prerender.mjs` writes one HTML page per project (with its meta tags) and updates the sitemap |
 | `npm run preview` | Serves the production build locally |
+| `npm run ar:review` | Writes `RELECTURE_ARABE.md` with every Arabic string, to proofread them in one place |
 | `node scripts/capture.mjs [slug…]` | Takes the project screenshots from the live sites (WebP, needs `cwebp`) |
 | `node scripts/og-images.mjs` | Builds each project's 1200×630 social preview image |
 
