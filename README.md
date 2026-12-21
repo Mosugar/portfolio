@@ -70,6 +70,8 @@ npm run dev
 
 Then open [http://localhost:5173](http://localhost:5173).
 
+To turn on Google Analytics locally, copy `.env.example` to `.env` and set `VITE_GA_ID`. Left empty, analytics stays off.
+
 ### Scripts
 
 | Command | What it does |
