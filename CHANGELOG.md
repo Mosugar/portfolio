@@ -5,6 +5,11 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Sky Services Maroc · [#51](https://github.com/Mosugar/portfolio/pull/51), [#53](https://github.com/Mosugar/portfolio/pull/53)
+- New featured project with its case study, screenshots and share image, in FR, EN and AR.
+- Screenshots can carry a descriptive `alt` text, also used for `og:image:alt`.
+- New optional “Project steps” section on case studies, first used for Sky Services Maroc.
+
 ### Lab — new pieces · [#49](https://github.com/Mosugar/portfolio/pull/49), [#50](https://github.com/Mosugar/portfolio/pull/50)
 - Three new pieces: market night, the love bouquet and the Eiffel Tower.
 - Each piece links to its own repository; small Instagram link at the top of `/lab`.
