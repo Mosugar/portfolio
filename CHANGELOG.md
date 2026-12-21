@@ -5,6 +5,11 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Lab · [#45](https://github.com/Mosugar/portfolio/pull/45)
+- New `/lab` page: a grid of creative coding pieces, each with its own page (`/lab/:slug`), video, explanation and link to the code.
+- First pieces: the rose and the black hole.
+- Lab added to the navigation, in FR, EN and AR, with prerendered pages and their own share image.
+
 ### Dependencies · [#41](https://github.com/Mosugar/portfolio/pull/41)
 - Minor and patch updates from Dependabot, including React 19.3, Tailwind CSS 4.3 and GSAP 3.15.
 
