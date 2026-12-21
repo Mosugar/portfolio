@@ -2,7 +2,7 @@ const translations = {
   fr: {
     seo: {
       title: 'Mohamed Sekkar | Full-Stack Developer | Paris, France',
-      description: 'Full-Stack Developer based in Paris, France. 3+ ans à construire de vrais produits — React, Laravel, React Native. Disponible en alternance 2026.',
+      description: 'Full-Stack Developer based in Paris, France. 3+ ans à construire de vrais produits — React, Laravel, React Native. Disponible en alternance dès janvier 2027.',
     },
 
     nav: {
@@ -54,7 +54,7 @@ const translations = {
       ctaContact: 'Me contacter',
       folderLabel: 'Notes de Sugar 🍬',
       folderItems: [
-        'Dispo dès 2026 🗓',
+        'Dispo dès janvier 2027 🗓',
         'Paris & remote ✈',
         'React + Laravel 💻',
         'Mobile iOS/Android 📱',
@@ -166,9 +166,9 @@ const translations = {
       label: 'CV',
       h2a: 'Tout ce qu\'il faut',
       h2b: 'en une page.',
-      tagline: '3+ ans à construire de vrais produits. React, Laravel, React Native. Disponible pour une alternance de 12 mois en France dès 2026.',
+      tagline: '3+ ans à construire de vrais produits. React, Laravel, React Native. Disponible pour une alternance de 12 mois en France dès janvier 2027.',
       download: 'Télécharger le PDF',
-      available: 'Disponible en anglais · Mis à jour Nov. 2026',
+      available: 'Disponible en anglais · Mis à jour Déc. 2026',
       viewResume: 'Voir le CV',
       role: 'Développeur Full-Stack',
     },
@@ -260,9 +260,9 @@ const translations = {
         { title: "À propos", text: "25 ans, 3+ ans à construire de vrais produits pour de vrais clients." },
         { title: "Compétences", text: "{tools} outils en 5 domaines — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Parcours", text: "3 formations et 4 expériences, du stage au freelance." },
-        { title: "CV", text: "CV complet à télécharger — alternance disponible dès 2026." },
+        { title: "CV", text: "CV complet à télécharger — alternance disponible dès janvier 2027." },
         { title: "Projets", text: "{projects} projets réalisés. Clique sur un projet pour lire son étude de cas." },
-        { title: "Et voilà ! 🎉", text: "C'est la fin de la visite. Mohamed est dispo pour une alternance dès 2026. Je dis ça, je dis rien... 😉", isLast: true },
+        { title: "Et voilà ! 🎉", text: "C'est la fin de la visite. Mohamed est dispo pour une alternance dès janvier 2027. Je dis ça, je dis rien... 😉", isLast: true },
       ],
       takeTour: "Visite guidée",
       hint: "Besoin d'une visite ? 👋",
@@ -283,7 +283,7 @@ const translations = {
   en: {
     seo: {
       title: 'Mohamed Sekkar | Full-Stack Developer | Paris, France',
-      description: 'Full-Stack Developer based in Paris, France. 3+ years building real products with React, Laravel and React Native. Available for a work-study (alternance) from 2026.',
+      description: 'Full-Stack Developer based in Paris, France. 3+ years building real products with React, Laravel and React Native. Available for a work-study (alternance) from January 2027.',
     },
 
     nav: {
@@ -335,7 +335,7 @@ const translations = {
       ctaContact: 'Get in touch',
       folderLabel: "Sugar's notes 🍬",
       folderItems: [
-        'Available 2026 🗓',
+        'Available from January 2027 🗓',
         'Paris & remote ✈',
         'React + Laravel 💻',
         'iOS/Android mobile 📱',
@@ -447,9 +447,9 @@ const translations = {
       label: 'Resume',
       h2a: 'Everything you need',
       h2b: 'in one page.',
-      tagline: '3+ years building real products. React, Laravel, React Native. Available for a 12-month work-study in France starting 2026.',
+      tagline: '3+ years building real products. React, Laravel, React Native. Available for a 12-month work-study in France starting January 2027.',
       download: 'Download PDF',
-      available: 'Available in English · Updated Nov 2026',
+      available: 'Available in English · Updated Dec. 2026',
       viewResume: 'View Resume',
       role: 'Full-Stack Developer',
     },
@@ -541,9 +541,9 @@ const translations = {
         { title: "About", text: "25 y/o, 3+ years building real products for real clients." },
         { title: "Skills", text: "{tools} tools across 5 areas — React, React Native, Laravel, Spring Boot, PostgreSQL…" },
         { title: "Career", text: "3 programs and 4 roles, from internship to freelance." },
-        { title: "Resume", text: "Full CV ready to download — alternance starting 2026." },
+        { title: "Resume", text: "Full CV ready to download — alternance starting January 2027." },
         { title: "Projects", text: "{projects} projects built. Click one to read its case study." },
-        { title: "That's the tour! 🎉", text: "Mohamed's open for alternance starting 2026. Just putting that out there... 😉", isLast: true },
+        { title: "That's the tour! 🎉", text: "Mohamed's open for alternance starting January 2027. Just putting that out there... 😉", isLast: true },
       ],
       takeTour: "Take a tour",
       hint: "Want a quick tour? 👋",
@@ -566,7 +566,7 @@ const translations = {
   ar: {
     seo: {
       title: 'Mohamed Sekkar | مطوّر Full-Stack | باريس، فرنسا',
-      description: 'مطوّر Full-Stack مقيم في باريس، فرنسا. أكثر من 3 سنوات في بناء منتجات حقيقية بـ React وLaravel وReact Native. متاح لتكوين بالتناوب ابتداءً من 2026.',
+      description: 'مطوّر Full-Stack مقيم في باريس، فرنسا. أكثر من 3 سنوات في بناء منتجات حقيقية بـ React وLaravel وReact Native. متاح لتكوين بالتناوب ابتداءً من يناير 2027.',
     },
 
     nav: {
@@ -618,7 +618,7 @@ const translations = {
       ctaContact: 'تواصل معي',
       folderLabel: 'ملاحظات Sugar 🍬',
       folderItems: [
-        'متاح ابتداءً من 2026 🗓',
+        'متاح ابتداءً من يناير 2027 🗓',
         'باريس وعن بُعد ✈',
         'React + Laravel 💻',
         'تطبيقات iOS/Android 📱',
@@ -693,9 +693,9 @@ const translations = {
       label: 'السيرة الذاتية',
       h2a: 'كل ما تحتاج معرفته',
       h2b: 'في صفحة واحدة.',
-      tagline: 'أكثر من 3 سنوات في بناء منتجات حقيقية. React وLaravel وReact Native. متاح لتكوين بالتناوب لمدة 12 شهرًا في فرنسا ابتداءً من 2026.',
+      tagline: 'أكثر من 3 سنوات في بناء منتجات حقيقية. React وLaravel وReact Native. متاح لتكوين بالتناوب لمدة 12 شهرًا في فرنسا ابتداءً من يناير 2027.',
       download: 'تحميل ملف PDF',
-      available: 'متوفرة بالإنجليزية · آخر تحديث: نوفمبر 2026',
+      available: 'متوفرة بالإنجليزية · آخر تحديث: ديسمبر 2026',
       viewResume: 'عرض السيرة الذاتية',
       role: 'مطوّر Full-Stack',
     },
@@ -787,9 +787,9 @@ const translations = {
         { title: 'نبذة عني', text: '25 سنة، وأكثر من 3 سنوات في بناء منتجات حقيقية لعملاء حقيقيين.' },
         { title: 'المهارات', text: '{tools} أداة في 5 مجالات: React وReact Native وLaravel وSpring Boot وPostgreSQL…' },
         { title: 'المسار', text: '3 مسارات دراسية و4 تجارب مهنية، من التدريب إلى العمل الحر.' },
-        { title: 'السيرة الذاتية', text: 'سيرة ذاتية كاملة للتحميل، ومتاح لتكوين بالتناوب ابتداءً من 2026.' },
+        { title: 'السيرة الذاتية', text: 'سيرة ذاتية كاملة للتحميل، ومتاح لتكوين بالتناوب ابتداءً من يناير 2027.' },
         { title: 'المشاريع', text: '{projects} مشروعًا منجزًا. انقر على أي مشروع لقراءة دراسة الحالة.' },
-        { title: 'هذا كل شيء! 🎉', text: 'انتهت الجولة. محمد متاح لتكوين بالتناوب ابتداءً من 2026. أقول هذا فقط… 😉' },
+        { title: 'هذا كل شيء! 🎉', text: 'انتهت الجولة. محمد متاح لتكوين بالتناوب ابتداءً من يناير 2027. أقول هذا فقط… 😉' },
       ],
       takeTour: 'جولة تعريفية',
       hint: 'هل تحتاج إلى جولة؟ 👋',

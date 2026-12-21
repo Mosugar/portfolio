@@ -8,7 +8,7 @@ import { FALLBACK_LANG, OG_LOCALES, urlForLang } from '../i18n/languages';
 const SEO = ({
   title: pageTitle,
   description: pageDescription,
-  keywords = "Mohamed Sekkar, Full Stack Developer, React Developer, Laravel Developer, React Native, alternance 2026, Web Developer Paris, Web Developer France, MoSugar",
+  keywords = "Mohamed Sekkar, Full Stack Developer, React Developer, Laravel Developer, React Native, alternance 2027, Web Developer Paris, Web Developer France, MoSugar",
   image = "https://www.mohamedsekkar.com/og-image.png",
   url = "https://www.mohamedsekkar.com/",
   type = "website",
