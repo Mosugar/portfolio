@@ -5,6 +5,10 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Lab — new pieces · [#49](https://github.com/Mosugar/portfolio/pull/49), [#50](https://github.com/Mosugar/portfolio/pull/50)
+- Three new pieces: market night, the love bouquet and the Eiffel Tower.
+- Each piece links to its own repository; small Instagram link at the top of `/lab`.
+
 ### Google Analytics with consent · [#47](https://github.com/Mosugar/portfolio/pull/47)
 - Google Analytics 4, loaded only after the visitor clicks “Accept” in the new cookie banner (strict CNIL mode).
 - Consent can be withdrawn at any time from the “Cookies” link in the footer.
