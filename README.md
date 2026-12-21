@@ -34,6 +34,7 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 - **Interactive details** — physics-driven folder (Matter.js), spotlight cards, holographic profile card, custom cursor, bubble sounds on skill hover (Web Audio API)
 - **Contact form** via Formspree, and the resume available to download
 - **SEO** — prerendered HTML per project with its own Open Graph image, sitemap, JSON-LD structured data
+- **Analytics** — Google Analytics 4, loaded only after consent in the cookie banner, consent can be withdrawn from the footer
 - **Accessibility** — keyboard focus styles, skip link, `prefers-reduced-motion` respected, labelled icon links
 - **Responsive** — checked at 375 px and 1440 px
 
