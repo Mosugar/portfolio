@@ -28,6 +28,7 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 
 - **Sections:** Home, About, Skills, Journey (education & experience), Resume, Projects, Contact
 - **Case studies** — one page per project (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code
+- **Lab** — creative coding pieces (`/lab`), each with a video, a short explanation and a link to its code
 - **Sugar, the guide** — a small robot that offers an optional guided tour of the page
 - **FR / EN / AR** — full content translated, Arabic in right-to-left, one URL per language (`?lang=`), language remembered per visitor, no library
 - **Interactive details** — physics-driven folder (Matter.js), spotlight cards, holographic profile card, custom cursor, bubble sounds on skill hover (Web Audio API)
