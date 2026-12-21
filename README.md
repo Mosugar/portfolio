@@ -27,7 +27,7 @@ I'm currently studying for the **Concepteur Développeur d'Applications** profes
 ## Features
 
 - **Sections:** Home, About, Skills, Journey (education & experience), Resume, Projects, Contact
-- **Case studies** — one page per project, with an optional steps section and an “In progress” badge for unfinished ones (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code
+- **Case studies** — one page per project (`/projets/:slug`): context, role, approach, UX choices, screenshots, links to the live site and the code, plus an optional steps section and an “In progress” badge for unfinished projects
 - **Lab** — creative coding pieces (`/lab`), each with a video, a short explanation and a link to its code
 - **Sugar, the guide** — a small robot that offers an optional guided tour of the page
 - **FR / EN / AR** — full content translated, Arabic in right-to-left, one URL per language (`?lang=`), language remembered per visitor, no library
