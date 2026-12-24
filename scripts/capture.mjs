@@ -16,6 +16,7 @@ const VIEWPORTS = {
 };
 
 // path: page to open · section: CSS selector to scroll to (top of the page when omitted)
+// prepare: async (page, { browser, tmp }) => … clicks or file uploads before the shot
 // offset: space left above the section, 90px by default for sticky headers
 // wait: ms to let intros, preloaders and scroll animations finish
 // reducedMotion: 'reduce' stops autoplaying sliders from being caught mid-fade
@@ -71,6 +72,47 @@ const PROJECTS = {
       { name: 'sorties-mobile', vp: 'mobile', section: '#tracks' },
       { name: 'clips', vp: 'desktop', section: '#clips' },
       { name: 'artistes', vp: 'desktop', section: '#artists' },
+    ],
+  },
+  // The CV is always the site's own fictional example (Élise Garnier, companies marked "fictif"),
+  // never a real person's. The import and check shots read a PDF downloaded from that example.
+  'cv-builder': {
+    url: 'https://cv-ats-gratuit.vercel.app',
+    reducedMotion: 'reduce',
+    shots: [
+      { name: 'accueil', vp: 'desktop', path: '/fr' },
+      { name: 'accueil-mobile', vp: 'mobile', path: '/fr' },
+      {
+        name: 'editeur',
+        vp: 'desktop',
+        path: '/fr/editor',
+        prepare: async (page) => {
+          await page.getByRole('button', { name: 'Passer' }).click();
+          await page.getByRole('button', { name: 'Essayer avec un exemple' }).click();
+          await page.getByRole('button', { name: /Expérience/ }).first().click();
+          // Let the "Exemple chargé" toast go and the PDF preview render
+          await page.waitForTimeout(6000);
+        },
+      },
+      {
+        name: 'import',
+        vp: 'desktop',
+        path: '/fr/editor',
+        prepare: async (page, { browser, tmp }) => {
+          await page.getByRole('button', { name: /Importer mon ancien CV/ }).click();
+          await page.locator('input[type=file][accept*=pdf]').setInputFiles(await cvExamplePdf(browser, tmp));
+          await page.getByRole('button', { name: /trier en champs/ }).click();
+        },
+      },
+      {
+        name: 'test-cv',
+        vp: 'desktop',
+        path: '/fr/tester-cv-ats',
+        prepare: async (page, { browser, tmp }) => {
+          await page.locator('input[type=file][accept*=pdf]').setInputFiles(await cvExamplePdf(browser, tmp));
+          await page.getByText('Le texte, ligne par ligne').waitFor();
+        },
+      },
     ],
   },
   // Landing pages only: starting a chat asks for the camera, which a screenshot must never do
@@ -167,6 +209,25 @@ const dismissBanners = async (page) => {
   if (await decline.isVisible().catch(() => false)) await decline.click();
 };
 
+// CV Builder: download the PDF of its fictional example CV once, to feed the import and check pages
+let cvPdf;
+const cvExamplePdf = async (browser, tmp) => {
+  if (cvPdf) return cvPdf;
+  const context = await browser.newContext({ acceptDownloads: true });
+  const page = await context.newPage();
+  await page.goto('https://cv-ats-gratuit.vercel.app/fr/editor', { waitUntil: 'networkidle' });
+  await page.getByRole('button', { name: 'Passer' }).click();
+  await page.getByRole('button', { name: 'Essayer avec un exemple' }).click();
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: /Télécharger le PDF/ }).click();
+  // The example's fields are still unreplaced, so the site asks before downloading
+  await page.getByRole('button', { name: 'Télécharger quand même' }).click();
+  cvPdf = join(tmp, 'cv-exemple.pdf');
+  await (await download).saveAs(cvPdf);
+  await context.close();
+  return cvPdf;
+};
+
 const capture = async (browser, slug, { url, wait = 2500, reducedMotion = 'no-preference', shots }) => {
   const outDir = join('public/images/projets', slug);
   mkdirSync(outDir, { recursive: true });
@@ -180,6 +241,7 @@ const capture = async (browser, slug, { url, wait = 2500, reducedMotion = 'no-pr
     await page.waitForTimeout(wait);
     await dismissBanners(page);
     await warmUp(page);
+    if (shot.prepare) await shot.prepare(page, { browser, tmp });
     if (shot.section) {
       // Land just above the section so a sticky header doesn't cover its title
       await page.locator(shot.section).first().evaluate((el, offset) => {

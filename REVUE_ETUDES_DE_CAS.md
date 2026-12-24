@@ -16,10 +16,10 @@ Sources utilisées : les sites en ligne (pages, sections, balises, langue, respo
 | Clients freelance (2021 – aujourd'hui) | Repère RH, Sky Services Maroc, CSBA Law Firm, Smiley Dentist, Gourmet & Grove, Tirryaq (UI/UX design, validé) | « Projet freelance » dans le rôle, champ « Client » affiché. Le parcours cite ces projets |
 | Employeur | Stretched Web (poste de Développeur Frontend) | Pas de secteur |
 | Projet client en cours | Foodle (agence social media pour restaurants, aperçu Vercel) | Badge « En cours », lien « Voir l'aperçu », « Prochaines étapes » à la place du résultat. Écrit « Projet client » : à passer en « Freelance » si c'est le cas |
-| Projets personnels | Recur, Nexly | « Projet personnel », pas de secteur |
+| Projets personnels | Recur, Nexly, CV Builder (open source, avec Ali Yara) | « Projet personnel », pas de secteur. CV Builder : « Projet personnel open source, avec Ali Yara » |
 | Projets d'apprentissage | Pristine Dental, TL Global | Type « Projet personnel · Apprentissage », pas de champ client, aucun formulaire ni prise de rendez-vous présentés, pas de secteur |
 
-Chiffres calculés : **15 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
+Chiffres calculés : **16 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
 
 ---
 
@@ -58,7 +58,7 @@ Seuls les **résumés en 1 phrase** (`summary`) et les **types** (`type`) ont é
 | Non repris | « +300 stories », « 100+ projets lancés » | Chiffres affichés par l'agence sur son site, pas un résultat du projet |
 | Résultat | Le site a accompagné l'activité de l'agence ; hors ligne le temps de construire le nouveau, visible sur Behance | Ta consigne |
 
-## Nexly (projet phare, brouillon)
+## Nexly (autres projets depuis l'arrivée de CV Builder, brouillon)
 
 Repo `Mosugar/nexly` **privé** : pas de bouton « Code ». Le code a été lu pour établir la stack et les défis, sans rien en publier.
 
@@ -73,6 +73,27 @@ Repo `Mosugar/nexly` **privé** : pas de bouton « Code ». Le code a été lu p
 | Défi 4 | Déploiement OpenNext sur Workers, secrets dans Wrangler et jamais dans `.env` | Vérifié (README, `wrangler.jsonc`) |
 | Résultat | « En ligne depuis novembre 2026, en développement actif. » + badge « En cours » | Ta consigne. Domaine personnalisé : **pas pour l'instant** (`workers.dev`) |
 | Captures | Accueil (desktop et mobile), fonctionnalités, page Sécurité, version arabe | Uniquement les pages publiques : aucun chat lancé, ni caméra ni vérification de l'âge |
+
+## CV Builder (projet phare, brouillon)
+
+Repo public `Mosugar/cv-builder` : bouton « Code ». Textes écrits à partir du README, des releases v1.0.0 et v1.1.0, du code et du site en ligne. Rien n'a été modifié dans le repo.
+
+| Point | Ce que j'ai écrit | Source / à vérifier |
+|---|---|---|
+| Année, client | 2026 · « Projet personnel open source, avec Ali Yara » | Ta consigne. Repo créé le 23/12/2026, v1.0.0 le 23/12, v1.1.0 le 24/12 |
+| Rôle | « Ali Yara a créé la première version du projet. Je l'ai reprise, puis refondue et enrichie : nouvelle base React et TypeScript, design, génération du PDF, import, page de test, relecture et tests » | README (« Ali Yara, author of the first version ») et historique : 13 commits d'Ali Yara en novembre 2024 (prototype HTML, JavaScript et Tailwind), puis tous les commits de la refonte à ton nom. **Ali Yara a-t-il participé à la refonte de décembre 2026 ?** Si oui, le rôle est à nuancer |
+| Résumé | Se termine par « Réalisé avec Ali Yara, à partir de sa première version. » | Ajouté pour que le crédit reste visible en production, où le rôle et le client sont masqués tant que le projet est un brouillon |
+| Pronoms | Les textes évitent tout pronom genré pour Ali Yara (EN « who wrote the first version », AR « من إنشاء Ali Yara ») | Je ne connais pas ses pronoms. À ajuster si tu préfères |
+| Stack | React 19, TypeScript, Vite, Tailwind CSS 4, React-pdf, pdf.js, Zod, Vitest, Playwright, Vercel | `package.json` et README (outils principaux seulement). « React-pdf » est le nom du projet `@react-pdf/renderer` (le `@` s'affichait à l'envers en arabe) |
+| Contexte | Sites de CV payants au téléchargement ; CV soignés qui ressortent en texte désordonné | Ta consigne. Aucun site concurrent nommé |
+| Ce que j'ai construit | 8 étapes FR/EN sans compte ni filigrane, aperçu en direct du vrai PDF, PDF en vrai texte sur une colonne, import PDF/Word, page « Tester son CV », relecture avec avertissement de langue, plusieurs CV + export/import JSON | Vérifié dans le code (`src/cv/checks.ts`, `src/import/`, `src/pdf/CvDocument.tsx`) et sur le site |
+| Qualité | Tests Vitest et Playwright, CI, pages pré-rendues, clavier, `prefers-reduced-motion`, aucune requête vers un autre site | README, `.github/workflows/ci.yml`, test « no request leaves the site » |
+| Défi 1 | PDF lisible : vrai texte, polices intégrées, une colonne, ligatures désactivées, ordre intitulé / employeur / dates | Vérifié (`NO_LIGATURES` dans `CvDocument.tsx`, README) |
+| Défi 2 | Import dans le navigateur : pdf.js, `.docx` décompressé dans la page, tri par règles FR/EN, rien de réécrit, code chargé à la demande | Vérifié (`src/import/pdf.ts`, `docx.ts`, `lazy()` dans `ImportDialog.tsx`) |
+| Défi 3 | Confidentialité sans serveur : localStorage, pas de cookies ni de statistiques, test qui bloque toute requête externe | Vérifié (`tests/e2e/app.spec.ts`, `import.spec.ts`) |
+| Défi 4 | CI : lint, build, Vitest, Playwright ; relecture des PDF avec pdftotext, pdf.js et MuPDF | Vérifié (workflow CI, README) |
+| Résultat | En ligne depuis décembre 2026, MIT, première contribution extérieure fusionnée (PR #13), pas de promesse ATS | PR #13 de `mahabub407` fusionnée le 24/12/2026. Aucun chiffre d'utilisateurs, d'étoiles ni de score |
+| Captures | Accueil FR (desktop et mobile), éditeur à l'étape Expérience, import (« Vérifiez le tri »), page « Tester son CV » | Le CV montré est l'exemple fictif du site (Élise Garnier, e-mail example.com, entreprises marquées « fictif ») ; l'import et le test lisent un PDF téléchargé depuis cet exemple. Le bandeau « contenu d'exemple » est visible sur la capture de l'éditeur |
 
 ## CSBA Law Firm (client freelance, brouillon)
 

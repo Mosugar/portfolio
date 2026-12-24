@@ -1,6 +1,6 @@
 # Relecture de la version arabe
 
-Fichier généré par `npm run ar:review` à partir du code : 446 textes en arabe. Corrige l'arabe directement dans ce fichier
+Fichier généré par `npm run ar:review` à partir du code : 594 textes en arabe. Corrige l'arabe directement dans ce fichier
 (ou dans le code) et je reporte les corrections. Le français est là pour le contexte, il n'est pas à relire.
 
 ## Choix de traduction à valider
@@ -29,8 +29,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `seo.description`
 
-- FR : Full-Stack Developer based in Paris, France. 3+ ans à construire de vrais produits — React, Laravel, React Native. Disponible en alternance 2026.
-- AR : <span dir="rtl">مطوّر Full-Stack مقيم في باريس، فرنسا. أكثر من 3 سنوات في بناء منتجات حقيقية بـ React وLaravel وReact Native. متاح لتكوين بالتناوب ابتداءً من 2026.</span>
+- FR : Full-Stack Developer based in Paris, France. 3+ ans à construire de vrais produits — React, Laravel, React Native. Disponible en alternance dès janvier 2027.
+- AR : <span dir="rtl">مطوّر Full-Stack مقيم في باريس، فرنسا. أكثر من 3 سنوات في بناء منتجات حقيقية بـ React وLaravel وReact Native. متاح لتكوين بالتناوب ابتداءً من يناير 2027.</span>
 
 ## Interface · nav
 
@@ -63,6 +63,11 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Projets
 - AR : <span dir="rtl">المشاريع</span>
+
+### `nav.lab`
+
+- FR : Lab
+- AR : <span dir="rtl">المختبر</span>
 
 ### `nav.contact`
 
@@ -187,8 +192,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `about.p3`
 
-- FR : Je recherche une &lt;strong>alternance de 12 mois&lt;/strong> en France. 1 semaine à l'école, 3 semaines avec vous.
-- AR : <span dir="rtl">أبحث عن &lt;strong>تكوين بالتناوب لمدة 12 شهرًا&lt;/strong> في فرنسا: أسبوع في المدرسة، و3 أسابيع معكم.</span>
+- FR : Je recherche une &lt;strong>alternance de 12 mois&lt;/strong> en France. 1 jour en formation, 4 jours avec vous.
+- AR : <span dir="rtl">أبحث عن &lt;strong>تكوين بالتناوب لمدة 12 شهرًا&lt;/strong> في فرنسا: يوم واحد في التكوين، و4 أيام معكم.</span>
 
 ### `about.stat1`
 
@@ -227,8 +232,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `about.folderItems[0]`
 
-- FR : Dispo dès 2026 🗓
-- AR : <span dir="rtl">متاح ابتداءً من 2026 🗓</span>
+- FR : Dispo dès janvier 2027 🗓
+- AR : <span dir="rtl">متاح ابتداءً من يناير 2027 🗓</span>
 
 ### `about.folderItems[1]`
 
@@ -356,8 +361,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `experience.entries[0].description`
 
-- FR : Préparation du titre professionnel Concepteur Développeur d'Applications (Niveau 6, équivalent Bac+3) : architecture logicielle, développement web et mobile, bases de données SQL/NoSQL, développement sécurisé, tests et déploiement. À la recherche d'une alternance de 12 mois (1 semaine école / 3 semaines entreprise).
-- AR : <span dir="rtl">التحضير للشهادة المهنية «مصمّم ومطوّر تطبيقات» (CDA، المستوى 6، ما يعادل Bac+3): هندسة البرمجيات، وتطوير الويب والجوّال، وقواعد بيانات SQL وNoSQL، والتطوير الآمن، والاختبارات والنشر. أبحث عن تكوين بالتناوب لمدة 12 شهرًا (أسبوع في المدرسة / 3 أسابيع في الشركة).</span>
+- FR : Préparation du titre professionnel Concepteur Développeur d'Applications (Niveau 6, équivalent Bac+3) : architecture logicielle, développement web et mobile, bases de données SQL/NoSQL, développement sécurisé, tests et déploiement. À la recherche d'une alternance de 12 mois (1 jour en formation / 4 jours en entreprise).
+- AR : <span dir="rtl">التحضير للشهادة المهنية «مصمّم ومطوّر تطبيقات» (CDA، المستوى 6، ما يعادل Bac+3): هندسة البرمجيات، وتطوير الويب والجوّال، وقواعد بيانات SQL وNoSQL، والتطوير الآمن، والاختبارات والنشر. أبحث عن تكوين بالتناوب لمدة 12 شهرًا (يوم واحد في التكوين / 4 أيام في الشركة).</span>
 
 ### `experience.entries[1].title`
 
@@ -503,8 +508,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `resume.tagline`
 
-- FR : 3+ ans à construire de vrais produits. React, Laravel, React Native. Disponible pour une alternance de 12 mois en France dès 2026.
-- AR : <span dir="rtl">أكثر من 3 سنوات في بناء منتجات حقيقية. React وLaravel وReact Native. متاح لتكوين بالتناوب لمدة 12 شهرًا في فرنسا ابتداءً من 2026.</span>
+- FR : 3+ ans à construire de vrais produits. React, Laravel, React Native. Disponible pour une alternance de 12 mois en France dès janvier 2027.
+- AR : <span dir="rtl">أكثر من 3 سنوات في بناء منتجات حقيقية. React وLaravel وReact Native. متاح لتكوين بالتناوب لمدة 12 شهرًا في فرنسا ابتداءً من يناير 2027.</span>
 
 ### `resume.download`
 
@@ -513,8 +518,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `resume.available`
 
-- FR : Disponible en anglais · Mis à jour Nov. 2026
-- AR : <span dir="rtl">متوفرة بالإنجليزية · آخر تحديث: نوفمبر 2026</span>
+- FR : Disponible en anglais · Mis à jour Déc. 2026
+- AR : <span dir="rtl">متوفرة بالإنجليزية · آخر تحديث: ديسمبر 2026</span>
 
 ### `resume.viewResume`
 
@@ -561,7 +566,7 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 ### `works.inProgress`
 
 - FR : En cours
-- AR : <span dir="rtl">قيد التطوير</span>
+- AR : <span dir="rtl">قيد الإنجاز</span>
 
 ### `works.behance`
 
@@ -600,6 +605,11 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 - FR : Contexte et besoin
 - AR : <span dir="rtl">السياق والحاجة</span>
 
+### `project.steps`
+
+- FR : Les étapes du projet
+- AR : <span dir="rtl">مراحل المشروع</span>
+
 ### `project.built`
 
 - FR : Ce que j'ai construit
@@ -635,6 +645,11 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 - FR : Résultat
 - AR : <span dir="rtl">النتيجة</span>
 
+### `project.nextSteps`
+
+- FR : Prochaines étapes
+- AR : <span dir="rtl">الخطوات القادمة</span>
+
 ### `project.visit`
 
 - FR : Voir le site
@@ -644,6 +659,11 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Voir sur Behance
 - AR : <span dir="rtl">العرض على Behance</span>
+
+### `project.visitPreview`
+
+- FR : Voir l'aperçu
+- AR : <span dir="rtl">عرض المعاينة</span>
 
 ### `project.code`
 
@@ -674,6 +694,95 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Ce projet n'existe pas ou a changé d'adresse.
 - AR : <span dir="rtl">هذا المشروع غير موجود أو تغيّر رابطه.</span>
+
+## Interface · lab
+
+### `lab.label`
+
+- FR : Code créatif
+- AR : <span dir="rtl">برمجة إبداعية</span>
+
+### `lab.title`
+
+- FR : Lab
+- AR : <span dir="rtl">المختبر</span>
+
+### `lab.intro`
+
+- FR : Des visuels générés par le code. Chaque pièce est livrée avec son code source.
+- AR : <span dir="rtl">مرئيات يولّدها الكود. كل عمل يأتي مع شيفرته المصدرية.</span>
+
+### `lab.seoTitle`
+
+- FR : Lab — des visuels générés par le code | Mohamed Sekkar
+- AR : <span dir="rtl">المختبر — مرئيات يولّدها الكود | Mohamed Sekkar</span>
+
+### `lab.seoDescription`
+
+- FR : Des visuels générés par le code, chacun avec son code source : une rose en 3D faite du mot arabe أحبك, un trou noir en ray tracing écrit en C, un marché de Noël redessiné en caractères et un bouquet de « Je t’aime » en 124 langues et une tour Eiffel en Three.js.
+- AR : <span dir="rtl">مرئيات يولّدها الكود، كلٌّ منها مع شيفرته المصدرية: وردة ثلاثية الأبعاد مصنوعة من كلمة أحبك، وثقب أسود مرسوم بتتبّع الأشعة بلغة C، وسوق عيد الميلاد مُعاد رسمه بالحروف، وباقة من «أحبك» بـ124 لغة، وبرج إيفل بـ Three.js.</span>
+
+### `lab.open`
+
+- FR : Voir la pièce
+- AR : <span dir="rtl">عرض العمل</span>
+
+### `lab.howItWorks`
+
+- FR : Comment ça marche
+- AR : <span dir="rtl">كيف يعمل</span>
+
+### `lab.viewCode`
+
+- FR : Voir le code
+- AR : <span dir="rtl">عرض الشيفرة</span>
+
+### `lab.back`
+
+- FR : Retour au Lab
+- AR : <span dir="rtl">العودة إلى المختبر</span>
+
+### `lab.home`
+
+- FR : Retour à l'accueil
+- AR : <span dir="rtl">العودة إلى الرئيسية</span>
+
+### `lab.notFound`
+
+- FR : Pièce introuvable
+- AR : <span dir="rtl">العمل غير موجود</span>
+
+### `lab.notFoundText`
+
+- FR : Cette pièce n'existe pas ou a changé d'adresse.
+- AR : <span dir="rtl">هذا العمل غير موجود أو تغيّر رابطه.</span>
+
+## Interface · consent
+
+### `consent.label`
+
+- FR : Cookies et mesure d’audience
+- AR : <span dir="rtl">ملفات تعريف الارتباط وقياس الزيارات</span>
+
+### `consent.text`
+
+- FR : J'utilise Google Analytics pour savoir combien de personnes visitent le site et quelles pages les intéressent. Rien n'est enregistré sans votre accord.
+- AR : <span dir="rtl">أستخدم Google Analytics لمعرفة عدد زوّار الموقع والصفحات التي تهمّهم. لا يُحفظ أي شيء دون موافقتك.</span>
+
+### `consent.accept`
+
+- FR : Accepter
+- AR : <span dir="rtl">قبول</span>
+
+### `consent.refuse`
+
+- FR : Refuser
+- AR : <span dir="rtl">رفض</span>
+
+### `consent.manage`
+
+- FR : Cookies
+- AR : <span dir="rtl">ملفات تعريف الارتباط</span>
 
 ## Interface · footer
 
@@ -801,8 +910,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `tour.steps[4].text`
 
-- FR : CV complet à télécharger — alternance disponible dès 2026.
-- AR : <span dir="rtl">سيرة ذاتية كاملة للتحميل، ومتاح لتكوين بالتناوب ابتداءً من 2026.</span>
+- FR : CV complet à télécharger — alternance disponible dès janvier 2027.
+- AR : <span dir="rtl">سيرة ذاتية كاملة للتحميل، ومتاح لتكوين بالتناوب ابتداءً من يناير 2027.</span>
 
 ### `tour.steps[5].title`
 
@@ -821,8 +930,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `tour.steps[6].text`
 
-- FR : C'est la fin de la visite. Mohamed est dispo pour une alternance dès 2026. Je dis ça, je dis rien... 😉
-- AR : <span dir="rtl">انتهت الجولة. محمد متاح لتكوين بالتناوب ابتداءً من 2026. أقول هذا فقط… 😉</span>
+- FR : C'est la fin de la visite. Mohamed est dispo pour une alternance dès janvier 2027. Je dis ça, je dis rien... 😉
+- AR : <span dir="rtl">انتهت الجولة. محمد متاح لتكوين بالتناوب ابتداءً من يناير 2027. أقول هذا فقط… 😉</span>
 
 ### `tour.takeTour`
 
@@ -1020,6 +1129,450 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Demande de devis sur mobile
 - AR : <span dir="rtl">طلب عرض سعر على الجوّال</span>
+
+## Projet · Sky Services Maroc
+
+### `type`
+
+- FR : Site vitrine · Laravel
+- AR : <span dir="rtl">موقع تعريفي · Laravel</span>
+
+### `summary`
+
+- FR : Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, WhatsApp et espace client. Déployé sur un hébergement cPanel.
+- AR : <span dir="rtl">موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وWhatsApp، وفضاء العملاء. منشور على استضافة cPanel.</span>
+
+### `client`
+
+- FR : Agence de marketing mobile à Casablanca (Maroc), depuis 2013 · Freelance
+- AR : <span dir="rtl">وكالة للتسويق عبر الهاتف المحمول في الدار البيضاء (المغرب) منذ 2013 · عمل حر</span>
+
+### `role`
+
+- FR : Développeur full-stack, du brief à la mise en ligne, retours du client compris.
+- AR : <span dir="rtl">مطوّر Full-Stack، من استلام المتطلبات إلى إطلاق الموقع، بما في ذلك تعديلات العميل.</span>
+
+### `context`
+
+- FR : Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.
+- AR : <span dir="rtl">تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.</span>
+
+### `steps[0].title`
+
+- FR : Brief et contenus
+- AR : <span dir="rtl">المتطلبات والمحتوى</span>
+
+### `steps[0].text`
+
+- FR : Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp, adresse de la plateforme d'envoi pour l'espace client.
+- AR : <span dir="rtl">جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، وعنوان منصة الإرسال الخاصة بفضاء العملاء.</span>
+
+### `steps[1].title`
+
+- FR : Identité visuelle et maquette
+- AR : <span dir="rtl">الهوية البصرية والتصميم</span>
+
+### `steps[1].text`
+
+- FR : Palette de bleus tirée du logo, logo redessiné en SVG, motif de bandes diagonales, polices Manrope et Inter auto-hébergées, favicons et image de partage générés à partir du logo.
+- AR : <span dir="rtl">لوحة ألوان زرقاء مستوحاة من الشعار، وإعادة رسم الشعار بصيغة SVG، ونقشة خطوط مائلة، وخطوط Manrope وInter مستضافة ذاتيًا، وأيقونات وصورة مشاركة مولَّدة من الشعار.</span>
+
+### `steps[2].title`
+
+- FR : Développement Laravel
+- AR : <span dir="rtl">التطوير بـ Laravel</span>
+
+### `steps[2].text`
+
+- FR : Laravel 13 et PHP 8.3, vues Blade en composants réutilisables (bulle SMS, onglets, formulaires), Tailwind CSS 4 et Alpine.js compilés avec Vite. Base MySQL pour les demandes de devis, les sessions, le cache et la file d'attente. E-mails HTML lisibles même en mode sombre.
+- AR : <span dir="rtl">Laravel 13 وPHP 8.3، وواجهات Blade مبنية من مكوّنات قابلة لإعادة الاستخدام (فقاعة SMS، والتبويبات، والنماذج)، وTailwind CSS 4 وAlpine.js مُجمَّعة بـ Vite. قاعدة بيانات MySQL لطلبات عروض الأسعار والجلسات والتخزين المؤقت وقائمة الانتظار. ورسائل بريد بصيغة HTML تبقى مقروءة في الوضع الداكن.</span>
+
+### `steps[3].title`
+
+- FR : Tests, CI et SEO
+- AR : <span dir="rtl">الاختبارات والتكامل المستمر وتحسين محركات البحث</span>
+
+### `steps[3].text`
+
+- FR : 87 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : JSON-LD LocalBusiness, FAQPage et BreadcrumbList, sitemap et robots.txt générés, Open Graph.
+- AR : <span dir="rtl">87 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: JSON-LD من نوع LocalBusiness وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.</span>
+
+### `steps[4].title`
+
+- FR : Retours du client
+- AR : <span dir="rtl">ملاحظات العميل</span>
+
+### `steps[4].text`
+
+- FR : Une session de retours après la première version : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, rapport d'envoi mis en avant. Une pull request par sujet.
+- AR : <span dir="rtl">جولة ملاحظات بعد النسخة الأولى: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإبراز تقرير الإرسال. طلب دمج واحد لكل موضوع.</span>
+
+### `steps[5].title`
+
+- FR : Mise en ligne sur cPanel
+- AR : <span dir="rtl">النشر على cPanel</span>
+
+### `steps[5].text`
+
+- FR : Hébergement mutualisé cPanel sans SSH : PHP 8.3 via MultiPHP, base MySQL créée dans cPanel et schéma importé avec phpMyAdmin, application envoyée en archive par le gestionnaire de fichiers, certificat SSL Let's Encrypt (AutoSSL) et redirection vers https, boîte e-mail en SMTP sécurisé avec SPF, DKIM et DMARC.
+- AR : <span dir="rtl">استضافة مشتركة عبر cPanel دون SSH: PHP 8.3 عبر MultiPHP، وقاعدة بيانات MySQL أُنشئت في cPanel مع استيراد المخطط عبر phpMyAdmin، ورفع التطبيق كأرشيف عبر مدير الملفات، وشهادة SSL من Let's Encrypt (AutoSSL) مع إعادة التوجيه إلى https، وصندوق بريد عبر SMTP آمن مع SPF وDKIM وDMARC.</span>
+
+### `built[0]`
+
+- FR : 5 pages : accueil, services, à propos, contact et politique de confidentialité
+- AR : <span dir="rtl">5 صفحات: الرئيسية، والخدمات، ومن نحن، والتواصل، وسياسة الخصوصية</span>
+
+### `built[1]`
+
+- FR : Exemples de SMS dans le hero (clinique, livraison, boutique), affichés comme sur un téléphone
+- AR : <span dir="rtl">أمثلة لرسائل قصيرة في الواجهة (عيادة، توصيل، متجر)، معروضة كما تظهر على الهاتف</span>
+
+### `built[2]`
+
+- FR : Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier
+- AR : <span dir="rtl">تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح</span>
+
+### `built[3]`
+
+- FR : 4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi
+- AR : <span dir="rtl">4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال</span>
+
+### `built[4]`
+
+- FR : Formulaire de devis (service souhaité, volume estimé) : demande enregistrée, e-mail à l’agence et accusé de réception au client, anti-spam (honeypot + limite d’envois)
+- AR : <span dir="rtl">نموذج طلب عرض سعر (الخدمة المطلوبة، الحجم التقديري): يُحفظ الطلب، وتُرسل رسالة إلى الوكالة وإشعار استلام إلى العميل، مع حماية من الرسائل المزعجة (honeypot وحدّ لعدد الإرسالات)</span>
+
+### `built[5]`
+
+- FR : Bouton WhatsApp flottant avec message prérempli, et lien « Espace client » vers la plateforme d’envoi
+- AR : <span dir="rtl">زر WhatsApp عائم برسالة مُعدّة مسبقًا، ورابط «فضاء العملاء» نحو منصة الإرسال</span>
+
+### `built[6]`
+
+- FR : FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi
+- AR : <span dir="rtl">أسئلة شائعة وخطوات «كيف تجري العملية؟» حتى تقرير الإرسال</span>
+
+### `quality[0]`
+
+- FR : Sitemap et robots.txt dynamiques
+- AR : <span dir="rtl">Sitemap وملف robots.txt ديناميكيان</span>
+
+### `quality[1]`
+
+- FR : JSON-LD LocalBusiness et Open Graph
+- AR : <span dir="rtl">JSON-LD من نوع LocalBusiness وOpen Graph</span>
+
+### `quality[2]`
+
+- FR : Polices auto-hébergées
+- AR : <span dir="rtl">خطوط مستضافة ذاتيًا</span>
+
+### `quality[3]`
+
+- FR : Responsive et accessibilité
+- AR : <span dir="rtl">تصميم متجاوب وسهولة الوصول</span>
+
+### `quality[4]`
+
+- FR : 87 tests automatisés (Pest)
+- AR : <span dir="rtl">87 اختبارًا آليًا (Pest)</span>
+
+### `quality[5]`
+
+- FR : CI GitHub Actions
+- AR : <span dir="rtl">تكامل مستمر عبر GitHub Actions</span>
+
+### `quality[6]`
+
+- FR : SSL Let’s Encrypt et HTTPS
+- AR : <span dir="rtl">شهادة SSL من Let’s Encrypt وHTTPS</span>
+
+### `quality[7]`
+
+- FR : SPF, DKIM et DMARC
+- AR : <span dir="rtl">SPF وDKIM وDMARC</span>
+
+### `challenges[0].title`
+
+- FR : Ne jamais perdre une demande de devis
+- AR : <span dir="rtl">عدم ضياع أي طلب عرض سعر</span>
+
+### `challenges[0].text`
+
+- FR : La demande est enregistrée en base avant tout envoi d'e-mail. Les deux e-mails (agence et client) partent chacun de leur côté : si l'un échoue, l'autre part quand même, l'erreur est journalisée et le visiteur arrive bien sur la page de remerciement.
+- AR : <span dir="rtl">يُحفظ الطلب في قاعدة البيانات قبل إرسال أي بريد إلكتروني. وتُرسل الرسالتان (إلى الوكالة وإلى العميل) كلٌّ على حدة: إذا فشلت إحداهما تُرسل الأخرى، ويُسجَّل الخطأ، ويصل الزائر إلى صفحة الشكر.</span>
+
+### `challenges[1].title`
+
+- FR : Une mise en ligne sans SSH
+- AR : <span dir="rtl">النشر دون SSH</span>
+
+### `challenges[1].text`
+
+- FR : L'hébergeur cPanel ne donne ni SSH ni Node. J'ai écrit des scripts qui construisent le paquet complet (application et dossier public séparés, schéma SQL pour phpMyAdmin), puis des paquets correctifs qui ne contiennent que les fichiers modifiés depuis la version en ligne.
+- AR : <span dir="rtl">لا توفّر استضافة cPanel لا SSH ولا Node. لذلك كتبتُ سكربتات تبني الحزمة الكاملة (التطبيق والمجلد العام منفصلان، ومخطط SQL لـ phpMyAdmin)، ثم حزمًا تصحيحية لا تضم إلا الملفات المعدَّلة منذ النسخة المنشورة.</span>
+
+### `challenges[2].title`
+
+- FR : Suivre les retours du client
+- AR : <span dir="rtl">مواكبة ملاحظات العميل</span>
+
+### `challenges[2].text`
+
+- FR : Après la première version, l'agence a ajouté les SMS internationaux, abandonné l'e-mailing et retiré son adresse et ses horaires. Chaque retour a fait l'objet d'une pull request testée, et les tests vérifient que les mentions retirées n'apparaissent plus nulle part.
+- AR : <span dir="rtl">بعد النسخة الأولى، أضافت الوكالة الرسائل الدولية، وتخلّت عن التسويق عبر البريد الإلكتروني، وحذفت عنوانها ومواعيد عملها. خُصّص لكل تعديل طلب دمج (pull request) مُختبَر، وتتحقق الاختبارات من أن العناصر المحذوفة لم تعد تظهر في أي مكان.</span>
+
+### `result`
+
+- FR : Site en ligne et en production depuis décembre 2026.
+- AR : <span dir="rtl">الموقع منشور في بيئة الإنتاج منذ ديسمبر 2026.</span>
+
+### `cover.label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `cover.alt`
+
+- FR : Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et Espace client, et trois exemples de SMS (clinique, livraison, boutique)
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وفضاء العملاء، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)</span>
+
+### `gallery[0].label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `gallery[1].label`
+
+- FR : Accueil sur mobile
+- AR : <span dir="rtl">الصفحة الرئيسية على الجوّال</span>
+
+### `gallery[1].alt`
+
+- FR : Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien Espace client et bouton WhatsApp flottant
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط فضاء العملاء، وزر WhatsApp العائم</span>
+
+### `gallery[2].label`
+
+- FR : Offres SMS
+- AR : <span dir="rtl">عروض SMS</span>
+
+### `gallery[2].alt`
+
+- FR : Page Services de Sky Services Maroc : quatre cartes numérotées pour les offres SMS au Maroc, SMS internationaux, nom d'expéditeur personnalisé et rapport d'envoi
+- AR : <span dir="rtl">صفحة الخدمات لـ Sky Services Maroc: أربع بطاقات مرقّمة لعروض SMS داخل المغرب، والرسائل الدولية، واسم المرسِل المخصّص، وتقرير الإرسال</span>
+
+### `gallery[3].label`
+
+- FR : Demande de devis
+- AR : <span dir="rtl">طلب عرض سعر</span>
+
+### `gallery[3].alt`
+
+- FR : Formulaire de demande de devis de Sky Services Maroc : nom, société, téléphone, e-mail, service souhaité, volume estimé et message, avec les étapes « Comment ça se passe ? » et un encadré WhatsApp
+- AR : <span dir="rtl">نموذج طلب عرض سعر لدى Sky Services Maroc: الاسم، والشركة، والهاتف، والبريد الإلكتروني، والخدمة المطلوبة، والحجم التقديري، والرسالة، إلى جانب خطوات «كيف تجري العملية؟» وإطار WhatsApp</span>
+
+### `gallery[4].label`
+
+- FR : Demande de devis sur mobile
+- AR : <span dir="rtl">طلب عرض سعر على الجوّال</span>
+
+### `gallery[4].alt`
+
+- FR : Formulaire de demande de devis de Sky Services Maroc sur mobile, champs empilés sur une colonne
+- AR : <span dir="rtl">نموذج طلب عرض سعر لدى Sky Services Maroc على الجوّال، بحقول مرتّبة في عمود واحد</span>
+
+## Projet · Foodle
+
+### `type`
+
+- FR : Site vitrine · Next.js
+- AR : <span dir="rtl">موقع تعريفي · Next.js</span>
+
+### `summary`
+
+- FR : Site Next.js pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.
+- AR : <span dir="rtl">موقع مبني بـ Next.js لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.</span>
+
+### `client`
+
+- FR : Agence de social media pour restaurants au Maroc (foodle, par doodle) · Projet client
+- AR : <span dir="rtl">وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب (foodle، من doodle) · مشروع لعميل</span>
+
+### `role`
+
+- FR : Développeur front-end et full-stack : intégration de la maquette, animations, pages réalisations et formulaire de devis.
+- AR : <span dir="rtl">مطوّر واجهات أمامية وFull-Stack: تحويل التصميم إلى موقع، والحركات، وصفحات الأعمال، ونموذج طلب عرض السعر.</span>
+
+### `context`
+
+- FR : foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site en anglais qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.
+- AR : <span dir="rtl">تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع باللغة الإنجليزية يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.</span>
+
+### `built[0]`
+
+- FR : Accueil, page Réalisations, études de cas clients (Hollywood Café, Glovo) et page de demande de devis
+- AR : <span dir="rtl">الصفحة الرئيسية، وصفحة الأعمال، ودراسات حالة للعملاء (Hollywood Café وGlovo)، وصفحة طلب عرض سعر</span>
+
+### `built[1]`
+
+- FR : Hero interactif : maquette Instagram animée et orbe qui réagit à la voix d'une présentation audio
+- AR : <span dir="rtl">واجهة تفاعلية: نموذج Instagram متحرك، وكرة متحركة تتفاعل مع صوت تقديم صوتي</span>
+
+### `built[2]`
+
+- FR : Services, méthode animée au défilement, formules, témoignages et FAQ
+- AR : <span dir="rtl">الخدمات، وقسم المنهجية المتحرك مع التمرير، والباقات، والشهادات، والأسئلة الشائعة</span>
+
+### `built[3]`
+
+- FR : Mur de reels : aperçu au survol, puis lecture avec le son dans une visionneuse plein écran (photos et vidéos, navigation au clavier)
+- AR : <span dir="rtl">جدار مقاطع الريلز: معاينة عند تمرير المؤشر، ثم تشغيل بالصوت في عارض بملء الشاشة (صور ومقاطع فيديو، وتصفح بلوحة المفاتيح)</span>
+
+### `built[4]`
+
+- FR : Formulaire de devis : route API Next.js, validation côté serveur, honeypot, e-mail à l'agence et confirmation au client via Resend
+- AR : <span dir="rtl">نموذج طلب عرض سعر: مسار API في Next.js، وتحقق من البيانات على الخادم، وhoneypot، ورسالة إلى الوكالة وتأكيد للعميل عبر Resend</span>
+
+### `quality[0]`
+
+- FR : Pages pré-rendues (SSG)
+- AR : <span dir="rtl">صفحات مُولَّدة مسبقًا (SSG)</span>
+
+### `quality[1]`
+
+- FR : Polices optimisées avec next/font
+- AR : <span dir="rtl">خطوط محسَّنة عبر next/font</span>
+
+### `quality[2]`
+
+- FR : Aperçus flous pendant le chargement des photos
+- AR : <span dir="rtl">معاينات ضبابية أثناء تحميل الصور</span>
+
+### `quality[3]`
+
+- FR : prefers-reduced-motion respecté
+- AR : <span dir="rtl">احترام إعداد prefers-reduced-motion</span>
+
+### `quality[4]`
+
+- FR : Responsive
+- AR : <span dir="rtl">تصميم متجاوب</span>
+
+### `challenges[0].title`
+
+- FR : Un hero qui parle
+- AR : <span dir="rtl">واجهة تتكلّم</span>
+
+### `challenges[0].text`
+
+- FR : La présentation audio ne démarre qu'au clic du visiteur, car les navigateurs bloquent le son automatique. Pendant la lecture, la Web Audio API (AnalyserNode) mesure le volume de la voix et l'orbe grossit au même rythme.
+- AR : <span dir="rtl">لا يبدأ التقديم الصوتي إلا عند نقر الزائر، لأن المتصفحات تمنع تشغيل الصوت تلقائيًا. وأثناء التشغيل، تقيس Web Audio API (عبر AnalyserNode) مستوى الصوت، فتكبر الكرة بالإيقاع نفسه.</span>
+
+### `challenges[1].title`
+
+- FR : Beaucoup de photos et de vidéos
+- AR : <span dir="rtl">صور ومقاطع فيديو كثيرة</span>
+
+### `challenges[1].text`
+
+- FR : Photos en WebP avec un aperçu flou de 8 pixels intégré au code (généré avec ffmpeg) affiché pendant le chargement, vidéos muettes qui ne préchargent que leurs métadonnées, et pages de réalisations pré-rendues au build.
+- AR : <span dir="rtl">صور بصيغة WebP مع معاينة ضبابية بعرض 8 بكسلات مدمجة في الكود (مولَّدة بـ ffmpeg) تظهر أثناء التحميل، ومقاطع فيديو صامتة لا تحمّل مسبقًا إلا بياناتها الوصفية، وصفحات أعمال مولَّدة مسبقًا أثناء البناء.</span>
+
+### `challenges[2].title`
+
+- FR : Un formulaire fiable et sûr
+- AR : <span dir="rtl">نموذج موثوق وآمن</span>
+
+### `challenges[2].text`
+
+- FR : La route API vérifie chaque champ (obligatoire, longueur maximale, e-mail valide), échappe le texte saisi avant de l'insérer dans les e-mails et renvoie un message clair si l'envoi échoue. Next.js a aussi été mis à jour en 15.5.31 pour corriger la faille CVE-2025-66478.
+- AR : <span dir="rtl">يتحقق مسار API من كل حقل (إلزامي، وطول أقصى، وبريد إلكتروني صالح)، ويعالج النص المُدخل قبل إدراجه في الرسائل، ويُرجع رسالة واضحة إذا فشل الإرسال. كما حُدِّث Next.js إلى الإصدار 15.5.31 لسدّ الثغرة CVE-2025-66478.</span>
+
+### `nextSteps[0]`
+
+- FR : Compléter l'étude de cas Hollywood Café avec ses résultats chiffrés et le témoignage du gérant
+- AR : <span dir="rtl">استكمال دراسة حالة Hollywood Café بنتائجها الرقمية وشهادة مسيّرها</span>
+
+### `nextSteps[1]`
+
+- FR : Envoyer les demandes de devis à l'adresse de l'agence et vérifier son domaine dans Resend
+- AR : <span dir="rtl">توجيه طلبات عروض الأسعار إلى عنوان الوكالة والتحقق من نطاقها في Resend</span>
+
+### `nextSteps[2]`
+
+- FR : Mettre le site en ligne sur son nom de domaine définitif
+- AR : <span dir="rtl">إطلاق الموقع على اسم نطاقه النهائي</span>
+
+### `cover.label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `cover.alt`
+
+- FR : Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
+
+### `gallery[0].label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `gallery[0].alt`
+
+- FR : Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
+
+### `gallery[1].label`
+
+- FR : Accueil sur mobile
+- AR : <span dir="rtl">الصفحة الرئيسية على الجوّال</span>
+
+### `gallery[1].alt`
+
+- FR : Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 300+ restaurants » avec logos de marques
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «300+ مطعم» مع شعارات العلامات التجارية</span>
+
+### `gallery[2].label`
+
+- FR : Services
+- AR : <span dir="rtl">الخدمات</span>
+
+### `gallery[2].alt`
+
+- FR : Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux et le branding
+- AR : <span dir="rtl">قسم الخدمات لدى foodle: أربع بطاقات برتقالية مرقّمة لمقاطع الريلز والفيديو، والتصوير الفوتوغرافي للأطباق، وإدارة شبكات التواصل الاجتماعي، والهوية البصرية</span>
+
+### `gallery[3].label`
+
+- FR : Réalisations
+- AR : <span dir="rtl">الأعمال</span>
+
+### `gallery[3].alt`
+
+- FR : Page « Our work » de foodle : deux cartes de projets clients, Hollywood Café (photos de brunch) et Glovo (pizza vue du dessus)
+- AR : <span dir="rtl">صفحة «Our work» لدى foodle: بطاقتان لمشروعين لعميلين، Hollywood Café (صور فطور متأخر) وGlovo (بيتزا من الأعلى)</span>
+
+### `gallery[4].label`
+
+- FR : Demande de devis
+- AR : <span dir="rtl">طلب عرض سعر</span>
+
+### `gallery[4].alt`
+
+- FR : Page de demande de devis de foodle : titre « Let’s fill your tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)
+- AR : <span dir="rtl">صفحة طلب عرض سعر لدى foodle: عنوان «Let’s fill your tables»، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)</span>
+
+### `gallery[5].label`
+
+- FR : Demande de devis sur mobile
+- AR : <span dir="rtl">طلب عرض سعر على الجوّال</span>
+
+### `gallery[5].alt`
+
+- FR : Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne
+- AR : <span dir="rtl">نموذج طلب عرض سعر لدى foodle على الجوّال، بحقول مرتّبة في عمود واحد</span>
 
 ## Projet · Wardd Music
 
@@ -1361,6 +1914,203 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Connexion et création de compte
 - AR : <span dir="rtl">تسجيل الدخول وإنشاء حساب</span>
+
+## Projet · CV Builder
+
+### `type`
+
+- FR : Application web open source · React · TypeScript
+- AR : <span dir="rtl">تطبيق ويب مفتوح المصدر · React · TypeScript</span>
+
+### `summary`
+
+- FR : Éditeur de CV gratuit et open source, en français et en anglais : sans compte ni filigrane, avec un aperçu en direct et un PDF en vrai texte, sur une seule colonne. Réalisé avec Ali Yara, à partir de sa première version.
+- AR : <span dir="rtl">محرّر سير ذاتية مجاني ومفتوح المصدر بالفرنسية والإنجليزية: دون حساب ولا علامة مائية، مع معاينة مباشرة وملف PDF بنص حقيقي على عمود واحد. انطلق المشروع من نسخة أولى من إنشاء Ali Yara، وأُنجز بالتعاون بيننا.</span>
+
+### `client`
+
+- FR : Projet personnel open source, avec Ali Yara
+- AR : <span dir="rtl">مشروع شخصي مفتوح المصدر، بالتعاون مع Ali Yara</span>
+
+### `role`
+
+- FR : Ali Yara a créé la première version du projet. Je l'ai reprise, puis refondue et enrichie : nouvelle base React et TypeScript, design, génération du PDF, import d'un ancien CV, page de test, relecture et tests automatisés.
+- AR : <span dir="rtl">النسخة الأولى من المشروع من إنشاء Ali Yara. ثم تولّيتُ المشروع، فأعدتُ تصميمه ووسّعتُه: قاعدة جديدة بـ React وTypeScript، والتصميم، وتوليد ملف PDF، واستيراد سيرة ذاتية قديمة، وصفحة الاختبار، وخطوة المراجعة، والاختبارات الآلية.</span>
+
+### `context`
+
+- FR : Beaucoup de sites de CV laissent remplir son CV gratuitement, puis demandent de payer au moment du téléchargement. Et beaucoup de CV très soignés ressortent en texte désordonné quand un logiciel les lit : colonnes mélangées, icônes, lettres collées. CV Builder propose un CV simple, gratuit jusqu'au bout, avec un texte qu'un logiciel peut lire dans le bon ordre.
+- AR : <span dir="rtl">تتيح كثير من مواقع السير الذاتية ملء السيرة مجانًا، ثم تطلب الدفع عند التحميل. كما أن كثيرًا من السير الذاتية الأنيقة تتحوّل إلى نص مبعثر عندما تقرؤها البرامج: أعمدة متداخلة، وأيقونات، وحروف ملتصقة. يقدّم CV Builder سيرة ذاتية بسيطة، مجانية حتى النهاية، بنص تستطيع البرامج قراءته بالترتيب الصحيح.</span>
+
+### `built[0]`
+
+- FR : Éditeur en 8 étapes courtes, en français et en anglais, sans compte, sans paiement et sans filigrane
+- AR : <span dir="rtl">محرّر من 8 خطوات قصيرة، بالفرنسية والإنجليزية، دون حساب ولا دفع ولا علامة مائية</span>
+
+### `built[1]`
+
+- FR : Aperçu en direct du vrai PDF, mis à jour pendant la saisie
+- AR : <span dir="rtl">معاينة مباشرة لملف PDF الحقيقي، تتحدّث أثناء الكتابة</span>
+
+### `built[2]`
+
+- FR : Téléchargement direct d’un PDF en vrai texte sélectionnable, sur une seule colonne, avec des titres standard
+- AR : <span dir="rtl">تحميل مباشر لملف PDF بنص حقيقي قابل للتحديد، على عمود واحد، بعناوين قياسية</span>
+
+### `built[3]`
+
+- FR : Import d'un ancien CV en PDF ou en Word (.docx) : le texte est trié en champs, à vérifier à côté du fichier d'origine
+- AR : <span dir="rtl">استيراد سيرة ذاتية قديمة من ملف PDF أو Word: يُوزَّع النص على الحقول، لمراجعته بجانب الملف الأصلي</span>
+
+### `built[4]`
+
+- FR : Page « Tester son CV » qui montre, ligne par ligne, le texte qu’un logiciel lit dans un CV
+- AR : <span dir="rtl">صفحة «اختبر سيرتك الذاتية» تعرض، سطرًا بسطر، النص الذي تقرؤه البرامج في السيرة الذاتية</span>
+
+### `built[5]`
+
+- FR : Relecture avec des avertissements simples, par exemple un texte écrit dans une autre langue que celle du CV, sans jamais rien changer à la place de l'utilisateur
+- AR : <span dir="rtl">خطوة مراجعة بتنبيهات بسيطة، منها مثلًا نص مكتوب بلغة غير لغة السيرة الذاتية، دون أي تعديل نيابةً عن المستخدم</span>
+
+### `built[6]`
+
+- FR : Plusieurs CV, enregistrés uniquement dans le navigateur, avec export et import JSON
+- AR : <span dir="rtl">عدة سير ذاتية، محفوظة في المتصفح فقط، مع التصدير والاستيراد بصيغة JSON</span>
+
+### `quality[0]`
+
+- FR : Tests unitaires (Vitest) et de bout en bout (Playwright)
+- AR : <span dir="rtl">اختبارات وحدات (Vitest) واختبارات شاملة (Playwright)</span>
+
+### `quality[1]`
+
+- FR : CI à chaque push et pull request
+- AR : <span dir="rtl">تكامل مستمر (CI) مع كل push وكل pull request</span>
+
+### `quality[2]`
+
+- FR : Pages pré-rendues avec Open Graph et hreflang
+- AR : <span dir="rtl">صفحات مُولَّدة مسبقًا مع Open Graph وhreflang</span>
+
+### `quality[3]`
+
+- FR : Navigation complète au clavier
+- AR : <span dir="rtl">تنقّل كامل بلوحة المفاتيح</span>
+
+### `quality[4]`
+
+- FR : prefers-reduced-motion respecté
+- AR : <span dir="rtl">احترام إعداد prefers-reduced-motion</span>
+
+### `quality[5]`
+
+- FR : Aucune requête vers un autre site
+- AR : <span dir="rtl">لا طلب إلى أي موقع آخر</span>
+
+### `challenges[0].title`
+
+- FR : Un PDF que les logiciels savent lire
+- AR : <span dir="rtl">ملف PDF تستطيع البرامج قراءته</span>
+
+### `challenges[0].text`
+
+- FR : Le PDF contient du vrai texte, avec des polices intégrées qui couvrent tous les accents français, sur une seule colonne, sans icônes ni tableaux. Les ligatures (fi, fl, ffi) sont désactivées dans chaque police : chaque lettre reste un caractère à part, et « office » ne devient pas un mot illisible. Chaque entrée se lit dans le même ordre (intitulé, employeur ou école, puis dates), pour que chaque date soit rattachée au bon poste.
+- AR : <span dir="rtl">يحتوي ملف PDF على نص حقيقي، بخطوط مدمجة تغطي جميع الحروف الفرنسية المُشكَّلة، على عمود واحد دون أيقونات ولا جداول. وقد عُطّلت الحروف المركّبة (fi وfl وffi) في كل الخطوط، فيبقى كل حرف رمزًا مستقلًا، ولا تتحوّل كلمة «office» إلى كلمة غير مقروءة. وتُقرأ كل خانة بالترتيب نفسه (المسمّى، ثم جهة العمل أو المؤسسة التعليمية، ثم التواريخ)، كي يُنسب كل تاريخ إلى الوظيفة الصحيحة.</span>
+
+### `challenges[1].title`
+
+- FR : Importer un ancien CV, sans rien envoyer
+- AR : <span dir="rtl">استيراد سيرة ذاتية قديمة دون إرسال أي شيء</span>
+
+### `challenges[1].text`
+
+- FR : Tout se passe dans le navigateur. Un PDF est lu avec pdf.js, en remettant le texte dans l'ordre de lecture ; un fichier Word est décompressé directement dans la page. Des règles simples, en français et en anglais, trient ensuite le texte en champs. Rien n'est réécrit, inventé ni perdu : les suppositions sont marquées « À vérifier », et le texte non placé est listé pour être déplacé à la main. Le code de l'import n'est téléchargé qu'au moment où l'on choisit un fichier.
+- AR : <span dir="rtl">يجري كل شيء داخل المتصفح. يُقرأ ملف PDF بمكتبة pdf.js مع إعادة النص إلى ترتيب القراءة، ويُفكّ ضغط ملف Word داخل الصفحة مباشرة. ثم توزّع قواعد بسيطة، بالفرنسية والإنجليزية، النص على الحقول. لا تُعاد صياغة أي شيء، ولا يُختلق شيء ولا يضيع: تُوسَم التخمينات بعبارة «للتحقق»، ويُعرض النص غير المصنَّف لنقله يدويًا. ولا تُحمَّل شيفرة الاستيراد إلا عند اختيار ملف.</span>
+
+### `challenges[2].title`
+
+- FR : La confidentialité, sans serveur
+- AR : <span dir="rtl">الخصوصية، دون خادم</span>
+
+### `challenges[2].text`
+
+- FR : Il n'y a ni backend, ni statistiques, ni cookies. Les CV sont enregistrés uniquement dans le navigateur (localStorage), et le PDF est généré sur l'appareil. Les polices et les noms de lieux (GeoNames) sont fournis avec l'application, et les noms de langues viennent du navigateur. Un test de bout en bout vérifie qu'aucune requête ne part vers un autre domaine, y compris pendant un import.
+- AR : <span dir="rtl">لا توجد واجهة خلفية ولا إحصائيات ولا ملفات تعريف ارتباط. تُحفظ السير الذاتية في المتصفح فقط (localStorage)، ويُولَّد ملف PDF على الجهاز. وتأتي الخطوط وأسماء الأماكن (GeoNames) مع التطبيق، بينما تأتي أسماء اللغات من المتصفح. ويتحقق اختبار شامل من عدم خروج أي طلب إلى نطاق آخر، حتى أثناء الاستيراد.</span>
+
+### `challenges[3].title`
+
+- FR : Des tests qui relisent le PDF
+- AR : <span dir="rtl">اختبارات تعيد قراءة ملف PDF</span>
+
+### `challenges[3].text`
+
+- FR : La CI lance le lint, le build, les tests unitaires (Vitest) et les tests de bout en bout (Playwright) à chaque push et pull request. Les tests Playwright remplissent un CV d'une page et un de trois pages, téléchargent les PDF et les lisent avec pdftotext : tout le contenu doit y être, dans le bon ordre, avec les accents intacts. Un test unitaire génère le CV dans chacune des huit polices et le relit avec deux lecteurs différents, pdf.js et MuPDF.
+- AR : <span dir="rtl">يشغّل التكامل المستمر (CI) فحص الشيفرة (lint) والبناء واختبارات الوحدات (Vitest) والاختبارات الشاملة (Playwright) مع كل push وكل pull request. تملأ اختبارات Playwright سيرة ذاتية من صفحة واحدة وأخرى من ثلاث صفحات، ثم تحمّل ملفات PDF وتقرؤها بأداة pdftotext: يجب أن يكون المحتوى كاملًا، بالترتيب الصحيح، مع سلامة الحروف المُشكَّلة. ويولّد اختبار وحدات السيرة الذاتية بكل خط من الخطوط الثمانية، ثم يعيد قراءتها بقارئين مختلفين، هما pdf.js وMuPDF.</span>
+
+### `result`
+
+- FR : En ligne depuis décembre 2026 et open source sous licence MIT. Une première contribution extérieure a déjà été fusionnée (PR #13 : la vérification de la langue étendue aux cours et aux sections personnalisées). Le site ne promet pas qu'un CV passera tous les logiciels de recrutement (ATS) : il montre ce qu'ils lisent, sans « score ATS ».
+- AR : <span dir="rtl">منشور منذ ديسمبر 2026، ومفتوح المصدر بترخيص MIT. وقد دُمجت بالفعل أول مساهمة خارجية (PR ‎#13: توسيع التحقق من اللغة ليشمل الدورات والأقسام المخصّصة). ولا يعد الموقع بأن تجتاز السيرة الذاتية جميع أنظمة تتبّع المترشحين (ATS)، بل يُظهر ما تقرؤه هذه الأنظمة، دون أي «تقييم ATS».</span>
+
+### `cover.label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `cover.alt`
+
+- FR : Accueil de CV Builder : titre « Un CV clair, lisible par les recruteurs comme par les logiciels. », boutons « Commencer mon CV » et « Importer mon ancien CV », et aperçu du CV d'exemple fictif d'Élise Garnier
+- AR : <span dir="rtl">الصفحة الرئيسية لـ CV Builder: عنوان «Un CV clair, lisible par les recruteurs comme par les logiciels.» (سيرة ذاتية واضحة يقرؤها مسؤولو التوظيف والبرامج على حدّ سواء)، وزرّا «Commencer mon CV» و«Importer mon ancien CV»، ومعاينة للسيرة الذاتية النموذجية الخيالية باسم Élise Garnier</span>
+
+### `gallery[0].label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `gallery[0].alt`
+
+- FR : Accueil de CV Builder : titre « Un CV clair, lisible par les recruteurs comme par les logiciels. », boutons « Commencer mon CV » et « Importer mon ancien CV », et aperçu du CV d'exemple fictif d'Élise Garnier
+- AR : <span dir="rtl">الصفحة الرئيسية لـ CV Builder: عنوان «Un CV clair, lisible par les recruteurs comme par les logiciels.» (سيرة ذاتية واضحة يقرؤها مسؤولو التوظيف والبرامج على حدّ سواء)، وزرّا «Commencer mon CV» و«Importer mon ancien CV»، ومعاينة للسيرة الذاتية النموذجية الخيالية باسم Élise Garnier</span>
+
+### `gallery[1].label`
+
+- FR : Accueil sur mobile
+- AR : <span dir="rtl">الصفحة الرئيسية على الجوّال</span>
+
+### `gallery[1].alt`
+
+- FR : Accueil de CV Builder sur mobile : titre, texte d'introduction, boutons « Commencer mon CV » et « Importer mon ancien CV » l'un sous l'autre, puis le haut du CV d'exemple fictif
+- AR : <span dir="rtl">الصفحة الرئيسية لـ CV Builder على الجوّال: العنوان، والنص التمهيدي، وزرّا «Commencer mon CV» و«Importer mon ancien CV» أحدهما تحت الآخر، ثم أعلى السيرة الذاتية النموذجية الخيالية</span>
+
+### `gallery[2].label`
+
+- FR : Éditeur avec un CV rempli
+- AR : <span dir="rtl">المحرّر مع سيرة ذاتية مكتملة</span>
+
+### `gallery[2].alt`
+
+- FR : Éditeur de CV Builder à l'étape Expérience : les huit étapes à gauche, deux postes du CV d'exemple fictif au centre, l'aperçu du PDF à droite, et un bandeau qui signale le contenu d'exemple restant
+- AR : <span dir="rtl">محرّر CV Builder في خطوة الخبرة: الخطوات الثماني على اليسار، ووظيفتان من السيرة الذاتية النموذجية الخيالية في الوسط، ومعاينة ملف PDF على اليمين، وشريط ينبّه إلى ما تبقّى من محتوى المثال</span>
+
+### `gallery[3].label`
+
+- FR : Import d'un ancien CV
+- AR : <span dir="rtl">استيراد سيرة ذاتية قديمة</span>
+
+### `gallery[3].alt`
+
+- FR : Import d'un ancien CV, étape « Vérifiez le tri » : à gauche chaque ligne du PDF avec le champ où elle a été placée, à droite le nouveau CV proposé (nom, intitulé, e-mail, téléphone, ville) et « Texte non placé (0) »
+- AR : <span dir="rtl">استيراد سيرة ذاتية قديمة، خطوة «Vérifiez le tri» (تحقّق من التصنيف): على اليسار كل سطر من ملف PDF مع الحقل الذي وُضع فيه، وعلى اليمين السيرة الذاتية الجديدة المقترحة (الاسم، والمسمّى، والبريد الإلكتروني، والهاتف، والمدينة) و«Texte non placé (0)»</span>
+
+### `gallery[4].label`
+
+- FR : Page « Tester son CV »
+- AR : <span dir="rtl">صفحة «اختبر سيرتك الذاتية»</span>
+
+### `gallery[4].alt`
+
+- FR : Page « Tester son CV » après le dépôt d'un PDF : 184 mots trouvés sur 1 page, aucun problème trouvé, puis le texte lu ligne par ligne, de haut en bas
+- AR : <span dir="rtl">صفحة «اختبر سيرتك الذاتية» بعد إيداع ملف PDF: العثور على 184 كلمة في صفحة واحدة، ولا مشكلة، ثم النص المقروء سطرًا بسطر من الأعلى إلى الأسفل</span>
 
 ## Projet · Nexly
 
