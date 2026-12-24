@@ -5,6 +5,11 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### CV Builder · [#65](https://github.com/Mosugar/portfolio/pull/65)
+- New featured project: CV Builder, a free, open source CV builder made with Ali Yara, with its case study, screenshots and share image, in FR, EN and AR (draft until the texts are reviewed).
+- Nexly moves from the featured cards to the other projects list; its case study stays online.
+- The screenshot script can click and upload files before a shot; a share image can show its whole cover when cropping would cut text.
+
 ### Foodle, in progress · [#55](https://github.com/Mosugar/portfolio/pull/55)
 - New featured project with an “In progress” badge, a preview link and a “Next steps” section instead of the result.
 - Recur moves from the featured cards to the other projects list; its case study stays online.
