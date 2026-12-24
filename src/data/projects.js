@@ -701,7 +701,7 @@ export const projects = [
       ar: 'النسخة الأولى من المشروع من إنشاء Ali Yara. ثم تولّيتُ المشروع، فأعدتُ تصميمه ووسّعتُه: قاعدة جديدة بـ React وTypeScript، والتصميم، وتوليد ملف PDF، واستيراد سيرة ذاتية قديمة، وصفحة الاختبار، وخطوة المراجعة، والاختبارات الآلية.',
     },
     // Main tools from the repo's package.json
-    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', '@react-pdf/renderer', 'pdf.js', 'Zod', 'Vitest', 'Playwright', 'Vercel'],
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'React-pdf', 'pdf.js', 'Zod', 'Vitest', 'Playwright', 'Vercel'],
     context: {
       fr: "Beaucoup de sites de CV laissent remplir son CV gratuitement, puis demandent de payer au moment du téléchargement. Et beaucoup de CV très soignés ressortent en texte désordonné quand un logiciel les lit : colonnes mélangées, icônes, lettres collées. CV Builder propose un CV simple, gratuit jusqu'au bout, avec un texte qu'un logiciel peut lire dans le bon ordre.",
       en: 'Many CV sites let you fill in your CV for free, then ask you to pay when you download it. And many nice-looking CVs come out as messy text when software reads them: mixed-up columns, icons, joined letters. CV Builder offers a simple CV, free all the way, with text that software can read in the right order.',
