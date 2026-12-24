@@ -808,7 +808,7 @@ export const projects = [
   {
     slug: 'nexly',
     name: 'Nexly',
-    featured: true,
+    featured: false,
     draft: true,
     status: 'in-progress',
     year: '2026',
