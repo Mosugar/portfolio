@@ -687,18 +687,18 @@ export const projects = [
     summary: {
       fr: "Éditeur de CV gratuit et open source, en français et en anglais : sans compte ni filigrane, avec un aperçu en direct et un PDF en vrai texte, sur une seule colonne. Réalisé avec Ali Yara, à partir de sa première version.",
       en: 'Free, open source CV builder in French and English: no account, no watermark, a live preview and a single-column PDF made of real text. Built with Ali Yara, who wrote the first version.',
-      ar: 'محرّر سير ذاتية مجاني ومفتوح المصدر بالفرنسية والإنجليزية: دون حساب ولا علامة مائية، مع معاينة مباشرة وملف PDF بنص حقيقي على عمود واحد. انطلق المشروع من نسخة أولى من إنشاء Ali Yara، وأُنجز بالتعاون بيننا.',
+      ar: 'محرّر سير ذاتية مجاني ومفتوح المصدر بالفرنسية والإنجليزية: دون حساب ولا علامة مائية، مع معاينة مباشرة وملف PDF بنص حقيقي على عمود واحد. انطلق المشروع من نسخة أولى من إنشاء Ali\u00A0Yara، وأُنجز بالتعاون بيننا.',
     },
     client: {
       fr: 'Projet personnel open source, avec Ali Yara',
       en: 'Personal open source project, with Ali Yara',
-      ar: 'مشروع شخصي مفتوح المصدر، بالتعاون مع Ali Yara',
+      ar: 'مشروع شخصي مفتوح المصدر، بالتعاون مع Ali\u00A0Yara',
     },
     // README "Authors": Ali Yara wrote the first version (HTML and JavaScript, 2024), rebuilt from December 2026
     role: {
       fr: "Ali Yara a créé la première version du projet. Je l'ai reprise, puis refondue et enrichie : nouvelle base React et TypeScript, design, génération du PDF, import d'un ancien CV, page de test, relecture et tests automatisés.",
       en: 'Ali Yara created the first version of the project. I took it over, then redesigned and extended it: a new React and TypeScript base, design, PDF generation, importing an old CV, the check page, the review step and automated tests.',
-      ar: 'النسخة الأولى من المشروع من إنشاء Ali Yara. ثم تولّيتُ المشروع، فأعدتُ تصميمه ووسّعتُه: قاعدة جديدة بـ React وTypeScript، والتصميم، وتوليد ملف PDF، واستيراد سيرة ذاتية قديمة، وصفحة الاختبار، وخطوة المراجعة، والاختبارات الآلية.',
+      ar: 'النسخة الأولى من المشروع من إنشاء Ali\u00A0Yara. ثم تولّيتُ المشروع، فأعدتُ تصميمه ووسّعتُه: قاعدة جديدة بـ React وTypeScript، والتصميم، وتوليد ملف PDF، واستيراد سيرة ذاتية قديمة، وصفحة الاختبار، وخطوة المراجعة، والاختبارات الآلية.',
     },
     // Main tools from the repo's package.json
     stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', 'React-pdf', 'pdf.js', 'Zod', 'Vitest', 'Playwright', 'Vercel'],
