@@ -31,6 +31,13 @@ const foodleHomeAlt = {
   ar: 'الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
 };
 
+// Same for CV Builder. The CV shown is the site's own fictional example, never a real person's.
+const cvBuilderHomeAlt = {
+  fr: "Accueil de CV Builder : titre « Un CV clair, lisible par les recruteurs comme par les logiciels. », boutons « Commencer mon CV » et « Importer mon ancien CV », et aperçu du CV d'exemple fictif d'Élise Garnier",
+  en: 'CV Builder home page: headline “Un CV clair, lisible par les recruteurs comme par les logiciels.” (a clear CV, readable by recruiters and software alike), “Commencer mon CV” and “Importer mon ancien CV” buttons, and a preview of the fictional example CV of Élise Garnier',
+  ar: 'الصفحة الرئيسية لـ CV Builder: عنوان «Un CV clair, lisible par les recruteurs comme par les logiciels.» (سيرة ذاتية واضحة يقرؤها مسؤولو التوظيف والبرامج على حدّ سواء)، وزرّا «Commencer mon CV» و«Importer mon ancien CV»، ومعاينة للسيرة الذاتية النموذجية الخيالية باسم Élise Garnier',
+};
+
 export const projects = [
   {
     slug: 'repere-rh',
@@ -665,6 +672,137 @@ export const projects = [
       shot('eljamai-couture', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية'),
       shot('eljamai-couture', 'collection', 'desktop', 'Collection avec filtres', 'Collection with filters', 'المجموعة مع عوامل التصفية'),
       shot('eljamai-couture', 'connexion', 'desktop', 'Connexion et création de compte', 'Sign-in and sign-up', 'تسجيل الدخول وإنشاء حساب'),
+    ],
+  },
+  {
+    slug: 'cv-builder',
+    name: 'CV Builder',
+    featured: true,
+    draft: true,
+    year: '2026',
+    sector: null,
+    url: 'https://cv-ats-gratuit.vercel.app',
+    repos: [{ label: 'cv-builder', url: 'https://github.com/Mosugar/cv-builder' }],
+    type: { fr: 'Application web open source · React · TypeScript', en: 'Open source web app · React · TypeScript', ar: 'تطبيق ويب مفتوح المصدر · React · TypeScript' },
+    summary: {
+      fr: "Éditeur de CV gratuit et open source, en français et en anglais : sans compte ni filigrane, avec un aperçu en direct et un PDF en vrai texte, sur une seule colonne. Réalisé avec Ali Yara, à partir de sa première version.",
+      en: 'Free, open source CV builder in French and English: no account, no watermark, a live preview and a single-column PDF made of real text. Built with Ali Yara, who wrote the first version.',
+      ar: 'محرّر سير ذاتية مجاني ومفتوح المصدر بالفرنسية والإنجليزية: دون حساب ولا علامة مائية، مع معاينة مباشرة وملف PDF بنص حقيقي على عمود واحد. انطلق المشروع من نسخة أولى من إنشاء Ali Yara، وأُنجز بالتعاون بيننا.',
+    },
+    client: {
+      fr: 'Projet personnel open source, avec Ali Yara',
+      en: 'Personal open source project, with Ali Yara',
+      ar: 'مشروع شخصي مفتوح المصدر، بالتعاون مع Ali Yara',
+    },
+    // README "Authors": Ali Yara wrote the first version (HTML and JavaScript, 2024), rebuilt from December 2026
+    role: {
+      fr: "Ali Yara a créé la première version du projet. Je l'ai reprise, puis refondue et enrichie : nouvelle base React et TypeScript, design, génération du PDF, import d'un ancien CV, page de test, relecture et tests automatisés.",
+      en: 'Ali Yara created the first version of the project. I took it over, then redesigned and extended it: a new React and TypeScript base, design, PDF generation, importing an old CV, the check page, the review step and automated tests.',
+      ar: 'النسخة الأولى من المشروع من إنشاء Ali Yara. ثم تولّيتُ المشروع، فأعدتُ تصميمه ووسّعتُه: قاعدة جديدة بـ React وTypeScript، والتصميم، وتوليد ملف PDF، واستيراد سيرة ذاتية قديمة، وصفحة الاختبار، وخطوة المراجعة، والاختبارات الآلية.',
+    },
+    // Main tools from the repo's package.json
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS 4', '@react-pdf/renderer', 'pdf.js', 'Zod', 'Vitest', 'Playwright', 'Vercel'],
+    context: {
+      fr: "Beaucoup de sites de CV laissent remplir son CV gratuitement, puis demandent de payer au moment du téléchargement. Et beaucoup de CV très soignés ressortent en texte désordonné quand un logiciel les lit : colonnes mélangées, icônes, lettres collées. CV Builder propose un CV simple, gratuit jusqu'au bout, avec un texte qu'un logiciel peut lire dans le bon ordre.",
+      en: 'Many CV sites let you fill in your CV for free, then ask you to pay when you download it. And many nice-looking CVs come out as messy text when software reads them: mixed-up columns, icons, joined letters. CV Builder offers a simple CV, free all the way, with text that software can read in the right order.',
+      ar: 'تتيح كثير من مواقع السير الذاتية ملء السيرة مجانًا، ثم تطلب الدفع عند التحميل. كما أن كثيرًا من السير الذاتية الأنيقة تتحوّل إلى نص مبعثر عندما تقرؤها البرامج: أعمدة متداخلة، وأيقونات، وحروف ملتصقة. يقدّم CV Builder سيرة ذاتية بسيطة، مجانية حتى النهاية، بنص تستطيع البرامج قراءته بالترتيب الصحيح.',
+    },
+    built: {
+      fr: [
+        'Éditeur en 8 étapes courtes, en français et en anglais, sans compte, sans paiement et sans filigrane',
+        'Aperçu en direct du vrai PDF, mis à jour pendant la saisie',
+        'Téléchargement direct d’un PDF en vrai texte sélectionnable, sur une seule colonne, avec des titres standard',
+        "Import d'un ancien CV en PDF ou en Word (.docx) : le texte est trié en champs, à vérifier à côté du fichier d'origine",
+        'Page « Tester son CV » qui montre, ligne par ligne, le texte qu’un logiciel lit dans un CV',
+        "Relecture avec des avertissements simples, par exemple un texte écrit dans une autre langue que celle du CV, sans jamais rien changer à la place de l'utilisateur",
+        'Plusieurs CV, enregistrés uniquement dans le navigateur, avec export et import JSON',
+      ],
+      en: [
+        'Editor in 8 short steps, in French and English, with no account, no payment and no watermark',
+        'Live preview of the real PDF, updated as you type',
+        'Direct download of a single-column PDF made of real, selectable text, with standard headings',
+        'Import of an old CV as a PDF or Word file (.docx): the text is sorted into fields, to check next to the original file',
+        '“Check your CV” page that shows, line by line, the text software reads in a CV',
+        'Review step with simple warnings, for example text written in a different language from the CV’s, without ever changing anything for the user',
+        'Several CVs, saved only in the browser, with JSON export and import',
+      ],
+      ar: [
+        'محرّر من 8 خطوات قصيرة، بالفرنسية والإنجليزية، دون حساب ولا دفع ولا علامة مائية',
+        'معاينة مباشرة لملف PDF الحقيقي، تتحدّث أثناء الكتابة',
+        'تحميل مباشر لملف PDF بنص حقيقي قابل للتحديد، على عمود واحد، بعناوين قياسية',
+        'استيراد سيرة ذاتية قديمة بصيغة PDF أو Word ‏(‎.docx): يُوزَّع النص على الحقول، لمراجعته بجانب الملف الأصلي',
+        'صفحة «اختبر سيرتك الذاتية» تعرض، سطرًا بسطر، النص الذي تقرؤه البرامج في السيرة الذاتية',
+        'خطوة مراجعة بتنبيهات بسيطة، منها مثلًا نص مكتوب بلغة غير لغة السيرة الذاتية، دون أي تعديل نيابةً عن المستخدم',
+        'عدة سير ذاتية، محفوظة في المتصفح فقط، مع التصدير والاستيراد بصيغة JSON',
+      ],
+    },
+    quality: {
+      fr: ['Tests unitaires (Vitest) et de bout en bout (Playwright)', 'CI à chaque push et pull request', 'Pages pré-rendues avec Open Graph et hreflang', 'Navigation complète au clavier', 'prefers-reduced-motion respecté', 'Aucune requête vers un autre site'],
+      en: ['Unit (Vitest) and end-to-end (Playwright) tests', 'CI on every push and pull request', 'Prerendered pages with Open Graph and hreflang', 'Full keyboard navigation', 'prefers-reduced-motion respected', 'No request to any other site'],
+      ar: ['اختبارات وحدات (Vitest) واختبارات شاملة (Playwright)', 'تكامل مستمر (CI) مع كل push وكل pull request', 'صفحات مُولَّدة مسبقًا مع Open Graph وhreflang', 'تنقّل كامل بلوحة المفاتيح', 'احترام إعداد prefers-reduced-motion', 'لا طلب إلى أي موقع آخر'],
+    },
+    challenges: [
+      {
+        title: { fr: 'Un PDF que les logiciels savent lire', en: 'A PDF that software can read', ar: 'ملف PDF تستطيع البرامج قراءته' },
+        text: {
+          fr: "Le PDF contient du vrai texte, avec des polices intégrées qui couvrent tous les accents français, sur une seule colonne, sans icônes ni tableaux. Les ligatures (fi, fl, ffi) sont désactivées dans chaque police : chaque lettre reste un caractère à part, et « office » ne devient pas un mot illisible. Chaque entrée se lit dans le même ordre (intitulé, employeur ou école, puis dates), pour que chaque date soit rattachée au bon poste.",
+          en: 'The PDF holds real text, with embedded fonts that cover every French accent, in a single column with no icons or tables. Ligatures (fi, fl, ffi) are turned off in every font, so each letter stays its own character and “office” doesn’t turn into an unreadable word. Every entry reads in the same order (title, employer or school, then dates), so each date is attached to the right job.',
+          ar: 'يحتوي ملف PDF على نص حقيقي، بخطوط مدمجة تغطي جميع الحروف الفرنسية المُشكَّلة، على عمود واحد دون أيقونات ولا جداول. وقد عُطّلت الحروف المركّبة (fi وfl وffi) في كل الخطوط، فيبقى كل حرف رمزًا مستقلًا، ولا تتحوّل كلمة «office» إلى كلمة غير مقروءة. وتُقرأ كل خانة بالترتيب نفسه (المسمّى، ثم جهة العمل أو المؤسسة التعليمية، ثم التواريخ)، كي يُنسب كل تاريخ إلى الوظيفة الصحيحة.',
+        },
+      },
+      {
+        title: { fr: 'Importer un ancien CV, sans rien envoyer', en: 'Importing an old CV without uploading anything', ar: 'استيراد سيرة ذاتية قديمة دون إرسال أي شيء' },
+        text: {
+          fr: "Tout se passe dans le navigateur. Un PDF est lu avec pdf.js, en remettant le texte dans l'ordre de lecture ; un fichier Word est décompressé directement dans la page. Des règles simples, en français et en anglais, trient ensuite le texte en champs. Rien n'est réécrit, inventé ni perdu : les suppositions sont marquées « À vérifier », et le texte non placé est listé pour être déplacé à la main. Le code de l'import n'est téléchargé qu'au moment où l'on choisit un fichier.",
+          en: 'Everything happens in the browser. A PDF is read with pdf.js, putting the text back in reading order; a Word file is unzipped right in the page. Simple rules, in French and English, then sort the text into fields. Nothing is rewritten, invented or lost: guesses are marked “Check”, and unplaced text is listed so it can be moved by hand. The import code is only downloaded when you choose a file.',
+          ar: 'يجري كل شيء داخل المتصفح. يُقرأ ملف PDF بمكتبة pdf.js مع إعادة النص إلى ترتيب القراءة، ويُفكّ ضغط ملف Word داخل الصفحة مباشرة. ثم توزّع قواعد بسيطة، بالفرنسية والإنجليزية، النص على الحقول. لا تُعاد صياغة أي شيء، ولا يُختلق شيء ولا يضيع: تُوسَم التخمينات بعبارة «للتحقق»، ويُعرض النص غير المصنَّف لنقله يدويًا. ولا تُحمَّل شيفرة الاستيراد إلا عند اختيار ملف.',
+        },
+      },
+      {
+        title: { fr: 'La confidentialité, sans serveur', en: 'Privacy, with no server', ar: 'الخصوصية، دون خادم' },
+        text: {
+          fr: "Il n'y a ni backend, ni statistiques, ni cookies. Les CV sont enregistrés uniquement dans le navigateur (localStorage), et le PDF est généré sur l'appareil. Les polices et les noms de lieux (GeoNames) sont fournis avec l'application, et les noms de langues viennent du navigateur. Un test de bout en bout vérifie qu'aucune requête ne part vers un autre domaine, y compris pendant un import.",
+          en: 'There is no backend, no analytics and no cookies. CVs are saved only in the browser (localStorage), and the PDF is generated on the device. Fonts and place names (GeoNames) ship with the app, and language names come from the browser. An end-to-end test checks that no request goes to any other domain, including during an import.',
+          ar: 'لا توجد واجهة خلفية ولا إحصائيات ولا ملفات تعريف ارتباط. تُحفظ السير الذاتية في المتصفح فقط (localStorage)، ويُولَّد ملف PDF على الجهاز. وتأتي الخطوط وأسماء الأماكن (GeoNames) مع التطبيق، بينما تأتي أسماء اللغات من المتصفح. ويتحقق اختبار شامل من عدم خروج أي طلب إلى نطاق آخر، حتى أثناء الاستيراد.',
+        },
+      },
+      {
+        title: { fr: 'Des tests qui relisent le PDF', en: 'Tests that read the PDF back', ar: 'اختبارات تعيد قراءة ملف PDF' },
+        text: {
+          fr: "La CI lance le lint, le build, les tests unitaires (Vitest) et les tests de bout en bout (Playwright) à chaque push et pull request. Les tests Playwright remplissent un CV d'une page et un de trois pages, téléchargent les PDF et les lisent avec pdftotext : tout le contenu doit y être, dans le bon ordre, avec les accents intacts. Un test unitaire génère le CV dans chacune des huit polices et le relit avec deux lecteurs différents, pdf.js et MuPDF.",
+          en: 'CI runs lint, build, unit tests (Vitest) and end-to-end tests (Playwright) on every push and pull request. The Playwright tests fill in a one-page and a three-page CV, download the PDFs and read them with pdftotext: all the content must be there, in the right order, with accents intact. A unit test renders the CV in each of the eight fonts and reads it back with two different parsers, pdf.js and MuPDF.',
+          ar: 'يشغّل التكامل المستمر (CI) فحص الشيفرة (lint) والبناء واختبارات الوحدات (Vitest) والاختبارات الشاملة (Playwright) مع كل push وكل pull request. تملأ اختبارات Playwright سيرة ذاتية من صفحة واحدة وأخرى من ثلاث صفحات، ثم تحمّل ملفات PDF وتقرؤها بأداة pdftotext: يجب أن يكون المحتوى كاملًا، بالترتيب الصحيح، مع سلامة الحروف المُشكَّلة. ويولّد اختبار وحدات السيرة الذاتية بكل خط من الخطوط الثمانية، ثم يعيد قراءتها بقارئين مختلفين، هما pdf.js وMuPDF.',
+        },
+      },
+    ],
+    result: {
+      fr: "En ligne depuis décembre 2026 et open source sous licence MIT. Une première contribution extérieure a déjà été fusionnée (PR #13 : la vérification de la langue étendue aux cours et aux sections personnalisées). Le site ne promet pas qu'un CV passera tous les logiciels de recrutement (ATS) : il montre ce qu'ils lisent, sans « score ATS ».",
+      en: 'Live since December 2026 and open source under the MIT licence. A first outside contribution has already been merged (PR #13: the language check extended to courses and custom sections). The site doesn’t promise that a CV will pass every applicant tracking system (ATS): it shows what they read, with no “ATS score”.',
+      ar: 'منشور منذ ديسمبر 2026، ومفتوح المصدر بترخيص MIT. وقد دُمجت بالفعل أول مساهمة خارجية (PR ‎#13: توسيع التحقق من اللغة ليشمل الدورات والأقسام المخصّصة). ولا يعد الموقع بأن تجتاز السيرة الذاتية جميع أنظمة تتبّع المترشحين (ATS)، بل يُظهر ما تقرؤه هذه الأنظمة، دون أي «تقييم ATS».',
+    },
+    cover: shot('cv-builder', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', cvBuilderHomeAlt),
+    gallery: [
+      shot('cv-builder', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', cvBuilderHomeAlt),
+      shot('cv-builder', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
+        fr: "Accueil de CV Builder sur mobile : titre, texte d'introduction, boutons « Commencer mon CV » et « Importer mon ancien CV » l'un sous l'autre, puis le haut du CV d'exemple fictif",
+        en: 'CV Builder home page on mobile: headline, intro text, “Commencer mon CV” and “Importer mon ancien CV” buttons stacked, then the top of the fictional example CV',
+        ar: 'الصفحة الرئيسية لـ CV Builder على الجوّال: العنوان، والنص التمهيدي، وزرّا «Commencer mon CV» و«Importer mon ancien CV» أحدهما تحت الآخر، ثم أعلى السيرة الذاتية النموذجية الخيالية',
+      }),
+      shot('cv-builder', 'editeur', 'desktop', 'Éditeur avec un CV rempli', 'Editor with a filled-in CV', 'المحرّر مع سيرة ذاتية مكتملة', {
+        fr: "Éditeur de CV Builder à l'étape Expérience : les huit étapes à gauche, deux postes du CV d'exemple fictif au centre, l'aperçu du PDF à droite, et un bandeau qui signale le contenu d'exemple restant",
+        en: 'CV Builder editor on the Experience step: the eight steps on the left, two jobs from the fictional example CV in the middle, the PDF preview on the right, and a banner pointing out the remaining example content',
+        ar: 'محرّر CV Builder في خطوة الخبرة: الخطوات الثماني على اليسار، ووظيفتان من السيرة الذاتية النموذجية الخيالية في الوسط، ومعاينة ملف PDF على اليمين، وشريط ينبّه إلى ما تبقّى من محتوى المثال',
+      }),
+      shot('cv-builder', 'import', 'desktop', "Import d'un ancien CV", 'Importing an old CV', 'استيراد سيرة ذاتية قديمة', {
+        fr: "Import d'un ancien CV, étape « Vérifiez le tri » : à gauche chaque ligne du PDF avec le champ où elle a été placée, à droite le nouveau CV proposé (nom, intitulé, e-mail, téléphone, ville) et « Texte non placé (0) »",
+        en: 'Importing an old CV, “Vérifiez le tri” (check the sorting) step: each line of the PDF on the left with the field it was placed in, the proposed new CV on the right (name, title, email, phone, city) and “Texte non placé (0)”',
+        ar: 'استيراد سيرة ذاتية قديمة، خطوة «Vérifiez le tri» (تحقّق من التصنيف): على اليسار كل سطر من ملف PDF مع الحقل الذي وُضع فيه، وعلى اليمين السيرة الذاتية الجديدة المقترحة (الاسم، والمسمّى، والبريد الإلكتروني، والهاتف، والمدينة) و«Texte non placé (0)»',
+      }),
+      shot('cv-builder', 'test-cv', 'desktop', 'Page « Tester son CV »', '“Check your CV” page', 'صفحة «اختبر سيرتك الذاتية»', {
+        fr: "Page « Tester son CV » après le dépôt d'un PDF : 184 mots trouvés sur 1 page, aucun problème trouvé, puis le texte lu ligne par ligne, de haut en bas",
+        en: '“Check your CV” page after dropping in a PDF: 184 words found on 1 page, no problems found, then the text as read line by line, top to bottom',
+        ar: 'صفحة «اختبر سيرتك الذاتية» بعد إيداع ملف PDF: العثور على 184 كلمة في صفحة واحدة، ولا مشكلة، ثم النص المقروء سطرًا بسطر من الأعلى إلى الأسفل',
+      }),
     ],
   },
   {
