@@ -19,7 +19,7 @@ Sources utilisées : les sites en ligne (pages, sections, balises, langue, respo
 | Projets personnels | Recur, Nexly, CV Builder (open source, avec Ali Yara) | « Projet personnel », pas de secteur. CV Builder : « Projet personnel open source, avec Ali Yara » |
 | Projets d'apprentissage | Pristine Dental, TL Global | Type « Projet personnel · Apprentissage », pas de champ client, aucun formulaire ni prise de rendez-vous présentés, pas de secteur |
 
-Chiffres calculés : **16 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
+Chiffres calculés : **17 projets réalisés**, **8 secteurs couverts** (formation et recrutement, marketing et communication, mode, musique, juridique, santé, restauration, livres).
 
 ---
 
@@ -73,6 +73,18 @@ Repo `Mosugar/nexly` **privé** : pas de bouton « Code ». Le code a été lu p
 | Défi 4 | Déploiement OpenNext sur Workers, secrets dans Wrangler et jamais dans `.env` | Vérifié (README, `wrangler.jsonc`) |
 | Résultat | « En ligne depuis novembre 2026, en développement actif. » + badge « En cours » | Ta consigne. Domaine personnalisé : **pas pour l'instant** (`workers.dev`) |
 | Captures | Accueil (desktop et mobile), fonctionnalités, page Sécurité, version arabe | Uniquement les pages publiques : aucun chat lancé, ni caméra ni vérification de l'âge |
+
+## Doodle Studios (projet phare en cours, brouillon)
+
+| Point | Ce qui est écrit | Source / à vérifier |
+|---|---|---|
+| Client | « Projet client », comme Foodle (même agence) | À passer en « Freelance » si c'est le cas |
+| Accord du studio | Le portfolio affiche un lien vers l'aperçu Vercel | **À confirmer** : le studio est-il d'accord pour que l'aperçu soit public avant le lancement ? |
+| Chiffres | 32 logos, 3 identités, 27 posts, 28 vidéos, 56 photos | Calculés par le site à partir de ses fichiers de contenu |
+| Rôle | Développement ; identité visuelle et réalisations du studio | Dépôt `doodle-studios` et PDF du studio |
+| Prochaines étapes | E-mails du formulaire, domaine définitif, mentions légales | À retirer une par une quand c'est fait |
+
+---
 
 ## CV Builder (projet phare, brouillon)
 

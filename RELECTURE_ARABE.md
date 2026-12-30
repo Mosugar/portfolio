@@ -1,6 +1,6 @@
 # Relecture de la version arabe
 
-Fichier généré par `npm run ar:review` à partir du code : 603 textes en arabe. Corrige l'arabe directement dans ce fichier
+Fichier généré par `npm run ar:review` à partir du code : 647 textes en arabe. Corrige l'arabe directement dans ce fichier
 (ou dans le code) et je reporte les corrections. Le français est là pour le contexte, il n'est pas à relire.
 
 ## Choix de traduction à valider
@@ -1618,6 +1618,228 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 - FR : Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne
 - AR : <span dir="rtl">نموذج طلب عرض سعر لدى foodle على الجوّال، بحقول مرتّبة في عمود واحد</span>
+
+## Projet · Doodle Studios
+
+### `type`
+
+- FR : Site portfolio · Next.js
+- AR : <span dir="rtl">موقع معرض أعمال · Next.js</span>
+
+### `summary`
+
+- FR : Site Next.js pour Doodle Studios, une agence créative au Maroc : son portfolio PDF de 35 pages transformé en site animé, avec visionneuse d'images, 28 vidéos, 56 photos et demande de projet par e-mail. En cours de finalisation.
+- AR : <span dir="rtl">موقع مبني بـ Next.js لـ Doodle Studios، وكالة إبداعية في المغرب: تحويل معرض أعمالها بصيغة PDF من 35 صفحة إلى موقع متحرك، مع عارض للصور، و28 مقطع فيديو، و56 صورة، وطلب مشروع عبر البريد الإلكتروني. في مرحلة الإنهاء.</span>
+
+### `client`
+
+- FR : Agence créative au Maroc : logos, identités visuelles, réseaux sociaux et vidéo · Projet client
+- AR : <span dir="rtl">وكالة إبداعية في المغرب: شعارات، وهويات بصرية، وشبكات التواصل الاجتماعي، وفيديو · مشروع لعميل</span>
+
+### `role`
+
+- FR : Développeur full-stack : passage du PDF au web, animations, visionneuses, formulaire, tests et mise en ligne. L'identité visuelle et les réalisations présentées sont celles du studio.
+- AR : <span dir="rtl">مطوّر Full-Stack: نقل ملف PDF إلى الويب، والحركات، والعارضات، والنموذج، والاختبارات، والنشر. أما الهوية البصرية والأعمال المعروضة فهي من إنجاز الاستوديو.</span>
+
+### `context`
+
+- FR : Doodle Studios présentait son travail dans un portfolio PDF de 35 pages : logos en arabe et en latin, identités de marque, posts, vidéos et photos. Le studio avait besoin d'un site fidèle à ce document, mais vivant : des animations, des vidéos qui se lisent sur place, des images à ouvrir en grand et un moyen simple de lancer un projet.
+- AR : <span dir="rtl">كانت Doodle Studios تعرض أعمالها في ملف PDF من 35 صفحة: شعارات عربية ولاتينية، وهويات بصرية، ومنشورات، ومقاطع فيديو، وصور. احتاج الاستوديو إلى موقع وفيّ لهذا الملف، لكنه حيّ: حركات، ومقاطع فيديو تُشغَّل في مكانها، وصور تُفتح بملء الشاشة، وطريقة بسيطة لبدء مشروع.</span>
+
+### `built[0]`
+
+- FR : 6 pages : accueil, logofolio, branding, réseaux sociaux, vidéo et photo, contact
+- AR : <span dir="rtl">6 صفحات: الرئيسية، والشعارات، والهويات البصرية، وشبكات التواصل، والفيديو والصور، والتواصل</span>
+
+### `built[1]`
+
+- FR : 32 logos à filtrer par type, 3 identités de marque, 27 posts, 28 vidéos et 56 photos
+- AR : <span dir="rtl">32 شعارًا مع التصفية حسب النوع، و3 هويات بصرية، و27 منشورًا، و28 مقطع فيديو، و56 صورة</span>
+
+### `built[2]`
+
+- FR : Visionneuse plein écran : flèches, balayage, zoom, clavier et bouton de fermeture
+- AR : <span dir="rtl">عارض بملء الشاشة: أسهم، وسحب، وتكبير، ولوحة مفاتيح، وزر إغلاق</span>
+
+### `built[3]`
+
+- FR : Vidéos YouTube et Google Drive lues sur place dès le premier clic, avec un lien de secours
+- AR : <span dir="rtl">مقاطع من YouTube وGoogle Drive تُشغَّل في مكانها من النقرة الأولى، مع رابط بديل</span>
+
+### `built[4]`
+
+- FR : Sur mobile : menu de sections collant et bouton « Lancer un projet » discret
+- AR : <span dir="rtl">على الجوّال: قائمة أقسام ثابتة وزر «ابدأ مشروعًا» غير مزعج</span>
+
+### `built[5]`
+
+- FR : Formulaire de projet : erreurs en français sous chaque champ, protection anti-spam et limite d’envois
+- AR : <span dir="rtl">نموذج مشروع: أخطاء بالفرنسية تحت كل حقل، وحماية من الرسائل المزعجة، وحدّ لعدد الإرسالات</span>
+
+### `quality[0]`
+
+- FR : En-têtes de sécurité et CSP
+- AR : <span dir="rtl">ترويسات أمان وCSP</span>
+
+### `quality[1]`
+
+- FR : Contraste WCAG AA vérifié automatiquement
+- AR : <span dir="rtl">تحقق آلي من التباين وفق WCAG AA</span>
+
+### `quality[2]`
+
+- FR : prefers-reduced-motion respecté
+- AR : <span dir="rtl">احترام إعداد prefers-reduced-motion</span>
+
+### `quality[3]`
+
+- FR : Contenu visible même sans JavaScript
+- AR : <span dir="rtl">محتوى ظاهر حتى دون JavaScript</span>
+
+### `quality[4]`
+
+- FR : Tests unitaires (Vitest) et contrôles du site (Playwright)
+- AR : <span dir="rtl">اختبارات وحدات (Vitest) وفحوص للموقع (Playwright)</span>
+
+### `quality[5]`
+
+- FR : CI GitHub Actions
+- AR : <span dir="rtl">تكامل مستمر عبر GitHub Actions</span>
+
+### `challenges[0].title`
+
+- FR : Rester fidèle au PDF
+- AR : <span dir="rtl">الوفاء لملف PDF</span>
+
+### `challenges[0].text`
+
+- FR : Chaque page du PDF est devenue une section du site, avec son titre, son étiquette et son numéro sur 35. J'ai mesuré la position des éléments dans le document, puis écrit un script Playwright qui photographie chaque section et la place à côté de la page d'origine pour repérer les écarts.
+- AR : <span dir="rtl">أصبحت كل صفحة من ملف PDF قسمًا في الموقع، بعنوانها ووسمها ورقمها من أصل 35. قستُ مواضع العناصر في الملف، ثم كتبتُ سكربت Playwright يلتقط صورة لكل قسم ويضعها بجانب الصفحة الأصلية لكشف الفروق.</span>
+
+### `challenges[1].title`
+
+- FR : Des pages longues, confortables sur mobile
+- AR : <span dir="rtl">صفحات طويلة ومريحة على الجوّال</span>
+
+### `challenges[1].text`
+
+- FR : Un portfolio pensé pour un écran large devient très long sur un téléphone. Un menu de sections reste en haut de l’écran, les vidéos passent en bandes à faire défiler et les espacements sont resserrés, sans retirer de contenu ni toucher à la version ordinateur.
+- AR : <span dir="rtl">يصبح معرض مصمَّم لشاشة عريضة طويلًا جدًا على الهاتف. لذلك تبقى قائمة الأقسام أعلى الشاشة، وتتحول مقاطع الفيديو إلى شرائط قابلة للتمرير، وتُقلَّص المسافات، دون حذف أي محتوى أو المساس بنسخة الحاسوب.</span>
+
+### `challenges[2].title`
+
+- FR : Un formulaire qui ne ment pas
+- AR : <span dir="rtl">نموذج لا يكذب</span>
+
+### `challenges[2].text`
+
+- FR : « Message envoyé » ne s'affiche que si le service d'e-mail confirme l'avoir accepté. Sinon, le visiteur voit une erreur claire et son texte reste en place. Le même schéma Zod valide les champs dans le navigateur et sur le serveur, et un double clic n'envoie qu'un seul message.
+- AR : <span dir="rtl">لا تظهر عبارة «أُرسلت الرسالة» إلا إذا أكدت خدمة البريد قبولها. وإلا يرى الزائر خطأً واضحًا ويبقى نصه في مكانه. ويتحقق مخطط Zod نفسه من الحقول في المتصفح وعلى الخادم، ولا يُرسل النقر المزدوج إلا رسالة واحدة.</span>
+
+### `nextSteps[0]`
+
+- FR : Activer l'envoi des e-mails du formulaire avec l'adresse du studio
+- AR : <span dir="rtl">تفعيل إرسال رسائل النموذج إلى عنوان الاستوديو</span>
+
+### `nextSteps[1]`
+
+- FR : Mettre le site en ligne sur son nom de domaine définitif
+- AR : <span dir="rtl">إطلاق الموقع على اسم نطاقه النهائي</span>
+
+### `nextSteps[2]`
+
+- FR : Compléter les mentions légales, puis ouvrir le site aux moteurs de recherche
+- AR : <span dir="rtl">استكمال البيانات القانونية، ثم فتح الموقع لمحركات البحث</span>
+
+### `cover.label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `cover.alt`
+
+- FR : Accueil de Doodle Studios : titre « Des marques qu’on n’oublie Jamais. » sur fond violet rayé, boutons « Voir nos projets » et « Lancer un projet », et compteur « 01 / 35 »
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Doodle Studios: عنوان «Des marques qu’on n’oublie Jamais.» (علامات لا تُنسى أبدًا) على خلفية بنفسجية مخططة، وزرّا «Voir nos projets» و«Lancer un projet»، وعدّاد «01 / 35»</span>
+
+### `gallery[0].label`
+
+- FR : Accueil
+- AR : <span dir="rtl">الصفحة الرئيسية</span>
+
+### `gallery[0].alt`
+
+- FR : Accueil de Doodle Studios : titre « Des marques qu’on n’oublie Jamais. » sur fond violet rayé, boutons « Voir nos projets » et « Lancer un projet », et compteur « 01 / 35 »
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Doodle Studios: عنوان «Des marques qu’on n’oublie Jamais.» (علامات لا تُنسى أبدًا) على خلفية بنفسجية مخططة، وزرّا «Voir nos projets» و«Lancer un projet»، وعدّاد «01 / 35»</span>
+
+### `gallery[1].label`
+
+- FR : Accueil sur mobile
+- AR : <span dir="rtl">الصفحة الرئيسية على الجوّال</span>
+
+### `gallery[1].alt`
+
+- FR : Accueil de Doodle Studios sur mobile : titre, deux boutons l'un sous l'autre et grand logo doodle en filigrane
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Doodle Studios على الجوّال: العنوان، وزرّان أحدهما تحت الآخر، وشعار doodle كبير باهت في الخلفية</span>
+
+### `gallery[2].label`
+
+- FR : Logofolio
+- AR : <span dir="rtl">معرض الشعارات</span>
+
+### `gallery[2].alt`
+
+- FR : Page Logofolio de Doodle Studios : titre, compteur « 32 Logos » et neuf cartes de logos en arabe et en latin
+- AR : <span dir="rtl">صفحة الشعارات لـ Doodle Studios: العنوان، وعدّاد «32 Logos»، وتسع بطاقات لشعارات عربية ولاتينية</span>
+
+### `gallery[3].label`
+
+- FR : Identité de marque
+- AR : <span dir="rtl">هوية بصرية</span>
+
+### `gallery[3].alt`
+
+- FR : Section Garean de la page Branding : fiche du projet sur fond violet et capture de la landing page
+- AR : <span dir="rtl">قسم Garean من صفحة الهويات البصرية: بطاقة المشروع على خلفية بنفسجية ولقطة من صفحة الهبوط</span>
+
+### `gallery[4].label`
+
+- FR : Réseaux sociaux
+- AR : <span dir="rtl">شبكات التواصل الاجتماعي</span>
+
+### `gallery[4].alt`
+
+- FR : Page Réseaux sociaux de Doodle Studios : titre, compteur « 27 Posts » et trois posts présentés comme sur Instagram
+- AR : <span dir="rtl">صفحة شبكات التواصل لـ Doodle Studios: العنوان، وعدّاد «27 Posts»، وثلاثة منشورات معروضة كما في Instagram</span>
+
+### `gallery[5].label`
+
+- FR : Vidéos
+- AR : <span dir="rtl">مقاطع الفيديو</span>
+
+### `gallery[5].alt`
+
+- FR : Section « Événements & Salons » de la page Vidéo : fiche à gauche et six vignettes de vidéos avec bouton de lecture
+- AR : <span dir="rtl">قسم «Événements & Salons» (الفعاليات والمعارض) من صفحة الفيديو: بطاقة معلومات على اليسار وست صور مصغّرة لمقاطع مع زر تشغيل</span>
+
+### `gallery[6].label`
+
+- FR : Visionneuse plein écran
+- AR : <span dir="rtl">عارض بملء الشاشة</span>
+
+### `gallery[6].alt`
+
+- FR : Visionneuse plein écran : logo en grand sur fond sombre, compteur « 4 / 32 », flèches, zoom et fermeture
+- AR : <span dir="rtl">عارض بملء الشاشة: شعار كبير على خلفية داكنة، وعدّاد «4 / 32»، وأسهم، وأزرار للتكبير والإغلاق</span>
+
+### `gallery[7].label`
+
+- FR : Vidéos sur mobile
+- AR : <span dir="rtl">مقاطع الفيديو على الجوّال</span>
+
+### `gallery[7].alt`
+
+- FR : Section vidéo sur mobile : menu de sections en haut, fiche du projet, vignettes à faire défiler et bouton « Lancer un projet »
+- AR : <span dir="rtl">قسم الفيديو على الجوّال: قائمة الأقسام في الأعلى، وبطاقة المشروع، وصور مصغّرة قابلة للتمرير، وزر «Lancer un projet» (ابدأ مشروعًا)</span>
 
 ## Projet · Wardd Music
 
