@@ -221,7 +221,8 @@ export const projects = [
     ],
     built: {
       fr: [
-        '5 pages : accueil, services, à propos, contact et politique de confidentialité',
+        '6 pages : accueil, services, à propos, références, contact et politique de confidentialité',
+        'Page Références avec 33 logos de clients, et bandeau défilant sur l’accueil',
         "Exemples de SMS dans le hero (clinique, livraison, boutique), affichés comme sur un téléphone",
         "Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier",
         "4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi",
@@ -230,7 +231,8 @@ export const projects = [
         'FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi',
       ],
       en: [
-        '5 pages: home, services, about, contact and privacy policy',
+        '6 pages: home, services, about, references, contact and privacy policy',
+        'References page with 33 client logos, and a scrolling strip on the home page',
         'SMS examples in the hero (clinic, delivery, shop), shown as on a phone',
         'Use-case tabs (prospecting, loyalty, debt collection, notifications), keyboard accessible',
         '4 SMS offers: Morocco, international, custom sender name and delivery report',
@@ -239,7 +241,8 @@ export const projects = [
         'FAQ and “How it works” steps, up to the delivery report',
       ],
       ar: [
-        '5 صفحات: الرئيسية، والخدمات، ومن نحن، والتواصل، وسياسة الخصوصية',
+        '6 صفحات: الرئيسية، والخدمات، ومن نحن، والمراجع، والتواصل، وسياسة الخصوصية',
+        'صفحة مراجع تضم شعارات 33 عميلًا، وشريط متحرك في الصفحة الرئيسية',
         'أمثلة لرسائل قصيرة في الواجهة (عيادة، توصيل، متجر)، معروضة كما تظهر على الهاتف',
         'تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح',
         '4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال',
@@ -300,6 +303,11 @@ export const projects = [
         fr: "Page Services de Sky Services Maroc : quatre cartes numérotées pour les offres SMS au Maroc, SMS internationaux, nom d'expéditeur personnalisé et rapport d'envoi",
         en: 'Sky Services Maroc services page: four numbered cards for the SMS offers in Morocco, international SMS, custom sender name and delivery report',
         ar: 'صفحة الخدمات لـ Sky Services Maroc: أربع بطاقات مرقّمة لعروض SMS داخل المغرب، والرسائل الدولية، واسم المرسِل المخصّص، وتقرير الإرسال',
+      }),
+      shot('sky-services-maroc', 'references', 'desktop', 'Références', 'References', 'المراجع', {
+        fr: 'Page Références de Sky Services Maroc : titre « Ils nous font confiance » et grille de logos de clients',
+        en: 'Sky Services Maroc references page: “Ils nous font confiance” (they trust us) headline and a grid of client logos',
+        ar: 'صفحة المراجع لـ Sky Services Maroc: عنوان «Ils nous font confiance» (يثقون بنا) وشبكة من شعارات العملاء',
       }),
       shot('sky-services-maroc', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
         fr: 'Formulaire de demande de devis de Sky Services Maroc : nom, société, téléphone, e-mail, service souhaité, volume estimé et message, avec les étapes « Comment ça se passe ? » et un encadré WhatsApp',

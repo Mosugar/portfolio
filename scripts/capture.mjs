@@ -39,6 +39,7 @@ const PROJECTS = {
       { name: 'accueil', vp: 'desktop' },
       { name: 'accueil-mobile', vp: 'mobile' },
       { name: 'offres', vp: 'desktop', path: '/services', section: '#offres-sms' },
+      { name: 'references', vp: 'desktop', path: '/references' },
       { name: 'devis', vp: 'desktop', path: '/demander-un-devis', section: 'form' },
       { name: 'devis-mobile', vp: 'mobile', path: '/demander-un-devis', section: 'form' },
     ],
