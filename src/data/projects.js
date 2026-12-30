@@ -31,6 +31,13 @@ const foodleHomeAlt = {
   ar: 'الصفحة الرئيسية لـ foodle: عنوان «Réseaux sociaux pour restaurants qui ramènent des clients bien réels» (تواصل اجتماعي للمطاعم يجلب زبائن حقيقيين) فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
 };
 
+// Same for Doodle Studios
+const doodleHomeAlt = {
+  fr: 'Accueil de Doodle Studios : titre « Des marques qu’on n’oublie Jamais. » sur fond violet rayé, boutons « Voir nos projets » et « Lancer un projet », et compteur « 01 / 35 »',
+  en: 'Doodle Studios home page: headline “Des marques qu’on n’oublie Jamais.” (brands you never forget) on a striped purple background, “Voir nos projets” and “Lancer un projet” buttons, and a “01 / 35” counter',
+  ar: 'الصفحة الرئيسية لـ Doodle Studios: عنوان «Des marques qu’on n’oublie Jamais.» (علامات لا تُنسى أبدًا) على خلفية بنفسجية مخططة، وزرّا «Voir nos projets» و«Lancer un projet»، وعدّاد «01 / 35»',
+};
+
 // Same for CV Builder. The CV shown is the site's own fictional example, never a real person's.
 const cvBuilderHomeAlt = {
   fr: "Accueil de CV Builder : titre « Un CV clair, lisible par les recruteurs comme par les logiciels. », boutons « Commencer mon CV » et « Importer mon ancien CV », et aperçu du CV d'exemple fictif d'Élise Garnier",
@@ -465,6 +472,153 @@ export const projects = [
         fr: 'Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne',
         en: 'foodle quote request form on mobile, fields stacked in a single column',
         ar: 'نموذج طلب عرض سعر لدى foodle على الجوّال، بحقول مرتّبة في عمود واحد',
+      }),
+    ],
+  },
+  {
+    slug: 'doodle-studios',
+    name: 'Doodle Studios',
+    featured: true,
+    draft: true,
+    status: 'in-progress',
+    year: '2026',
+    sector: 'marketing-communication',
+    url: 'https://doodle-studios.vercel.app/',
+    linkLabel: 'visitPreview',
+    repos: [],
+    type: { fr: 'Site portfolio · Next.js', en: 'Portfolio website · Next.js', ar: 'موقع معرض أعمال · Next.js' },
+    summary: {
+      fr: "Site Next.js pour Doodle Studios, une agence créative au Maroc : son portfolio PDF de 35 pages transformé en site animé, avec visionneuse d'images, 28 vidéos, 56 photos et demande de projet par e-mail. En cours de finalisation.",
+      en: 'Next.js website for Doodle Studios, a creative agency in Morocco: its 35-page PDF portfolio turned into an animated website, with an image viewer, 28 videos, 56 photos and project requests by email. Being finalised.',
+      ar: 'موقع مبني بـ Next.js لـ Doodle Studios، وكالة إبداعية في المغرب: تحويل معرض أعمالها بصيغة PDF من 35 صفحة إلى موقع متحرك، مع عارض للصور، و28 مقطع فيديو، و56 صورة، وطلب مشروع عبر البريد الإلكتروني. في مرحلة الإنهاء.',
+    },
+    client: {
+      fr: 'Agence créative au Maroc : logos, identités visuelles, réseaux sociaux et vidéo · Projet client',
+      en: 'Creative agency in Morocco: logos, visual identities, social media and video · Client project',
+      ar: 'وكالة إبداعية في المغرب: شعارات، وهويات بصرية، وشبكات التواصل الاجتماعي، وفيديو · مشروع لعميل',
+    },
+    role: {
+      fr: "Développeur full-stack : passage du PDF au web, animations, visionneuses, formulaire, tests et mise en ligne. L'identité visuelle et les réalisations présentées sont celles du studio.",
+      en: 'Full-stack developer: taking the PDF to the web, animations, viewers, form, tests and deployment. The visual identity and the work shown are the studio’s own.',
+      ar: 'مطوّر Full-Stack: نقل ملف PDF إلى الويب، والحركات، والعارضات، والنموذج، والاختبارات، والنشر. أما الهوية البصرية والأعمال المعروضة فهي من إنجاز الاستوديو.',
+    },
+    stack: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Motion', 'Zod', 'Resend', 'Playwright', 'Vitest', 'GitHub Actions', 'Vercel'],
+    context: {
+      fr: "Doodle Studios présentait son travail dans un portfolio PDF de 35 pages : logos en arabe et en latin, identités de marque, posts, vidéos et photos. Le studio avait besoin d'un site fidèle à ce document, mais vivant : des animations, des vidéos qui se lisent sur place, des images à ouvrir en grand et un moyen simple de lancer un projet.",
+      en: 'Doodle Studios presented its work in a 35-page PDF portfolio: Arabic and Latin logos, brand identities, posts, videos and photos. The studio needed a website faithful to that document, but alive: animations, videos that play in place, images that open full screen and a simple way to start a project.',
+      ar: 'كانت Doodle Studios تعرض أعمالها في ملف PDF من 35 صفحة: شعارات عربية ولاتينية، وهويات بصرية، ومنشورات، ومقاطع فيديو، وصور. احتاج الاستوديو إلى موقع وفيّ لهذا الملف، لكنه حيّ: حركات، ومقاطع فيديو تُشغَّل في مكانها، وصور تُفتح بملء الشاشة، وطريقة بسيطة لبدء مشروع.',
+    },
+    built: {
+      fr: [
+        '6 pages : accueil, logofolio, branding, réseaux sociaux, vidéo et photo, contact',
+        '32 logos à filtrer par type, 3 identités de marque, 27 posts, 28 vidéos et 56 photos',
+        'Visionneuse plein écran : flèches, balayage, zoom, clavier et bouton de fermeture',
+        'Vidéos YouTube et Google Drive lues sur place dès le premier clic, avec un lien de secours',
+        'Sur mobile : menu de sections collant et bouton « Lancer un projet » discret',
+        'Formulaire de projet : erreurs en français sous chaque champ, protection anti-spam et limite d’envois',
+      ],
+      en: [
+        '6 pages: home, logofolio, branding, social media, video and photo, contact',
+        '32 logos filtered by type, 3 brand identities, 27 posts, 28 videos and 56 photos',
+        'Full-screen viewer: arrows, swipe, zoom, keyboard and close button',
+        'YouTube and Google Drive videos that play in place from the first click, with a fallback link',
+        'On mobile: sticky section menu and a discreet “Start a project” button',
+        'Project form: errors in French under each field, anti-spam protection and rate limit',
+      ],
+      ar: [
+        '6 صفحات: الرئيسية، والشعارات، والهويات البصرية، وشبكات التواصل، والفيديو والصور، والتواصل',
+        '32 شعارًا مع التصفية حسب النوع، و3 هويات بصرية، و27 منشورًا، و28 مقطع فيديو، و56 صورة',
+        'عارض بملء الشاشة: أسهم، وسحب، وتكبير، ولوحة مفاتيح، وزر إغلاق',
+        'مقاطع من YouTube وGoogle Drive تُشغَّل في مكانها من النقرة الأولى، مع رابط بديل',
+        'على الجوّال: قائمة أقسام ثابتة وزر «ابدأ مشروعًا» غير مزعج',
+        'نموذج مشروع: أخطاء بالفرنسية تحت كل حقل، وحماية من الرسائل المزعجة، وحدّ لعدد الإرسالات',
+      ],
+    },
+    quality: {
+      fr: ['En-têtes de sécurité et CSP', 'Contraste WCAG AA vérifié automatiquement', 'prefers-reduced-motion respecté', 'Contenu visible même sans JavaScript', 'Tests unitaires (Vitest) et contrôles du site (Playwright)', 'CI GitHub Actions'],
+      en: ['Security headers and CSP', 'WCAG AA contrast checked automatically', 'prefers-reduced-motion respected', 'Content visible even without JavaScript', 'Unit tests (Vitest) and site checks (Playwright)', 'GitHub Actions CI'],
+      ar: ['ترويسات أمان وCSP', 'تحقق آلي من التباين وفق WCAG AA', 'احترام إعداد prefers-reduced-motion', 'محتوى ظاهر حتى دون JavaScript', 'اختبارات وحدات (Vitest) وفحوص للموقع (Playwright)', 'تكامل مستمر عبر GitHub Actions'],
+    },
+    challenges: [
+      {
+        title: { fr: 'Rester fidèle au PDF', en: 'Staying faithful to the PDF', ar: 'الوفاء لملف PDF' },
+        text: {
+          fr: "Chaque page du PDF est devenue une section du site, avec son titre, son étiquette et son numéro sur 35. J'ai mesuré la position des éléments dans le document, puis écrit un script Playwright qui photographie chaque section et la place à côté de la page d'origine pour repérer les écarts.",
+          en: 'Each page of the PDF became a section of the site, with its title, tag and number out of 35. I measured where elements sit in the document, then wrote a Playwright script that shoots each section and puts it next to the original page to spot the differences.',
+          ar: 'أصبحت كل صفحة من ملف PDF قسمًا في الموقع، بعنوانها ووسمها ورقمها من أصل 35. قستُ مواضع العناصر في الملف، ثم كتبتُ سكربت Playwright يلتقط صورة لكل قسم ويضعها بجانب الصفحة الأصلية لكشف الفروق.',
+        },
+      },
+      {
+        title: { fr: 'Des pages longues, confortables sur mobile', en: 'Long pages that stay comfortable on mobile', ar: 'صفحات طويلة ومريحة على الجوّال' },
+        text: {
+          fr: 'Un portfolio pensé pour un écran large devient très long sur un téléphone. Un menu de sections reste en haut de l’écran, les vidéos passent en bandes à faire défiler et les espacements sont resserrés, sans retirer de contenu ni toucher à la version ordinateur.',
+          en: 'A portfolio designed for a wide screen gets very long on a phone. A section menu stays at the top of the screen, videos turn into scrollable strips and spacing is tightened, without removing content or touching the desktop version.',
+          ar: 'يصبح معرض مصمَّم لشاشة عريضة طويلًا جدًا على الهاتف. لذلك تبقى قائمة الأقسام أعلى الشاشة، وتتحول مقاطع الفيديو إلى شرائط قابلة للتمرير، وتُقلَّص المسافات، دون حذف أي محتوى أو المساس بنسخة الحاسوب.',
+        },
+      },
+      {
+        title: { fr: 'Un formulaire qui ne ment pas', en: 'A form that doesn’t lie', ar: 'نموذج لا يكذب' },
+        text: {
+          fr: "« Message envoyé » ne s'affiche que si le service d'e-mail confirme l'avoir accepté. Sinon, le visiteur voit une erreur claire et son texte reste en place. Le même schéma Zod valide les champs dans le navigateur et sur le serveur, et un double clic n'envoie qu'un seul message.",
+          en: '“Message sent” only appears when the email service confirms it accepted the message. Otherwise the visitor sees a clear error and their text stays in place. The same Zod schema validates the fields in the browser and on the server, and a double click sends a single message.',
+          ar: 'لا تظهر عبارة «أُرسلت الرسالة» إلا إذا أكدت خدمة البريد قبولها. وإلا يرى الزائر خطأً واضحًا ويبقى نصه في مكانه. ويتحقق مخطط Zod نفسه من الحقول في المتصفح وعلى الخادم، ولا يُرسل النقر المزدوج إلا رسالة واحدة.',
+        },
+      },
+    ],
+    nextSteps: {
+      fr: [
+        "Activer l'envoi des e-mails du formulaire avec l'adresse du studio",
+        'Mettre le site en ligne sur son nom de domaine définitif',
+        'Compléter les mentions légales, puis ouvrir le site aux moteurs de recherche',
+      ],
+      en: [
+        "Turn on the form's emails with the studio's address",
+        'Launch the site on its final domain name',
+        'Complete the legal notice, then open the site to search engines',
+      ],
+      ar: [
+        'تفعيل إرسال رسائل النموذج إلى عنوان الاستوديو',
+        'إطلاق الموقع على اسم نطاقه النهائي',
+        'استكمال البيانات القانونية، ثم فتح الموقع لمحركات البحث',
+      ],
+    },
+    cover: shot('doodle-studios', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', doodleHomeAlt),
+    gallery: [
+      shot('doodle-studios', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', doodleHomeAlt),
+      shot('doodle-studios', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
+        fr: "Accueil de Doodle Studios sur mobile : titre, deux boutons l'un sous l'autre et grand logo doodle en filigrane",
+        en: 'Doodle Studios home page on mobile: headline, two stacked buttons and a large faded doodle logo',
+        ar: 'الصفحة الرئيسية لـ Doodle Studios على الجوّال: العنوان، وزرّان أحدهما تحت الآخر، وشعار doodle كبير باهت في الخلفية',
+      }),
+      shot('doodle-studios', 'logofolio', 'desktop', 'Logofolio', 'Logofolio', 'معرض الشعارات', {
+        fr: 'Page Logofolio de Doodle Studios : titre, compteur « 32 Logos » et neuf cartes de logos en arabe et en latin',
+        en: 'Doodle Studios Logofolio page: title, “32 Logos” counter and nine logo cards in Arabic and Latin scripts',
+        ar: 'صفحة الشعارات لـ Doodle Studios: العنوان، وعدّاد «32 Logos»، وتسع بطاقات لشعارات عربية ولاتينية',
+      }),
+      shot('doodle-studios', 'branding', 'desktop', 'Identité de marque', 'Brand identity', 'هوية بصرية', {
+        fr: "Section Garean de la page Branding : fiche du projet sur fond violet et capture de la landing page",
+        en: 'Garean section of the Branding page: project sheet on a purple background and a shot of the landing page',
+        ar: 'قسم Garean من صفحة الهويات البصرية: بطاقة المشروع على خلفية بنفسجية ولقطة من صفحة الهبوط',
+      }),
+      shot('doodle-studios', 'reseaux-sociaux', 'desktop', 'Réseaux sociaux', 'Social media', 'شبكات التواصل الاجتماعي', {
+        fr: 'Page Réseaux sociaux de Doodle Studios : titre, compteur « 27 Posts » et trois posts présentés comme sur Instagram',
+        en: 'Doodle Studios social media page: title, “27 Posts” counter and three posts shown as on Instagram',
+        ar: 'صفحة شبكات التواصل لـ Doodle Studios: العنوان، وعدّاد «27 Posts»، وثلاثة منشورات معروضة كما في Instagram',
+      }),
+      shot('doodle-studios', 'video', 'desktop', 'Vidéos', 'Videos', 'مقاطع الفيديو', {
+        fr: 'Section « Événements & Salons » de la page Vidéo : fiche à gauche et six vignettes de vidéos avec bouton de lecture',
+        en: '“Événements & Salons” (events and trade shows) section of the Video page: details on the left and six video thumbnails with play buttons',
+        ar: 'قسم «Événements & Salons» (الفعاليات والمعارض) من صفحة الفيديو: بطاقة معلومات على اليسار وست صور مصغّرة لمقاطع مع زر تشغيل',
+      }),
+      shot('doodle-studios', 'visionneuse', 'desktop', 'Visionneuse plein écran', 'Full-screen viewer', 'عارض بملء الشاشة', {
+        fr: 'Visionneuse plein écran : logo en grand sur fond sombre, compteur « 4 / 32 », flèches, zoom et fermeture',
+        en: 'Full-screen viewer: large logo on a dark background, “4 / 32” counter, arrows, zoom and close buttons',
+        ar: 'عارض بملء الشاشة: شعار كبير على خلفية داكنة، وعدّاد «4 / 32»، وأسهم، وأزرار للتكبير والإغلاق',
+      }),
+      shot('doodle-studios', 'video-mobile', 'mobile', 'Vidéos sur mobile', 'Videos on mobile', 'مقاطع الفيديو على الجوّال', {
+        fr: 'Section vidéo sur mobile : menu de sections en haut, fiche du projet, vignettes à faire défiler et bouton « Lancer un projet »',
+        en: 'Video section on mobile: section menu at the top, project details, scrollable thumbnails and a “Lancer un projet” (start a project) button',
+        ar: 'قسم الفيديو على الجوّال: قائمة الأقسام في الأعلى، وبطاقة المشروع، وصور مصغّرة قابلة للتمرير، وزر «Lancer un projet» (ابدأ مشروعًا)',
       }),
     ],
   },
