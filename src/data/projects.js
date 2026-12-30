@@ -26,9 +26,9 @@ const shot = (slug, file, kind, fr, en, ar, alt) => ({
 
 // Foodle's home page is both its cover and the first gallery shot
 const foodleHomeAlt = {
-  fr: "Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio",
-  en: 'foodle home page: headline “Social media for restaurants that brings in customers you can see” over a video of a chef cooking, Instagram mockup, +247% stat and audio introduction',
-  ar: 'الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
+  fr: "Accueil de foodle : titre « Réseaux sociaux pour restaurants qui ramènent des clients bien réels » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio",
+  en: 'foodle home page: headline “Réseaux sociaux pour restaurants qui ramènent des clients bien réels” (social media for restaurants that brings in real customers) over a video of a chef cooking, Instagram mockup, +247% stat and audio introduction',
+  ar: 'الصفحة الرئيسية لـ foodle: عنوان «Réseaux sociaux pour restaurants qui ramènent des clients bien réels» (تواصل اجتماعي للمطاعم يجلب زبائن حقيقيين) فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
 };
 
 // Same for CV Builder. The CV shown is the site's own fictional example, never a real person's.
@@ -437,13 +437,13 @@ export const projects = [
     gallery: [
       shot('foodle', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', foodleHomeAlt),
       shot('foodle', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
-        fr: "Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 300+ restaurants » avec logos de marques",
-        en: 'foodle home page on mobile: headline, restaurants on foodle, video of a chef cooking, audio introduction and a “300+ restaurants” strip with brand logos',
-        ar: 'الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «300+ مطعم» مع شعارات العلامات التجارية',
+        fr: "Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 100+ restaurants accompagnés » avec logos de restaurants",
+        en: 'foodle home page on mobile: headline, restaurants on foodle, video of a chef cooking, audio introduction and a “100+ restaurants accompagnés” (100+ restaurants supported) strip with restaurant logos',
+        ar: 'الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «‎100+‎ restaurants accompagnés» (أكثر من 100 مطعم) مع شعارات المطاعم',
       }),
       shot('foodle', 'services', 'desktop', 'Services', 'Services', 'الخدمات', {
-        fr: 'Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux et le branding',
-        en: 'foodle services section: four numbered orange cards for reels and videos, food photography, social media management and branding',
+        fr: "Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux, l'identité et le menu",
+        en: 'foodle services section: four numbered orange cards for reels and videos, food photography, social media management, and identity and menus',
         ar: 'قسم الخدمات لدى foodle: أربع بطاقات برتقالية مرقّمة لمقاطع الريلز والفيديو، والتصوير الفوتوغرافي للأطباق، وإدارة شبكات التواصل الاجتماعي، والهوية البصرية',
       }),
       shot('foodle', 'realisations', 'desktop', 'Réalisations', 'Work', 'الأعمال', {
@@ -457,9 +457,9 @@ export const projects = [
         ar: 'صفحة تصوير الأطباق لدى foodle: العنوان، وثلاث علامات للخدمات، وصورة كبيرة لبرغر مع البطاطس المقلية',
       }),
       shot('foodle', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
-        fr: 'Page de demande de devis de foodle : titre « Let’s fill your tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)',
-        en: 'foodle quote request page: “Let’s fill your tables” headline, three steps and a form (name, phone, email, restaurant, city, Instagram, package, message)',
-        ar: 'صفحة طلب عرض سعر لدى foodle: عنوان «Let’s fill your tables»، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)',
+        fr: 'Page de demande de devis de foodle : titre « Remplissons vos tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)',
+        en: 'foodle quote request page: “Remplissons vos tables” (let’s fill your tables) headline, three steps and a form (name, phone, email, restaurant, city, Instagram, package, message)',
+        ar: 'صفحة طلب عرض سعر لدى foodle: عنوان «Remplissons vos tables» (لنملأ طاولاتكم)، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)',
       }),
       shot('foodle', 'devis-mobile', 'mobile', 'Demande de devis sur mobile', 'Quote request on mobile', 'طلب عرض سعر على الجوّال', {
         fr: 'Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne',
