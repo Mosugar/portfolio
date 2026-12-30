@@ -197,9 +197,9 @@ export const projects = [
       {
         title: { fr: 'Tests, CI et SEO', en: 'Tests, CI and SEO', ar: 'الاختبارات والتكامل المستمر وتحسين محركات البحث' },
         text: {
-          fr: "87 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : JSON-LD LocalBusiness, FAQPage et BreadcrumbList, sitemap et robots.txt générés, Open Graph.",
-          en: '87 Pest tests, code style checked by Laravel Pint, and GitHub Actions running the build and tests on PHP 8.3 (production) and 8.5 on every pull request. SEO: LocalBusiness, FAQPage and BreadcrumbList JSON-LD, generated sitemap and robots.txt, Open Graph.',
-          ar: '87 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: JSON-LD من نوع LocalBusiness وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.',
+          fr: "256 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : mots-clés placés page par page, JSON-LD (LocalBusiness, Service, WebSite, FAQPage, BreadcrumbList), sitemap et robots.txt générés, Open Graph.",
+          en: '256 Pest tests, code style checked by Laravel Pint, and GitHub Actions running the build and tests on PHP 8.3 (production) and 8.5 on every pull request. SEO: keywords placed page by page, JSON-LD (LocalBusiness, Service, WebSite, FAQPage, BreadcrumbList), generated sitemap and robots.txt, Open Graph.',
+          ar: '256 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: كلمات مفتاحية موزّعة حسب الصفحات، وJSON-LD من أنواع LocalBusiness وService وWebSite وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.',
         },
       },
       {
@@ -252,9 +252,9 @@ export const projects = [
       ],
     },
     quality: {
-      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '87 tests automatisés (Pest)', 'CI GitHub Actions', 'SSL Let’s Encrypt et HTTPS', 'SPF, DKIM et DMARC'],
-      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '87 automated tests (Pest)', 'GitHub Actions CI', 'Let’s Encrypt SSL and HTTPS', 'SPF, DKIM and DMARC'],
-      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '87 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions', 'شهادة SSL من Let’s Encrypt وHTTPS', 'SPF وDKIM وDMARC'],
+      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '256 tests automatisés (Pest)', 'CI GitHub Actions', 'SSL Let’s Encrypt et HTTPS', 'SPF, DKIM et DMARC'],
+      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '256 automated tests (Pest)', 'GitHub Actions CI', 'Let’s Encrypt SSL and HTTPS', 'SPF, DKIM and DMARC'],
+      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '256 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions', 'شهادة SSL من Let’s Encrypt وHTTPS', 'SPF وDKIM وDMARC'],
     },
     challenges: [
       {
