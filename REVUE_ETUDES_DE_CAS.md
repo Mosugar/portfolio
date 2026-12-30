@@ -74,7 +74,7 @@ Repo `Mosugar/nexly` **privé** : pas de bouton « Code ». Le code a été lu p
 | Résultat | « En ligne depuis novembre 2026, en développement actif. » + badge « En cours » | Ta consigne. Domaine personnalisé : **pas pour l'instant** (`workers.dev`) |
 | Captures | Accueil (desktop et mobile), fonctionnalités, page Sécurité, version arabe | Uniquement les pages publiques : aucun chat lancé, ni caméra ni vérification de l'âge |
 
-## Doodle Studios (projet phare en cours, brouillon)
+## Doodle Studios (projet phare en cours, publié : points à confirmer)
 
 | Point | Ce qui est écrit | Source / à vérifier |
 |---|---|---|

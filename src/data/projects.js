@@ -479,7 +479,7 @@ export const projects = [
     slug: 'doodle-studios',
     name: 'Doodle Studios',
     featured: true,
-    draft: true,
+    draft: false,
     status: 'in-progress',
     year: '2026',
     sector: 'marketing-communication',
@@ -609,11 +609,6 @@ export const projects = [
         fr: 'Section « Événements & Salons » de la page Vidéo : fiche à gauche et six vignettes de vidéos avec bouton de lecture',
         en: '“Événements & Salons” (events and trade shows) section of the Video page: details on the left and six video thumbnails with play buttons',
         ar: 'قسم «Événements & Salons» (الفعاليات والمعارض) من صفحة الفيديو: بطاقة معلومات على اليسار وست صور مصغّرة لمقاطع مع زر تشغيل',
-      }),
-      shot('doodle-studios', 'visionneuse', 'desktop', 'Visionneuse plein écran', 'Full-screen viewer', 'عارض بملء الشاشة', {
-        fr: 'Visionneuse plein écran : logo en grand sur fond sombre, compteur « 4 / 32 », flèches, zoom et fermeture',
-        en: 'Full-screen viewer: large logo on a dark background, “4 / 32” counter, arrows, zoom and close buttons',
-        ar: 'عارض بملء الشاشة: شعار كبير على خلفية داكنة، وعدّاد «4 / 32»، وأسهم، وأزرار للتكبير والإغلاق',
       }),
       shot('doodle-studios', 'video-mobile', 'mobile', 'Vidéos sur mobile', 'Videos on mobile', 'مقاطع الفيديو على الجوّال', {
         fr: 'Section vidéo sur mobile : menu de sections en haut, fiche du projet, vignettes à faire défiler et bouton « Lancer un projet »',

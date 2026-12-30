@@ -56,14 +56,6 @@ const PROJECTS = {
       { name: 'reseaux-sociaux', vp: 'desktop', path: '/reseaux-sociaux' },
       { name: 'video', vp: 'desktop', path: '/video', section: '#evenements-salons', offset: 0 },
       { name: 'video-mobile', vp: 'mobile', path: '/video', section: '#evenements-salons', offset: 0 },
-      {
-        name: 'visionneuse',
-        vp: 'desktop',
-        path: '/logofolio',
-        prepare: async (page) => {
-          await page.getByRole('button', { name: /Matma/ }).first().click();
-        },
-      },
     ],
   },
   // Vercel preview while the site is being built.

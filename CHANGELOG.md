@@ -6,7 +6,7 @@ Each entry links to its pull request on GitHub.
 ## December 2026
 
 ### Doodle Studios, in progress · [#68](https://github.com/Mosugar/portfolio/pull/68)
-- New featured project: the website of Doodle Studios, built from its 35-page PDF portfolio, with its case study, screenshots and share image, in FR, EN and AR (draft until the texts are reviewed).
+- New featured project: the website of Doodle Studios, built from its 35-page PDF portfolio, with its case study, screenshots and share image, in FR, EN and AR.
 
 ### Foodle, update · [#67](https://github.com/Mosugar/portfolio/pull/67)
 - Case study brought in line with the current preview: French and English, three service pages instead of the client case studies, per-language SEO, new next steps.

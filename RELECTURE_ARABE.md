@@ -1,6 +1,6 @@
 # Relecture de la version arabe
 
-Fichier généré par `npm run ar:review` à partir du code : 647 textes en arabe. Corrige l'arabe directement dans ce fichier
+Fichier généré par `npm run ar:review` à partir du code : 645 textes en arabe. Corrige l'arabe directement dans ce fichier
 (ou dans le code) et je reporte les corrections. Le français est là pour le contexte, il n'est pas à relire.
 
 ## Choix de traduction à valider
@@ -1823,20 +1823,10 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[6].label`
 
-- FR : Visionneuse plein écran
-- AR : <span dir="rtl">عارض بملء الشاشة</span>
-
-### `gallery[6].alt`
-
-- FR : Visionneuse plein écran : logo en grand sur fond sombre, compteur « 4 / 32 », flèches, zoom et fermeture
-- AR : <span dir="rtl">عارض بملء الشاشة: شعار كبير على خلفية داكنة، وعدّاد «4 / 32»، وأسهم، وأزرار للتكبير والإغلاق</span>
-
-### `gallery[7].label`
-
 - FR : Vidéos sur mobile
 - AR : <span dir="rtl">مقاطع الفيديو على الجوّال</span>
 
-### `gallery[7].alt`
+### `gallery[6].alt`
 
 - FR : Section vidéo sur mobile : menu de sections en haut, fiche du projet, vignettes à faire défiler et bouton « Lancer un projet »
 - AR : <span dir="rtl">قسم الفيديو على الجوّال: قائمة الأقسام في الأعلى، وبطاقة المشروع، وصور مصغّرة قابلة للتمرير، وزر «Lancer un projet» (ابدأ مشروعًا)</span>
