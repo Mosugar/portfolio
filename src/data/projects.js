@@ -205,9 +205,9 @@ export const projects = [
       {
         title: { fr: 'Retours du client', en: 'Client feedback', ar: 'ملاحظات العميل' },
         text: {
-          fr: "Une session de retours après la première version : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, rapport d'envoi mis en avant. Une pull request par sujet.",
-          en: 'One feedback round after the first version: international SMS added, emailing removed, address and opening hours hidden, delivery report highlighted. One pull request per topic.',
-          ar: 'جولة ملاحظات بعد النسخة الأولى: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإبراز تقرير الإرسال. طلب دمج واحد لكل موضوع.',
+          fr: "Plusieurs sessions de retours, avant et après la mise en ligne : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, page Références créée, puis lien « Espace client » supprimé. Une pull request par sujet.",
+          en: 'Several feedback rounds, before and after launch: international SMS added, emailing removed, address and opening hours hidden, References page created, then the “Client area” link removed. One pull request per topic.',
+          ar: 'عدة جولات من الملاحظات، قبل الإطلاق وبعده: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإنشاء صفحة المراجع، ثم حذف رابط «فضاء العملاء». طلب دمج واحد لكل موضوع.',
         },
       },
       {
