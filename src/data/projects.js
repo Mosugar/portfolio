@@ -149,9 +149,9 @@ export const projects = [
     repos: [],
     type: { fr: 'Site vitrine · Laravel', en: 'Showcase website · Laravel', ar: 'موقع تعريفي · Laravel' },
     summary: {
-      fr: "Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, WhatsApp et espace client. Déployé sur un hébergement cPanel.",
-      en: 'Laravel showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests saved to a MySQL database with automatic emails, WhatsApp and client area. Deployed on cPanel hosting.',
-      ar: 'موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وWhatsApp، وفضاء العملاء. منشور على استضافة cPanel.',
+      fr: "Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, page de références et WhatsApp. Déployé sur un hébergement cPanel.",
+      en: 'Laravel showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests saved to a MySQL database with automatic emails, a client references page and WhatsApp. Deployed on cPanel hosting.',
+      ar: 'موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وصفحة للمراجع، وWhatsApp. منشور على استضافة cPanel.',
     },
     client: {
       fr: 'Agence de marketing mobile à Casablanca (Maroc), depuis 2013 · Freelance',
@@ -165,17 +165,17 @@ export const projects = [
     },
     stack: ['Laravel 13', 'PHP 8.3', 'Blade', 'Tailwind CSS 4', 'Alpine.js', 'MySQL', 'Vite', 'Pest', 'GitHub Actions', 'cPanel'],
     context: {
-      fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.",
-      en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests, while keeping its clients’ access to their sending platform.',
-      ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.',
+      fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis.",
+      en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests.',
+      ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
     },
     steps: [
       {
         title: { fr: 'Brief et contenus', en: 'Brief and content', ar: 'المتطلبات والمحتوى' },
         text: {
-          fr: "Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp, adresse de la plateforme d'envoi pour l'espace client.",
-          en: "Gathering the company's information (business, offers, contact details) and a checklist of what the client had to send: logo, phone, WhatsApp number, address of the sending platform for the client area.",
-          ar: 'جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، وعنوان منصة الإرسال الخاصة بفضاء العملاء.',
+          fr: "Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp et, plus tard, les logos de ses références.",
+          en: "Gathering the company's information (business, offers, contact details) and a checklist of what the client had to send: logo, phone, WhatsApp number and, later on, its clients' logos.",
+          ar: 'جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، ثم شعارات عملائه في مرحلة لاحقة.',
         },
       },
       {
@@ -226,7 +226,7 @@ export const projects = [
         "Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier",
         "4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi",
         'Formulaire de devis (service souhaité, volume estimé) : demande enregistrée, e-mail à l’agence et accusé de réception au client, anti-spam (honeypot + limite d’envois)',
-        'Bouton WhatsApp flottant avec message prérempli, et lien « Espace client » vers la plateforme d’envoi',
+        'Boutons WhatsApp avec un message de devis prérempli',
         'FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi',
       ],
       en: [
@@ -235,7 +235,7 @@ export const projects = [
         'Use-case tabs (prospecting, loyalty, debt collection, notifications), keyboard accessible',
         '4 SMS offers: Morocco, international, custom sender name and delivery report',
         'Quote form (service, estimated volume): request saved, email to the agency and acknowledgement to the client, anti-spam (honeypot + rate limit)',
-        'Floating WhatsApp button with a prefilled message, and a “Client area” link to the sending platform',
+        'WhatsApp buttons with a prefilled quote message',
         'FAQ and “How it works” steps, up to the delivery report',
       ],
       ar: [
@@ -244,7 +244,7 @@ export const projects = [
         'تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح',
         '4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال',
         'نموذج طلب عرض سعر (الخدمة المطلوبة، الحجم التقديري): يُحفظ الطلب، وتُرسل رسالة إلى الوكالة وإشعار استلام إلى العميل، مع حماية من الرسائل المزعجة (honeypot وحدّ لعدد الإرسالات)',
-        'زر WhatsApp عائم برسالة مُعدّة مسبقًا، ورابط «فضاء العملاء» نحو منصة الإرسال',
+        'أزرار WhatsApp برسالة طلب عرض سعر مُعدّة مسبقًا',
         'أسئلة شائعة وخطوات «كيف تجري العملية؟» حتى تقرير الإرسال',
       ],
     },
@@ -285,16 +285,16 @@ export const projects = [
       ar: 'الموقع منشور في بيئة الإنتاج منذ ديسمبر 2026.',
     },
     cover: shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', {
-      fr: "Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et Espace client, et trois exemples de SMS (clinique, livraison, boutique)",
-      en: 'Sky Services Maroc home page: headline “Reach your customers by SMS, in Morocco and abroad”, Request a quote and Client area buttons, and three SMS examples (clinic, delivery, shop)',
-      ar: 'الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وفضاء العملاء، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)',
+      fr: "Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et WhatsApp, et trois exemples de SMS (clinique, livraison, boutique)",
+      en: 'Sky Services Maroc home page: headline “Reach your customers by SMS, in Morocco and abroad”, Request a quote and WhatsApp buttons, and three SMS examples (clinic, delivery, shop)',
+      ar: 'الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وWhatsApp، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)',
     }),
     gallery: [
       shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية'),
       shot('sky-services-maroc', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
-        fr: "Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien Espace client et bouton WhatsApp flottant",
-        en: 'Sky Services Maroc home page on mobile: collapsed menu, headline, Request a quote button, Client area link and floating WhatsApp button',
-        ar: 'الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط فضاء العملاء، وزر WhatsApp العائم',
+        fr: "Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien WhatsApp et bouton WhatsApp flottant",
+        en: 'Sky Services Maroc home page on mobile: collapsed menu, headline, Request a quote button, WhatsApp link and floating WhatsApp button',
+        ar: 'الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط WhatsApp، وزر WhatsApp العائم',
       }),
       shot('sky-services-maroc', 'offres', 'desktop', 'Offres SMS', 'SMS offers', 'عروض SMS', {
         fr: "Page Services de Sky Services Maroc : quatre cartes numérotées pour les offres SMS au Maroc, SMS internationaux, nom d'expéditeur personnalisé et rapport d'envoi",
