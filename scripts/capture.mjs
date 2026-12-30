@@ -44,6 +44,20 @@ const PROJECTS = {
       { name: 'devis-mobile', vp: 'mobile', path: '/demander-un-devis', section: 'form' },
     ],
   },
+  // Vercel address until the studio's own domain is connected.
+  'doodle-studios': {
+    url: 'https://doodle-studios.vercel.app',
+    reducedMotion: 'reduce',
+    shots: [
+      { name: 'accueil', vp: 'desktop' },
+      { name: 'accueil-mobile', vp: 'mobile' },
+      { name: 'logofolio', vp: 'desktop', path: '/logofolio' },
+      { name: 'branding', vp: 'desktop', path: '/branding', section: '#garean', offset: 0 },
+      { name: 'reseaux-sociaux', vp: 'desktop', path: '/reseaux-sociaux' },
+      { name: 'video', vp: 'desktop', path: '/video', section: '#evenements-salons', offset: 0 },
+      { name: 'video-mobile', vp: 'mobile', path: '/video', section: '#evenements-salons', offset: 0 },
+    ],
+  },
   // Vercel preview while the site is being built.
   foodle: {
     url: 'https://foodle-website-eight.vercel.app',
