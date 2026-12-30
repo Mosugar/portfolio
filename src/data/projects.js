@@ -378,9 +378,9 @@ export const projects = [
       ],
     },
     quality: {
-      fr: ['Pages pré-rendues (SSG)', 'Polices optimisées avec next/font', 'Aperçus flous pendant le chargement des photos', 'prefers-reduced-motion respecté', 'Responsive'],
-      en: ['Prerendered pages (SSG)', 'Fonts optimised with next/font', 'Blurred previews while photos load', 'prefers-reduced-motion respected', 'Responsive'],
-      ar: ['صفحات مُولَّدة مسبقًا (SSG)', 'خطوط محسَّنة عبر next/font', 'معاينات ضبابية أثناء تحميل الصور', 'احترام إعداد prefers-reduced-motion', 'تصميم متجاوب'],
+      fr: ['Pages pré-rendues (SSG)', 'Balises hreflang et sitemap par langue', 'Image de partage par page', 'Polices optimisées avec next/font', 'Aperçus flous pendant le chargement des photos', 'prefers-reduced-motion respecté', 'Responsive'],
+      en: ['Prerendered pages (SSG)', 'hreflang tags and sitemap per language', 'Sharing image per page', 'Fonts optimised with next/font', 'Blurred previews while photos load', 'prefers-reduced-motion respected', 'Responsive'],
+      ar: ['صفحات مُولَّدة مسبقًا (SSG)', 'وسوم hreflang وSitemap لكل لغة', 'صورة مشاركة لكل صفحة', 'خطوط محسَّنة عبر next/font', 'معاينات ضبابية أثناء تحميل الصور', 'احترام إعداد prefers-reduced-motion', 'تصميم متجاوب'],
     },
     challenges: [
       {
@@ -418,17 +418,17 @@ export const projects = [
     ],
     nextSteps: {
       fr: [
-        "Compléter l'étude de cas Hollywood Café avec ses résultats chiffrés et le témoignage du gérant",
+        "Ajouter la version arabe et le numéro WhatsApp de l'agence",
         "Envoyer les demandes de devis à l'adresse de l'agence et vérifier son domaine dans Resend",
         'Mettre le site en ligne sur son nom de domaine définitif',
       ],
       en: [
-        "Complete the Hollywood Café case study with its figures and the owner's testimonial",
+        "Add the Arabic version and the agency's WhatsApp number",
         "Send quote requests to the agency's address and verify its domain in Resend",
         'Launch the site on its final domain name',
       ],
       ar: [
-        'استكمال دراسة حالة Hollywood Café بنتائجها الرقمية وشهادة مسيّرها',
+        'إضافة النسخة العربية ورقم WhatsApp الخاص بالوكالة',
         'توجيه طلبات عروض الأسعار إلى عنوان الوكالة والتحقق من نطاقها في Resend',
         'إطلاق الموقع على اسم نطاقه النهائي',
       ],
