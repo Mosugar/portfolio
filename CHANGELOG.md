@@ -5,6 +5,10 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Foodle, update · [#67](https://github.com/Mosugar/portfolio/pull/67)
+- Case study brought in line with the current preview: French and English, three service pages instead of the client case studies, per-language SEO, new next steps.
+- New screenshots and share image, including the food photography page.
+
 ### Sky Services Maroc, update · [#66](https://github.com/Mosugar/portfolio/pull/66)
 - Case study brought in line with the live site: client area removed, References page added, 256 tests, later feedback rounds.
 - New screenshots and share image.

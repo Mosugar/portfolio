@@ -26,9 +26,9 @@ const shot = (slug, file, kind, fr, en, ar, alt) => ({
 
 // Foodle's home page is both its cover and the first gallery shot
 const foodleHomeAlt = {
-  fr: "Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio",
-  en: 'foodle home page: headline “Social media for restaurants that brings in customers you can see” over a video of a chef cooking, Instagram mockup, +247% stat and audio introduction',
-  ar: 'الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
+  fr: "Accueil de foodle : titre « Réseaux sociaux pour restaurants qui ramènent des clients bien réels » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio",
+  en: 'foodle home page: headline “Réseaux sociaux pour restaurants qui ramènent des clients bien réels” (social media for restaurants that brings in real customers) over a video of a chef cooking, Instagram mockup, +247% stat and audio introduction',
+  ar: 'الصفحة الرئيسية لـ foodle: عنوان «Réseaux sociaux pour restaurants qui ramènent des clients bien réels» (تواصل اجتماعي للمطاعم يجلب زبائن حقيقيين) فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي',
 };
 
 // Same for CV Builder. The CV shown is the site's own fictional example, never a real person's.
@@ -334,9 +334,9 @@ export const projects = [
     repos: [],
     type: { fr: 'Site vitrine · Next.js', en: 'Showcase website · Next.js', ar: 'موقع تعريفي · Next.js' },
     summary: {
-      fr: 'Site Next.js pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.',
-      en: 'Next.js website for foodle, a social media agency for restaurants in Morocco: interactive hero with an audio introduction, work shown as photos and reels, packages and quote requests by email. In progress.',
-      ar: 'موقع مبني بـ Next.js لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.',
+      fr: 'Site Next.js en français et en anglais pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.',
+      en: 'Next.js website in French and English for foodle, a social media agency for restaurants in Morocco: interactive hero with an audio introduction, work shown as photos and reels, packages and quote requests by email. In progress.',
+      ar: 'موقع مبني بـ Next.js بالفرنسية والإنجليزية لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.',
     },
     client: {
       fr: 'Agence de social media pour restaurants au Maroc (foodle, par doodle) · Projet client',
@@ -348,41 +348,49 @@ export const projects = [
       en: 'Front-end and full-stack developer: building the design, animations, work pages and quote form.',
       ar: 'مطوّر واجهات أمامية وFull-Stack: تحويل التصميم إلى موقع، والحركات، وصفحات الأعمال، ونموذج طلب عرض السعر.',
     },
-    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Framer Motion', 'Resend', 'Vercel'],
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'next-intl', 'Framer Motion', 'Resend', 'Vercel'],
     context: {
-      fr: "foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site en anglais qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.",
-      en: 'foodle, the brand of the doodle agency, runs social media for restaurants in Morocco: local creators film the dishes, the agency plans and posts, and also handles photos and branding. It needed an English website that shows its work as photos and reels, explains its packages and turns visits into quote requests.',
-      ar: 'تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع باللغة الإنجليزية يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
+      fr: "foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site, d'abord en français, qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.",
+      en: 'foodle, the brand of the doodle agency, runs social media for restaurants in Morocco: local creators film the dishes, the agency plans and posts, and also handles photos and branding. It needed a website, French first, that shows its work as photos and reels, explains its packages and turns visits into quote requests.',
+      ar: 'تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع، بالفرنسية أولًا، يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
     },
     built: {
       fr: [
-        'Accueil, page Réalisations, études de cas clients (Hollywood Café, Glovo) et page de demande de devis',
+        'Accueil, page Réalisations, trois pages par service (Reels, Photo culinaire, Menus prêts pour les applis) et page de demande de devis',
         "Hero interactif : maquette Instagram animée et orbe qui réagit à la voix d'une présentation audio",
-        'Services, méthode animée au défilement, formules, témoignages et FAQ',
+        'Services, section « Ce que vous obtenez », méthode animée, formules et FAQ',
         'Mur de reels : aperçu au survol, puis lecture avec le son dans une visionneuse plein écran (photos et vidéos, navigation au clavier)',
         "Formulaire de devis : route API Next.js, validation côté serveur, honeypot, e-mail à l'agence et confirmation au client via Resend",
       ],
       en: [
-        'Home page, Work page, client case studies (Hollywood Café, Glovo) and quote request page',
+        'Home page, Work page, three service pages (Reels, Food photography, App-ready menus) and quote request page',
         'Interactive hero: animated Instagram mockup and an orb that reacts to the voice of an audio introduction',
-        'Services, scroll-driven method section, packages, testimonials and FAQ',
+        'Services, “What you get” section, animated method, packages and FAQ',
         'Reel wall: preview on hover, then playback with sound in a full-screen viewer (photos and videos, keyboard navigation)',
         'Quote form: Next.js API route, server-side validation, honeypot, email to the agency and confirmation to the client through Resend',
       ],
       ar: [
-        'الصفحة الرئيسية، وصفحة الأعمال، ودراسات حالة للعملاء (Hollywood Café وGlovo)، وصفحة طلب عرض سعر',
+        'الصفحة الرئيسية، وصفحة الأعمال، وثلاث صفحات للخدمات (الريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات)، وصفحة طلب عرض سعر',
         'واجهة تفاعلية: نموذج Instagram متحرك، وكرة متحركة تتفاعل مع صوت تقديم صوتي',
-        'الخدمات، وقسم المنهجية المتحرك مع التمرير، والباقات، والشهادات، والأسئلة الشائعة',
+        'الخدمات، وقسم «ما الذي تحصلون عليه»، ومنهجية متحركة، والباقات، والأسئلة الشائعة',
         'جدار مقاطع الريلز: معاينة عند تمرير المؤشر، ثم تشغيل بالصوت في عارض بملء الشاشة (صور ومقاطع فيديو، وتصفح بلوحة المفاتيح)',
         'نموذج طلب عرض سعر: مسار API في Next.js، وتحقق من البيانات على الخادم، وhoneypot، ورسالة إلى الوكالة وتأكيد للعميل عبر Resend',
       ],
     },
     quality: {
-      fr: ['Pages pré-rendues (SSG)', 'Polices optimisées avec next/font', 'Aperçus flous pendant le chargement des photos', 'prefers-reduced-motion respecté', 'Responsive'],
-      en: ['Prerendered pages (SSG)', 'Fonts optimised with next/font', 'Blurred previews while photos load', 'prefers-reduced-motion respected', 'Responsive'],
-      ar: ['صفحات مُولَّدة مسبقًا (SSG)', 'خطوط محسَّنة عبر next/font', 'معاينات ضبابية أثناء تحميل الصور', 'احترام إعداد prefers-reduced-motion', 'تصميم متجاوب'],
+      fr: ['Pages pré-rendues (SSG)', 'Balises hreflang et sitemap par langue', 'Image de partage par page', 'Polices optimisées avec next/font', 'Aperçus flous pendant le chargement des photos', 'prefers-reduced-motion respecté', 'Responsive'],
+      en: ['Prerendered pages (SSG)', 'hreflang tags and sitemap per language', 'Sharing image per page', 'Fonts optimised with next/font', 'Blurred previews while photos load', 'prefers-reduced-motion respected', 'Responsive'],
+      ar: ['صفحات مُولَّدة مسبقًا (SSG)', 'وسوم hreflang وSitemap لكل لغة', 'صورة مشاركة لكل صفحة', 'خطوط محسَّنة عبر next/font', 'معاينات ضبابية أثناء تحميل الصور', 'احترام إعداد prefers-reduced-motion', 'تصميم متجاوب'],
     },
     challenges: [
+      {
+        title: { fr: 'Deux langues sans doublon', en: 'Two languages, no duplicates', ar: 'لغتان دون تكرار' },
+        text: {
+          fr: "Le français est la langue par défaut et l'anglais vit sous /en, avec next-intl. Tous les textes sont dans un fichier par langue, y compris les erreurs du formulaire et l'e-mail de confirmation, envoyé dans la langue du visiteur. Les balises hreflang et le sitemap relient les deux versions, et la structure prévoit déjà l'arabe, de droite à gauche.",
+          en: 'French is the default language and English lives under /en, with next-intl. All the text sits in one file per language, including form errors and the confirmation email, sent in the visitor’s language. hreflang tags and the sitemap link the two versions, and the structure is ready for Arabic, right to left.',
+          ar: 'الفرنسية هي اللغة الافتراضية، والإنجليزية تحت المسار ‎/en، باستخدام next-intl. توجد كل النصوص في ملف واحد لكل لغة، بما فيها رسائل الخطأ في النموذج ورسالة التأكيد التي تُرسل بلغة الزائر. وتربط وسوم hreflang وSitemap بين النسختين، والبنية جاهزة لإضافة العربية من اليمين إلى اليسار.',
+        },
+      },
       {
         title: { fr: 'Un hero qui parle', en: 'A hero that talks', ar: 'واجهة تتكلّم' },
         text: {
@@ -410,17 +418,17 @@ export const projects = [
     ],
     nextSteps: {
       fr: [
-        "Compléter l'étude de cas Hollywood Café avec ses résultats chiffrés et le témoignage du gérant",
+        "Ajouter la version arabe et le numéro WhatsApp de l'agence",
         "Envoyer les demandes de devis à l'adresse de l'agence et vérifier son domaine dans Resend",
         'Mettre le site en ligne sur son nom de domaine définitif',
       ],
       en: [
-        "Complete the Hollywood Café case study with its figures and the owner's testimonial",
+        "Add the Arabic version and the agency's WhatsApp number",
         "Send quote requests to the agency's address and verify its domain in Resend",
         'Launch the site on its final domain name',
       ],
       ar: [
-        'استكمال دراسة حالة Hollywood Café بنتائجها الرقمية وشهادة مسيّرها',
+        'إضافة النسخة العربية ورقم WhatsApp الخاص بالوكالة',
         'توجيه طلبات عروض الأسعار إلى عنوان الوكالة والتحقق من نطاقها في Resend',
         'إطلاق الموقع على اسم نطاقه النهائي',
       ],
@@ -429,24 +437,29 @@ export const projects = [
     gallery: [
       shot('foodle', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', foodleHomeAlt),
       shot('foodle', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
-        fr: "Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 300+ restaurants » avec logos de marques",
-        en: 'foodle home page on mobile: headline, restaurants on foodle, video of a chef cooking, audio introduction and a “300+ restaurants” strip with brand logos',
-        ar: 'الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «300+ مطعم» مع شعارات العلامات التجارية',
+        fr: "Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 100+ restaurants accompagnés » avec logos de restaurants",
+        en: 'foodle home page on mobile: headline, restaurants on foodle, video of a chef cooking, audio introduction and a “100+ restaurants accompagnés” (100+ restaurants supported) strip with restaurant logos',
+        ar: 'الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «‎100+‎ restaurants accompagnés» (أكثر من 100 مطعم) مع شعارات المطاعم',
       }),
       shot('foodle', 'services', 'desktop', 'Services', 'Services', 'الخدمات', {
-        fr: 'Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux et le branding',
-        en: 'foodle services section: four numbered orange cards for reels and videos, food photography, social media management and branding',
+        fr: "Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux, l'identité et le menu",
+        en: 'foodle services section: four numbered orange cards for reels and videos, food photography, social media management, and identity and menus',
         ar: 'قسم الخدمات لدى foodle: أربع بطاقات برتقالية مرقّمة لمقاطع الريلز والفيديو، والتصوير الفوتوغرافي للأطباق، وإدارة شبكات التواصل الاجتماعي، والهوية البصرية',
       }),
       shot('foodle', 'realisations', 'desktop', 'Réalisations', 'Work', 'الأعمال', {
-        fr: 'Page « Our work » de foodle : deux cartes de projets clients, Hollywood Café (photos de brunch) et Glovo (pizza vue du dessus)',
-        en: 'foodle “Our work” page: two client project cards, Hollywood Café (brunch photos) and Glovo (pizza seen from above)',
-        ar: 'صفحة «Our work» لدى foodle: بطاقتان لمشروعين لعميلين، Hollywood Café (صور فطور متأخر) وGlovo (بيتزا من الأعلى)',
+        fr: 'Page « Nos réalisations » de foodle : trois cartes, Reels, Photo culinaire et Menus prêts pour les applis',
+        en: 'foodle “Nos réalisations” (our work) page: three cards, Reels, Food photography and App-ready menus',
+        ar: 'صفحة «Nos réalisations» (أعمالنا) لدى foodle: ثلاث بطاقات للريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات',
+      }),
+      shot('foodle', 'photo-culinaire', 'desktop', 'Page Photo culinaire', 'Food photography page', 'صفحة تصوير الأطباق', {
+        fr: "Page Photo culinaire de foodle : titre, trois étiquettes de services et grande photo d'un burger avec ses frites",
+        en: 'foodle food photography page: headline, three service tags and a large photo of a burger with fries',
+        ar: 'صفحة تصوير الأطباق لدى foodle: العنوان، وثلاث علامات للخدمات، وصورة كبيرة لبرغر مع البطاطس المقلية',
       }),
       shot('foodle', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
-        fr: 'Page de demande de devis de foodle : titre « Let’s fill your tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)',
-        en: 'foodle quote request page: “Let’s fill your tables” headline, three steps and a form (name, phone, email, restaurant, city, Instagram, package, message)',
-        ar: 'صفحة طلب عرض سعر لدى foodle: عنوان «Let’s fill your tables»، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)',
+        fr: 'Page de demande de devis de foodle : titre « Remplissons vos tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)',
+        en: 'foodle quote request page: “Remplissons vos tables” (let’s fill your tables) headline, three steps and a form (name, phone, email, restaurant, city, Instagram, package, message)',
+        ar: 'صفحة طلب عرض سعر لدى foodle: عنوان «Remplissons vos tables» (لنملأ طاولاتكم)، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)',
       }),
       shot('foodle', 'devis-mobile', 'mobile', 'Demande de devis sur mobile', 'Quote request on mobile', 'طلب عرض سعر على الجوّال', {
         fr: 'Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne',

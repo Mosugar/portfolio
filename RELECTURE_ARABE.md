@@ -1,6 +1,6 @@
 # Relecture de la version arabe
 
-Fichier généré par `npm run ar:review` à partir du code : 597 textes en arabe. Corrige l'arabe directement dans ce fichier
+Fichier généré par `npm run ar:review` à partir du code : 603 textes en arabe. Corrige l'arabe directement dans ce fichier
 (ou dans le code) et je reporte les corrections. Le français est là pour le contexte, il n'est pas à relire.
 
 ## Choix de traduction à valider
@@ -1406,8 +1406,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `summary`
 
-- FR : Site Next.js pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.
-- AR : <span dir="rtl">موقع مبني بـ Next.js لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.</span>
+- FR : Site Next.js en français et en anglais pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.
+- AR : <span dir="rtl">موقع مبني بـ Next.js بالفرنسية والإنجليزية لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.</span>
 
 ### `client`
 
@@ -1421,13 +1421,13 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `context`
 
-- FR : foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site en anglais qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.
-- AR : <span dir="rtl">تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع باللغة الإنجليزية يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.</span>
+- FR : foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site, d'abord en français, qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.
+- AR : <span dir="rtl">تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع، بالفرنسية أولًا، يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.</span>
 
 ### `built[0]`
 
-- FR : Accueil, page Réalisations, études de cas clients (Hollywood Café, Glovo) et page de demande de devis
-- AR : <span dir="rtl">الصفحة الرئيسية، وصفحة الأعمال، ودراسات حالة للعملاء (Hollywood Café وGlovo)، وصفحة طلب عرض سعر</span>
+- FR : Accueil, page Réalisations, trois pages par service (Reels, Photo culinaire, Menus prêts pour les applis) et page de demande de devis
+- AR : <span dir="rtl">الصفحة الرئيسية، وصفحة الأعمال، وثلاث صفحات للخدمات (الريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات)، وصفحة طلب عرض سعر</span>
 
 ### `built[1]`
 
@@ -1436,8 +1436,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `built[2]`
 
-- FR : Services, méthode animée au défilement, formules, témoignages et FAQ
-- AR : <span dir="rtl">الخدمات، وقسم المنهجية المتحرك مع التمرير، والباقات، والشهادات، والأسئلة الشائعة</span>
+- FR : Services, section « Ce que vous obtenez », méthode animée, formules et FAQ
+- AR : <span dir="rtl">الخدمات، وقسم «ما الذي تحصلون عليه»، ومنهجية متحركة، والباقات، والأسئلة الشائعة</span>
 
 ### `built[3]`
 
@@ -1456,58 +1456,78 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `quality[1]`
 
+- FR : Balises hreflang et sitemap par langue
+- AR : <span dir="rtl">وسوم hreflang وSitemap لكل لغة</span>
+
+### `quality[2]`
+
+- FR : Image de partage par page
+- AR : <span dir="rtl">صورة مشاركة لكل صفحة</span>
+
+### `quality[3]`
+
 - FR : Polices optimisées avec next/font
 - AR : <span dir="rtl">خطوط محسَّنة عبر next/font</span>
 
-### `quality[2]`
+### `quality[4]`
 
 - FR : Aperçus flous pendant le chargement des photos
 - AR : <span dir="rtl">معاينات ضبابية أثناء تحميل الصور</span>
 
-### `quality[3]`
+### `quality[5]`
 
 - FR : prefers-reduced-motion respecté
 - AR : <span dir="rtl">احترام إعداد prefers-reduced-motion</span>
 
-### `quality[4]`
+### `quality[6]`
 
 - FR : Responsive
 - AR : <span dir="rtl">تصميم متجاوب</span>
 
 ### `challenges[0].title`
 
+- FR : Deux langues sans doublon
+- AR : <span dir="rtl">لغتان دون تكرار</span>
+
+### `challenges[0].text`
+
+- FR : Le français est la langue par défaut et l'anglais vit sous /en, avec next-intl. Tous les textes sont dans un fichier par langue, y compris les erreurs du formulaire et l'e-mail de confirmation, envoyé dans la langue du visiteur. Les balises hreflang et le sitemap relient les deux versions, et la structure prévoit déjà l'arabe, de droite à gauche.
+- AR : <span dir="rtl">الفرنسية هي اللغة الافتراضية، والإنجليزية تحت المسار ‎/en، باستخدام next-intl. توجد كل النصوص في ملف واحد لكل لغة، بما فيها رسائل الخطأ في النموذج ورسالة التأكيد التي تُرسل بلغة الزائر. وتربط وسوم hreflang وSitemap بين النسختين، والبنية جاهزة لإضافة العربية من اليمين إلى اليسار.</span>
+
+### `challenges[1].title`
+
 - FR : Un hero qui parle
 - AR : <span dir="rtl">واجهة تتكلّم</span>
 
-### `challenges[0].text`
+### `challenges[1].text`
 
 - FR : La présentation audio ne démarre qu'au clic du visiteur, car les navigateurs bloquent le son automatique. Pendant la lecture, la Web Audio API (AnalyserNode) mesure le volume de la voix et l'orbe grossit au même rythme.
 - AR : <span dir="rtl">لا يبدأ التقديم الصوتي إلا عند نقر الزائر، لأن المتصفحات تمنع تشغيل الصوت تلقائيًا. وأثناء التشغيل، تقيس Web Audio API (عبر AnalyserNode) مستوى الصوت، فتكبر الكرة بالإيقاع نفسه.</span>
 
-### `challenges[1].title`
+### `challenges[2].title`
 
 - FR : Beaucoup de photos et de vidéos
 - AR : <span dir="rtl">صور ومقاطع فيديو كثيرة</span>
 
-### `challenges[1].text`
+### `challenges[2].text`
 
 - FR : Photos en WebP avec un aperçu flou de 8 pixels intégré au code (généré avec ffmpeg) affiché pendant le chargement, vidéos muettes qui ne préchargent que leurs métadonnées, et pages de réalisations pré-rendues au build.
 - AR : <span dir="rtl">صور بصيغة WebP مع معاينة ضبابية بعرض 8 بكسلات مدمجة في الكود (مولَّدة بـ ffmpeg) تظهر أثناء التحميل، ومقاطع فيديو صامتة لا تحمّل مسبقًا إلا بياناتها الوصفية، وصفحات أعمال مولَّدة مسبقًا أثناء البناء.</span>
 
-### `challenges[2].title`
+### `challenges[3].title`
 
 - FR : Un formulaire fiable et sûr
 - AR : <span dir="rtl">نموذج موثوق وآمن</span>
 
-### `challenges[2].text`
+### `challenges[3].text`
 
 - FR : La route API vérifie chaque champ (obligatoire, longueur maximale, e-mail valide), échappe le texte saisi avant de l'insérer dans les e-mails et renvoie un message clair si l'envoi échoue. Next.js a aussi été mis à jour en 15.5.31 pour corriger la faille CVE-2025-66478.
 - AR : <span dir="rtl">يتحقق مسار API من كل حقل (إلزامي، وطول أقصى، وبريد إلكتروني صالح)، ويعالج النص المُدخل قبل إدراجه في الرسائل، ويُرجع رسالة واضحة إذا فشل الإرسال. كما حُدِّث Next.js إلى الإصدار 15.5.31 لسدّ الثغرة CVE-2025-66478.</span>
 
 ### `nextSteps[0]`
 
-- FR : Compléter l'étude de cas Hollywood Café avec ses résultats chiffrés et le témoignage du gérant
-- AR : <span dir="rtl">استكمال دراسة حالة Hollywood Café بنتائجها الرقمية وشهادة مسيّرها</span>
+- FR : Ajouter la version arabe et le numéro WhatsApp de l'agence
+- AR : <span dir="rtl">إضافة النسخة العربية ورقم WhatsApp الخاص بالوكالة</span>
 
 ### `nextSteps[1]`
 
@@ -1526,8 +1546,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `cover.alt`
 
-- FR : Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
-- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
+- FR : Accueil de foodle : titre « Réseaux sociaux pour restaurants qui ramènent des clients bien réels » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Réseaux sociaux pour restaurants qui ramènent des clients bien réels» (تواصل اجتماعي للمطاعم يجلب زبائن حقيقيين) فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
 
 ### `gallery[0].label`
 
@@ -1536,8 +1556,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[0].alt`
 
-- FR : Accueil de foodle : titre « Social media for restaurants that brings in customers you can see » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
-- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Social media for restaurants that brings in customers you can see» فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
+- FR : Accueil de foodle : titre « Réseaux sociaux pour restaurants qui ramènent des clients bien réels » sur la vidéo d'un chef en cuisine, maquette Instagram, statistique +247 % et présentation audio
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle: عنوان «Réseaux sociaux pour restaurants qui ramènent des clients bien réels» (تواصل اجتماعي للمطاعم يجلب زبائن حقيقيين) فوق فيديو لطاهٍ في المطبخ، ونموذج Instagram، وإحصائية ‎+247%‎، والتقديم الصوتي</span>
 
 ### `gallery[1].label`
 
@@ -1546,8 +1566,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[1].alt`
 
-- FR : Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 300+ restaurants » avec logos de marques
-- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «300+ مطعم» مع شعارات العلامات التجارية</span>
+- FR : Accueil de foodle sur mobile : titre, liste des restaurants accompagnés, vidéo d'un chef en cuisine, présentation audio et bandeau « 100+ restaurants accompagnés » avec logos de restaurants
+- AR : <span dir="rtl">الصفحة الرئيسية لـ foodle على الجوّال: العنوان، وقائمة المطاعم المرافَقة، وفيديو لطاهٍ في المطبخ، والتقديم الصوتي، وشريط «‎100+‎ restaurants accompagnés» (أكثر من 100 مطعم) مع شعارات المطاعم</span>
 
 ### `gallery[2].label`
 
@@ -1556,7 +1576,7 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[2].alt`
 
-- FR : Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux et le branding
+- FR : Section services de foodle : quatre cartes orange numérotées pour les reels et vidéos, la photo culinaire, la gestion des réseaux sociaux, l'identité et le menu
 - AR : <span dir="rtl">قسم الخدمات لدى foodle: أربع بطاقات برتقالية مرقّمة لمقاطع الريلز والفيديو، والتصوير الفوتوغرافي للأطباق، وإدارة شبكات التواصل الاجتماعي، والهوية البصرية</span>
 
 ### `gallery[3].label`
@@ -1566,25 +1586,35 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[3].alt`
 
-- FR : Page « Our work » de foodle : deux cartes de projets clients, Hollywood Café (photos de brunch) et Glovo (pizza vue du dessus)
-- AR : <span dir="rtl">صفحة «Our work» لدى foodle: بطاقتان لمشروعين لعميلين، Hollywood Café (صور فطور متأخر) وGlovo (بيتزا من الأعلى)</span>
+- FR : Page « Nos réalisations » de foodle : trois cartes, Reels, Photo culinaire et Menus prêts pour les applis
+- AR : <span dir="rtl">صفحة «Nos réalisations» (أعمالنا) لدى foodle: ثلاث بطاقات للريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات</span>
 
 ### `gallery[4].label`
+
+- FR : Page Photo culinaire
+- AR : <span dir="rtl">صفحة تصوير الأطباق</span>
+
+### `gallery[4].alt`
+
+- FR : Page Photo culinaire de foodle : titre, trois étiquettes de services et grande photo d'un burger avec ses frites
+- AR : <span dir="rtl">صفحة تصوير الأطباق لدى foodle: العنوان، وثلاث علامات للخدمات، وصورة كبيرة لبرغر مع البطاطس المقلية</span>
+
+### `gallery[5].label`
 
 - FR : Demande de devis
 - AR : <span dir="rtl">طلب عرض سعر</span>
 
-### `gallery[4].alt`
+### `gallery[5].alt`
 
-- FR : Page de demande de devis de foodle : titre « Let’s fill your tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)
-- AR : <span dir="rtl">صفحة طلب عرض سعر لدى foodle: عنوان «Let’s fill your tables»، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)</span>
+- FR : Page de demande de devis de foodle : titre « Remplissons vos tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)
+- AR : <span dir="rtl">صفحة طلب عرض سعر لدى foodle: عنوان «Remplissons vos tables» (لنملأ طاولاتكم)، وثلاث خطوات، ونموذج (الاسم، والهاتف، والبريد الإلكتروني، والمطعم، والمدينة، وInstagram، والباقة، والرسالة)</span>
 
-### `gallery[5].label`
+### `gallery[6].label`
 
 - FR : Demande de devis sur mobile
 - AR : <span dir="rtl">طلب عرض سعر على الجوّال</span>
 
-### `gallery[5].alt`
+### `gallery[6].alt`
 
 - FR : Formulaire de demande de devis de foodle sur mobile, champs empilés sur une colonne
 - AR : <span dir="rtl">نموذج طلب عرض سعر لدى foodle على الجوّال، بحقول مرتّبة في عمود واحد</span>

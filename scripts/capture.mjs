@@ -44,7 +44,7 @@ const PROJECTS = {
       { name: 'devis-mobile', vp: 'mobile', path: '/demander-un-devis', section: 'form' },
     ],
   },
-  // Vercel preview while the site is being built. The Hollywood Café page still has placeholder results, so it isn't shot.
+  // Vercel preview while the site is being built.
   foodle: {
     url: 'https://foodle-website-eight.vercel.app',
     wait: 3000,
@@ -54,6 +54,7 @@ const PROJECTS = {
       { name: 'accueil-mobile', vp: 'mobile' },
       { name: 'services', vp: 'desktop', section: '#services h2', offset: 40 },
       { name: 'realisations', vp: 'desktop', path: '/work' },
+      { name: 'photo-culinaire', vp: 'desktop', path: '/work/photo-culinaire' },
       { name: 'devis', vp: 'desktop', path: '/contact' },
       { name: 'devis-mobile', vp: 'mobile', path: '/contact', section: 'form' },
     ],
@@ -188,6 +189,7 @@ const PROJECTS = {
       { name: 'accueil', vp: 'desktop' },
       { name: 'accueil-mobile', vp: 'mobile' },
       { name: 'realisations', vp: 'desktop', path: '/work' },
+      { name: 'photo-culinaire', vp: 'desktop', path: '/work/photo-culinaire' },
       { name: 'services', vp: 'desktop', path: '/services' },
     ],
   },
