@@ -334,9 +334,9 @@ export const projects = [
     repos: [],
     type: { fr: 'Site vitrine · Next.js', en: 'Showcase website · Next.js', ar: 'موقع تعريفي · Next.js' },
     summary: {
-      fr: 'Site Next.js pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.',
-      en: 'Next.js website for foodle, a social media agency for restaurants in Morocco: interactive hero with an audio introduction, work shown as photos and reels, packages and quote requests by email. In progress.',
-      ar: 'موقع مبني بـ Next.js لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.',
+      fr: 'Site Next.js en français et en anglais pour foodle, une agence de social media pour restaurants au Maroc : hero interactif avec présentation audio, réalisations en photos et reels, formules et demande de devis par e-mail. En cours de développement.',
+      en: 'Next.js website in French and English for foodle, a social media agency for restaurants in Morocco: interactive hero with an audio introduction, work shown as photos and reels, packages and quote requests by email. In progress.',
+      ar: 'موقع مبني بـ Next.js بالفرنسية والإنجليزية لـ foodle، وكالة لإدارة شبكات التواصل الاجتماعي للمطاعم في المغرب: واجهة تفاعلية مع تقديم صوتي، وأعمال معروضة بالصور ومقاطع الريلز، وباقات، وطلب عرض سعر عبر البريد الإلكتروني. قيد الإنجاز.',
     },
     client: {
       fr: 'Agence de social media pour restaurants au Maroc (foodle, par doodle) · Projet client',
@@ -348,11 +348,11 @@ export const projects = [
       en: 'Front-end and full-stack developer: building the design, animations, work pages and quote form.',
       ar: 'مطوّر واجهات أمامية وFull-Stack: تحويل التصميم إلى موقع، والحركات، وصفحات الأعمال، ونموذج طلب عرض السعر.',
     },
-    stack: ['Next.js 15', 'React 19', 'TypeScript', 'Framer Motion', 'Resend', 'Vercel'],
+    stack: ['Next.js 15', 'React 19', 'TypeScript', 'next-intl', 'Framer Motion', 'Resend', 'Vercel'],
     context: {
-      fr: "foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site en anglais qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.",
-      en: 'foodle, the brand of the doodle agency, runs social media for restaurants in Morocco: local creators film the dishes, the agency plans and posts, and also handles photos and branding. It needed an English website that shows its work as photos and reels, explains its packages and turns visits into quote requests.',
-      ar: 'تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع باللغة الإنجليزية يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
+      fr: "foodle, la marque de l'agence doodle, gère les réseaux sociaux de restaurants au Maroc : des créateurs locaux filment les plats, l'agence planifie et publie, et s'occupe aussi des photos et du branding. Elle avait besoin d'un site, d'abord en français, qui montre son travail en photos et en reels, explique ses formules et transforme les visites en demandes de devis.",
+      en: 'foodle, the brand of the doodle agency, runs social media for restaurants in Morocco: local creators film the dishes, the agency plans and posts, and also handles photos and branding. It needed a website, French first, that shows its work as photos and reels, explains its packages and turns visits into quote requests.',
+      ar: 'تدير foodle، العلامة التابعة لوكالة doodle، حسابات المطاعم على شبكات التواصل الاجتماعي في المغرب: يصوّر صنّاع محتوى محليون الأطباق، وتتولى الوكالة التخطيط والنشر، إضافة إلى التصوير الفوتوغرافي والهوية البصرية. واحتاجت إلى موقع، بالفرنسية أولًا، يعرض أعمالها بالصور ومقاطع الريلز، ويشرح باقاتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
     },
     built: {
       fr: [
@@ -383,6 +383,14 @@ export const projects = [
       ar: ['صفحات مُولَّدة مسبقًا (SSG)', 'خطوط محسَّنة عبر next/font', 'معاينات ضبابية أثناء تحميل الصور', 'احترام إعداد prefers-reduced-motion', 'تصميم متجاوب'],
     },
     challenges: [
+      {
+        title: { fr: 'Deux langues sans doublon', en: 'Two languages, no duplicates', ar: 'لغتان دون تكرار' },
+        text: {
+          fr: "Le français est la langue par défaut et l'anglais vit sous /en, avec next-intl. Tous les textes sont dans un fichier par langue, y compris les erreurs du formulaire et l'e-mail de confirmation, envoyé dans la langue du visiteur. Les balises hreflang et le sitemap relient les deux versions, et la structure prévoit déjà l'arabe, de droite à gauche.",
+          en: 'French is the default language and English lives under /en, with next-intl. All the text sits in one file per language, including form errors and the confirmation email, sent in the visitor’s language. hreflang tags and the sitemap link the two versions, and the structure is ready for Arabic, right to left.',
+          ar: 'الفرنسية هي اللغة الافتراضية، والإنجليزية تحت المسار ‎/en، باستخدام next-intl. توجد كل النصوص في ملف واحد لكل لغة، بما فيها رسائل الخطأ في النموذج ورسالة التأكيد التي تُرسل بلغة الزائر. وتربط وسوم hreflang وSitemap بين النسختين، والبنية جاهزة لإضافة العربية من اليمين إلى اليسار.',
+        },
+      },
       {
         title: { fr: 'Un hero qui parle', en: 'A hero that talks', ar: 'واجهة تتكلّم' },
         text: {
