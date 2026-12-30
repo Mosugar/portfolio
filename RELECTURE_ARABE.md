@@ -1,6 +1,6 @@
 # Relecture de la version arabe
 
-Fichier généré par `npm run ar:review` à partir du code : 594 textes en arabe. Corrige l'arabe directement dans ce fichier
+Fichier généré par `npm run ar:review` à partir du code : 597 textes en arabe. Corrige l'arabe directement dans ce fichier
 (ou dans le code) et je reporte les corrections. Le français est là pour le contexte, il n'est pas à relire.
 
 ## Choix de traduction à valider
@@ -1139,8 +1139,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `summary`
 
-- FR : Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, WhatsApp et espace client. Déployé sur un hébergement cPanel.
-- AR : <span dir="rtl">موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وWhatsApp، وفضاء العملاء. منشور على استضافة cPanel.</span>
+- FR : Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, page de références et WhatsApp. Déployé sur un hébergement cPanel.
+- AR : <span dir="rtl">موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وصفحة للمراجع، وWhatsApp. منشور على استضافة cPanel.</span>
 
 ### `client`
 
@@ -1154,8 +1154,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `context`
 
-- FR : Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.
-- AR : <span dir="rtl">تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.</span>
+- FR : Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis.
+- AR : <span dir="rtl">تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار.</span>
 
 ### `steps[0].title`
 
@@ -1164,8 +1164,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `steps[0].text`
 
-- FR : Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp, adresse de la plateforme d'envoi pour l'espace client.
-- AR : <span dir="rtl">جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، وعنوان منصة الإرسال الخاصة بفضاء العملاء.</span>
+- FR : Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp et, plus tard, les logos de ses références.
+- AR : <span dir="rtl">جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، ثم شعارات عملائه في مرحلة لاحقة.</span>
 
 ### `steps[1].title`
 
@@ -1194,8 +1194,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `steps[3].text`
 
-- FR : 87 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : JSON-LD LocalBusiness, FAQPage et BreadcrumbList, sitemap et robots.txt générés, Open Graph.
-- AR : <span dir="rtl">87 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: JSON-LD من نوع LocalBusiness وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.</span>
+- FR : 256 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : mots-clés placés page par page, JSON-LD (LocalBusiness, Service, WebSite, FAQPage, BreadcrumbList), sitemap et robots.txt générés, Open Graph.
+- AR : <span dir="rtl">256 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: كلمات مفتاحية موزّعة حسب الصفحات، وJSON-LD من أنواع LocalBusiness وService وWebSite وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.</span>
 
 ### `steps[4].title`
 
@@ -1204,8 +1204,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `steps[4].text`
 
-- FR : Une session de retours après la première version : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, rapport d'envoi mis en avant. Une pull request par sujet.
-- AR : <span dir="rtl">جولة ملاحظات بعد النسخة الأولى: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإبراز تقرير الإرسال. طلب دمج واحد لكل موضوع.</span>
+- FR : Plusieurs sessions de retours, avant et après la mise en ligne : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, page Références créée, puis lien « Espace client » supprimé. Une pull request par sujet.
+- AR : <span dir="rtl">عدة جولات من الملاحظات، قبل الإطلاق وبعده: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإنشاء صفحة المراجع، ثم حذف رابط «فضاء العملاء». طلب دمج واحد لكل موضوع.</span>
 
 ### `steps[5].title`
 
@@ -1219,35 +1219,40 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `built[0]`
 
-- FR : 5 pages : accueil, services, à propos, contact et politique de confidentialité
-- AR : <span dir="rtl">5 صفحات: الرئيسية، والخدمات، ومن نحن، والتواصل، وسياسة الخصوصية</span>
+- FR : 6 pages : accueil, services, à propos, références, contact et politique de confidentialité
+- AR : <span dir="rtl">6 صفحات: الرئيسية، والخدمات، ومن نحن، والمراجع، والتواصل، وسياسة الخصوصية</span>
 
 ### `built[1]`
+
+- FR : Page Références avec 33 logos de clients, et bandeau défilant sur l’accueil
+- AR : <span dir="rtl">صفحة مراجع تضم شعارات 33 عميلًا، وشريط متحرك في الصفحة الرئيسية</span>
+
+### `built[2]`
 
 - FR : Exemples de SMS dans le hero (clinique, livraison, boutique), affichés comme sur un téléphone
 - AR : <span dir="rtl">أمثلة لرسائل قصيرة في الواجهة (عيادة، توصيل، متجر)، معروضة كما تظهر على الهاتف</span>
 
-### `built[2]`
+### `built[3]`
 
 - FR : Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier
 - AR : <span dir="rtl">تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح</span>
 
-### `built[3]`
+### `built[4]`
 
 - FR : 4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi
 - AR : <span dir="rtl">4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال</span>
 
-### `built[4]`
+### `built[5]`
 
 - FR : Formulaire de devis (service souhaité, volume estimé) : demande enregistrée, e-mail à l’agence et accusé de réception au client, anti-spam (honeypot + limite d’envois)
 - AR : <span dir="rtl">نموذج طلب عرض سعر (الخدمة المطلوبة، الحجم التقديري): يُحفظ الطلب، وتُرسل رسالة إلى الوكالة وإشعار استلام إلى العميل، مع حماية من الرسائل المزعجة (honeypot وحدّ لعدد الإرسالات)</span>
 
-### `built[5]`
-
-- FR : Bouton WhatsApp flottant avec message prérempli, et lien « Espace client » vers la plateforme d’envoi
-- AR : <span dir="rtl">زر WhatsApp عائم برسالة مُعدّة مسبقًا، ورابط «فضاء العملاء» نحو منصة الإرسال</span>
-
 ### `built[6]`
+
+- FR : Boutons WhatsApp avec un message de devis prérempli
+- AR : <span dir="rtl">أزرار WhatsApp برسالة طلب عرض سعر مُعدّة مسبقًا</span>
+
+### `built[7]`
 
 - FR : FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi
 - AR : <span dir="rtl">أسئلة شائعة وخطوات «كيف تجري العملية؟» حتى تقرير الإرسال</span>
@@ -1274,8 +1279,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `quality[4]`
 
-- FR : 87 tests automatisés (Pest)
-- AR : <span dir="rtl">87 اختبارًا آليًا (Pest)</span>
+- FR : 256 tests automatisés (Pest)
+- AR : <span dir="rtl">256 اختبارًا آليًا (Pest)</span>
 
 ### `quality[5]`
 
@@ -1334,8 +1339,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `cover.alt`
 
-- FR : Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et Espace client, et trois exemples de SMS (clinique, livraison, boutique)
-- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وفضاء العملاء، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)</span>
+- FR : Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et WhatsApp, et trois exemples de SMS (clinique, livraison, boutique)
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وWhatsApp، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)</span>
 
 ### `gallery[0].label`
 
@@ -1349,8 +1354,8 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[1].alt`
 
-- FR : Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien Espace client et bouton WhatsApp flottant
-- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط فضاء العملاء، وزر WhatsApp العائم</span>
+- FR : Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien WhatsApp et bouton WhatsApp flottant
+- AR : <span dir="rtl">الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط WhatsApp، وزر WhatsApp العائم</span>
 
 ### `gallery[2].label`
 
@@ -1364,20 +1369,30 @@ SCHOLIA · Java · Spring Boot · React · SQL · Next.js · Laravel · Tailwind
 
 ### `gallery[3].label`
 
+- FR : Références
+- AR : <span dir="rtl">المراجع</span>
+
+### `gallery[3].alt`
+
+- FR : Page Références de Sky Services Maroc : titre « Ils nous font confiance » et grille de logos de clients
+- AR : <span dir="rtl">صفحة المراجع لـ Sky Services Maroc: عنوان «Ils nous font confiance» (يثقون بنا) وشبكة من شعارات العملاء</span>
+
+### `gallery[4].label`
+
 - FR : Demande de devis
 - AR : <span dir="rtl">طلب عرض سعر</span>
 
-### `gallery[3].alt`
+### `gallery[4].alt`
 
 - FR : Formulaire de demande de devis de Sky Services Maroc : nom, société, téléphone, e-mail, service souhaité, volume estimé et message, avec les étapes « Comment ça se passe ? » et un encadré WhatsApp
 - AR : <span dir="rtl">نموذج طلب عرض سعر لدى Sky Services Maroc: الاسم، والشركة، والهاتف، والبريد الإلكتروني، والخدمة المطلوبة، والحجم التقديري، والرسالة، إلى جانب خطوات «كيف تجري العملية؟» وإطار WhatsApp</span>
 
-### `gallery[4].label`
+### `gallery[5].label`
 
 - FR : Demande de devis sur mobile
 - AR : <span dir="rtl">طلب عرض سعر على الجوّال</span>
 
-### `gallery[4].alt`
+### `gallery[5].alt`
 
 - FR : Formulaire de demande de devis de Sky Services Maroc sur mobile, champs empilés sur une colonne
 - AR : <span dir="rtl">نموذج طلب عرض سعر لدى Sky Services Maroc على الجوّال، بحقول مرتّبة في عمود واحد</span>
