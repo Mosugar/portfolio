@@ -149,9 +149,9 @@ export const projects = [
     repos: [],
     type: { fr: 'Site vitrine · Laravel', en: 'Showcase website · Laravel', ar: 'موقع تعريفي · Laravel' },
     summary: {
-      fr: "Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, WhatsApp et espace client. Déployé sur un hébergement cPanel.",
-      en: 'Laravel showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests saved to a MySQL database with automatic emails, WhatsApp and client area. Deployed on cPanel hosting.',
-      ar: 'موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وWhatsApp، وفضاء العملاء. منشور على استضافة cPanel.',
+      fr: "Site vitrine Laravel pour une agence d'envoi de SMS en masse à Casablanca : offres SMS au Maroc et à l'international, demande de devis enregistrée en base MySQL avec e-mails automatiques, page de références et WhatsApp. Déployé sur un hébergement cPanel.",
+      en: 'Laravel showcase website for a bulk SMS agency in Casablanca: SMS offers in Morocco and abroad, quote requests saved to a MySQL database with automatic emails, a client references page and WhatsApp. Deployed on cPanel hosting.',
+      ar: 'موقع تعريفي مبني بـ Laravel لوكالة متخصصة في إرسال الرسائل القصيرة (SMS) بالجملة في الدار البيضاء: عروض SMS داخل المغرب وخارجه، وطلبات عروض أسعار تُحفظ في قاعدة بيانات MySQL مع رسائل بريد إلكتروني تلقائية، وصفحة للمراجع، وWhatsApp. منشور على استضافة cPanel.',
     },
     client: {
       fr: 'Agence de marketing mobile à Casablanca (Maroc), depuis 2013 · Freelance',
@@ -165,17 +165,17 @@ export const projects = [
     },
     stack: ['Laravel 13', 'PHP 8.3', 'Blade', 'Tailwind CSS 4', 'Alpine.js', 'MySQL', 'Vite', 'Pest', 'GitHub Actions', 'cPanel'],
     context: {
-      fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis, tout en gardant l'accès de ses clients à leur plateforme d'envoi.",
-      en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests, while keeping its clients’ access to their sending platform.',
-      ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار، مع الحفاظ على وصول عملائها إلى منصة الإرسال الخاصة بهم.',
+      fr: "Sky Services Maroc envoie des SMS en masse pour les entreprises depuis 2013 : prospection, fidélisation, recouvrement et information, au Maroc et vers plusieurs pays d'Afrique et d'Europe. L'agence avait besoin d'un site clair qui explique ce que le SMS apporte, présente ses offres et transforme les visites en demandes de devis.",
+      en: 'Sky Services Maroc has been sending bulk SMS for businesses since 2013: prospecting, loyalty, debt collection and notifications, in Morocco and to several countries in Africa and Europe. The agency needed a clear website that explains what SMS brings, presents its offers and turns visits into quote requests.',
+      ar: 'تُرسل Sky Services Maroc الرسائل القصيرة بالجملة لفائدة المقاولات منذ 2013: للتنقيب عن الزبناء، والوفاء، والتحصيل، والإخبار، داخل المغرب ونحو عدة بلدان في إفريقيا وأوروبا. احتاجت الوكالة إلى موقع واضح يشرح ما تقدّمه الرسائل القصيرة، ويعرض خدماتها، ويحوّل الزيارات إلى طلبات عروض أسعار.',
     },
     steps: [
       {
         title: { fr: 'Brief et contenus', en: 'Brief and content', ar: 'المتطلبات والمحتوى' },
         text: {
-          fr: "Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp, adresse de la plateforme d'envoi pour l'espace client.",
-          en: "Gathering the company's information (business, offers, contact details) and a checklist of what the client had to send: logo, phone, WhatsApp number, address of the sending platform for the client area.",
-          ar: 'جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، وعنوان منصة الإرسال الخاصة بفضاء العملاء.',
+          fr: "Recueil des informations de l'entreprise (activité, offres, coordonnées) et liste des éléments à recevoir du client : logo, téléphone, numéro WhatsApp et, plus tard, les logos de ses références.",
+          en: "Gathering the company's information (business, offers, contact details) and a checklist of what the client had to send: logo, phone, WhatsApp number and, later on, its clients' logos.",
+          ar: 'جمع معلومات الشركة (النشاط، والعروض، ومعلومات الاتصال) وإعداد قائمة بما يجب أن يرسله العميل: الشعار، والهاتف، ورقم WhatsApp، ثم شعارات عملائه في مرحلة لاحقة.',
         },
       },
       {
@@ -197,17 +197,17 @@ export const projects = [
       {
         title: { fr: 'Tests, CI et SEO', en: 'Tests, CI and SEO', ar: 'الاختبارات والتكامل المستمر وتحسين محركات البحث' },
         text: {
-          fr: "87 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : JSON-LD LocalBusiness, FAQPage et BreadcrumbList, sitemap et robots.txt générés, Open Graph.",
-          en: '87 Pest tests, code style checked by Laravel Pint, and GitHub Actions running the build and tests on PHP 8.3 (production) and 8.5 on every pull request. SEO: LocalBusiness, FAQPage and BreadcrumbList JSON-LD, generated sitemap and robots.txt, Open Graph.',
-          ar: '87 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: JSON-LD من نوع LocalBusiness وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.',
+          fr: "256 tests Pest, style vérifié par Laravel Pint, et GitHub Actions qui lance le build et les tests sur PHP 8.3 (production) et 8.5 à chaque pull request. Côté SEO : mots-clés placés page par page, JSON-LD (LocalBusiness, Service, WebSite, FAQPage, BreadcrumbList), sitemap et robots.txt générés, Open Graph.",
+          en: '256 Pest tests, code style checked by Laravel Pint, and GitHub Actions running the build and tests on PHP 8.3 (production) and 8.5 on every pull request. SEO: keywords placed page by page, JSON-LD (LocalBusiness, Service, WebSite, FAQPage, BreadcrumbList), generated sitemap and robots.txt, Open Graph.',
+          ar: '256 اختبارًا بـ Pest، والتحقق من أسلوب الكود بـ Laravel Pint، وGitHub Actions يشغّل البناء والاختبارات على PHP 8.3 (بيئة الإنتاج) و8.5 مع كل طلب دمج. وفي تحسين محركات البحث: كلمات مفتاحية موزّعة حسب الصفحات، وJSON-LD من أنواع LocalBusiness وService وWebSite وFAQPage وBreadcrumbList، وSitemap وrobots.txt مولَّدان، وOpen Graph.',
         },
       },
       {
         title: { fr: 'Retours du client', en: 'Client feedback', ar: 'ملاحظات العميل' },
         text: {
-          fr: "Une session de retours après la première version : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, rapport d'envoi mis en avant. Une pull request par sujet.",
-          en: 'One feedback round after the first version: international SMS added, emailing removed, address and opening hours hidden, delivery report highlighted. One pull request per topic.',
-          ar: 'جولة ملاحظات بعد النسخة الأولى: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإبراز تقرير الإرسال. طلب دمج واحد لكل موضوع.',
+          fr: "Plusieurs sessions de retours, avant et après la mise en ligne : SMS internationaux ajoutés, e-mailing retiré, adresse et horaires masqués, page Références créée, puis lien « Espace client » supprimé. Une pull request par sujet.",
+          en: 'Several feedback rounds, before and after launch: international SMS added, emailing removed, address and opening hours hidden, References page created, then the “Client area” link removed. One pull request per topic.',
+          ar: 'عدة جولات من الملاحظات، قبل الإطلاق وبعده: إضافة الرسائل الدولية، وحذف التسويق عبر البريد الإلكتروني، وإخفاء العنوان ومواعيد العمل، وإنشاء صفحة المراجع، ثم حذف رابط «فضاء العملاء». طلب دمج واحد لكل موضوع.',
         },
       },
       {
@@ -221,37 +221,40 @@ export const projects = [
     ],
     built: {
       fr: [
-        '5 pages : accueil, services, à propos, contact et politique de confidentialité',
+        '6 pages : accueil, services, à propos, références, contact et politique de confidentialité',
+        'Page Références avec 33 logos de clients, et bandeau défilant sur l’accueil',
         "Exemples de SMS dans le hero (clinique, livraison, boutique), affichés comme sur un téléphone",
         "Onglets de cas d'usage (prospection, fidélisation, recouvrement, information), navigables au clavier",
         "4 offres SMS : au Maroc, à l'international, nom d'expéditeur personnalisé et rapport d'envoi",
         'Formulaire de devis (service souhaité, volume estimé) : demande enregistrée, e-mail à l’agence et accusé de réception au client, anti-spam (honeypot + limite d’envois)',
-        'Bouton WhatsApp flottant avec message prérempli, et lien « Espace client » vers la plateforme d’envoi',
+        'Boutons WhatsApp avec un message de devis prérempli',
         'FAQ et étapes « Comment ça se passe ? » jusqu’au rapport d’envoi',
       ],
       en: [
-        '5 pages: home, services, about, contact and privacy policy',
+        '6 pages: home, services, about, references, contact and privacy policy',
+        'References page with 33 client logos, and a scrolling strip on the home page',
         'SMS examples in the hero (clinic, delivery, shop), shown as on a phone',
         'Use-case tabs (prospecting, loyalty, debt collection, notifications), keyboard accessible',
         '4 SMS offers: Morocco, international, custom sender name and delivery report',
         'Quote form (service, estimated volume): request saved, email to the agency and acknowledgement to the client, anti-spam (honeypot + rate limit)',
-        'Floating WhatsApp button with a prefilled message, and a “Client area” link to the sending platform',
+        'WhatsApp buttons with a prefilled quote message',
         'FAQ and “How it works” steps, up to the delivery report',
       ],
       ar: [
-        '5 صفحات: الرئيسية، والخدمات، ومن نحن، والتواصل، وسياسة الخصوصية',
+        '6 صفحات: الرئيسية، والخدمات، ومن نحن، والمراجع، والتواصل، وسياسة الخصوصية',
+        'صفحة مراجع تضم شعارات 33 عميلًا، وشريط متحرك في الصفحة الرئيسية',
         'أمثلة لرسائل قصيرة في الواجهة (عيادة، توصيل، متجر)، معروضة كما تظهر على الهاتف',
         'تبويبات لحالات الاستخدام (التنقيب، الوفاء، التحصيل، الإخبار)، قابلة للتصفح بلوحة المفاتيح',
         '4 عروض SMS: داخل المغرب، ودولية، واسم مرسِل مخصّص، وتقرير إرسال',
         'نموذج طلب عرض سعر (الخدمة المطلوبة، الحجم التقديري): يُحفظ الطلب، وتُرسل رسالة إلى الوكالة وإشعار استلام إلى العميل، مع حماية من الرسائل المزعجة (honeypot وحدّ لعدد الإرسالات)',
-        'زر WhatsApp عائم برسالة مُعدّة مسبقًا، ورابط «فضاء العملاء» نحو منصة الإرسال',
+        'أزرار WhatsApp برسالة طلب عرض سعر مُعدّة مسبقًا',
         'أسئلة شائعة وخطوات «كيف تجري العملية؟» حتى تقرير الإرسال',
       ],
     },
     quality: {
-      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '87 tests automatisés (Pest)', 'CI GitHub Actions', 'SSL Let’s Encrypt et HTTPS', 'SPF, DKIM et DMARC'],
-      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '87 automated tests (Pest)', 'GitHub Actions CI', 'Let’s Encrypt SSL and HTTPS', 'SPF, DKIM and DMARC'],
-      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '87 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions', 'شهادة SSL من Let’s Encrypt وHTTPS', 'SPF وDKIM وDMARC'],
+      fr: ['Sitemap et robots.txt dynamiques', 'JSON-LD LocalBusiness et Open Graph', 'Polices auto-hébergées', 'Responsive et accessibilité', '256 tests automatisés (Pest)', 'CI GitHub Actions', 'SSL Let’s Encrypt et HTTPS', 'SPF, DKIM et DMARC'],
+      en: ['Dynamic sitemap and robots.txt', 'LocalBusiness JSON-LD and Open Graph', 'Self-hosted fonts', 'Responsive and accessible', '256 automated tests (Pest)', 'GitHub Actions CI', 'Let’s Encrypt SSL and HTTPS', 'SPF, DKIM and DMARC'],
+      ar: ['Sitemap وملف robots.txt ديناميكيان', 'JSON-LD من نوع LocalBusiness وOpen Graph', 'خطوط مستضافة ذاتيًا', 'تصميم متجاوب وسهولة الوصول', '256 اختبارًا آليًا (Pest)', 'تكامل مستمر عبر GitHub Actions', 'شهادة SSL من Let’s Encrypt وHTTPS', 'SPF وDKIM وDMARC'],
     },
     challenges: [
       {
@@ -285,21 +288,26 @@ export const projects = [
       ar: 'الموقع منشور في بيئة الإنتاج منذ ديسمبر 2026.',
     },
     cover: shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية', {
-      fr: "Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et Espace client, et trois exemples de SMS (clinique, livraison, boutique)",
-      en: 'Sky Services Maroc home page: headline “Reach your customers by SMS, in Morocco and abroad”, Request a quote and Client area buttons, and three SMS examples (clinic, delivery, shop)',
-      ar: 'الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وفضاء العملاء، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)',
+      fr: "Accueil de Sky Services Maroc : titre « Touchez vos clients par SMS, au Maroc et à l'international », boutons Demander un devis et WhatsApp, et trois exemples de SMS (clinique, livraison, boutique)",
+      en: 'Sky Services Maroc home page: headline “Reach your customers by SMS, in Morocco and abroad”, Request a quote and WhatsApp buttons, and three SMS examples (clinic, delivery, shop)',
+      ar: 'الصفحة الرئيسية لـ Sky Services Maroc: عنوان «تواصلوا مع زبنائكم عبر SMS داخل المغرب وخارجه»، وزرّا طلب عرض سعر وWhatsApp، وثلاثة أمثلة لرسائل قصيرة (عيادة، توصيل، متجر)',
     }),
     gallery: [
       shot('sky-services-maroc', 'accueil', 'desktop', 'Accueil', 'Home page', 'الصفحة الرئيسية'),
       shot('sky-services-maroc', 'accueil-mobile', 'mobile', 'Accueil sur mobile', 'Home page on mobile', 'الصفحة الرئيسية على الجوّال', {
-        fr: "Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien Espace client et bouton WhatsApp flottant",
-        en: 'Sky Services Maroc home page on mobile: collapsed menu, headline, Request a quote button, Client area link and floating WhatsApp button',
-        ar: 'الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط فضاء العملاء، وزر WhatsApp العائم',
+        fr: "Accueil de Sky Services Maroc sur mobile : menu replié, titre, bouton Demander un devis, lien WhatsApp et bouton WhatsApp flottant",
+        en: 'Sky Services Maroc home page on mobile: collapsed menu, headline, Request a quote button, WhatsApp link and floating WhatsApp button',
+        ar: 'الصفحة الرئيسية لـ Sky Services Maroc على الجوّال: قائمة مطوية، والعنوان، وزر طلب عرض سعر، ورابط WhatsApp، وزر WhatsApp العائم',
       }),
       shot('sky-services-maroc', 'offres', 'desktop', 'Offres SMS', 'SMS offers', 'عروض SMS', {
         fr: "Page Services de Sky Services Maroc : quatre cartes numérotées pour les offres SMS au Maroc, SMS internationaux, nom d'expéditeur personnalisé et rapport d'envoi",
         en: 'Sky Services Maroc services page: four numbered cards for the SMS offers in Morocco, international SMS, custom sender name and delivery report',
         ar: 'صفحة الخدمات لـ Sky Services Maroc: أربع بطاقات مرقّمة لعروض SMS داخل المغرب، والرسائل الدولية، واسم المرسِل المخصّص، وتقرير الإرسال',
+      }),
+      shot('sky-services-maroc', 'references', 'desktop', 'Références', 'References', 'المراجع', {
+        fr: 'Page Références de Sky Services Maroc : titre « Ils nous font confiance » et grille de logos de clients',
+        en: 'Sky Services Maroc references page: “Ils nous font confiance” (they trust us) headline and a grid of client logos',
+        ar: 'صفحة المراجع لـ Sky Services Maroc: عنوان «Ils nous font confiance» (يثقون بنا) وشبكة من شعارات العملاء',
       }),
       shot('sky-services-maroc', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
         fr: 'Formulaire de demande de devis de Sky Services Maroc : nom, société, téléphone, e-mail, service souhaité, volume estimé et message, avec les étapes « Comment ça se passe ? » et un encadré WhatsApp',

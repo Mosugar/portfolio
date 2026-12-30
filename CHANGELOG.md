@@ -5,6 +5,10 @@ Each entry links to its pull request on GitHub.
 
 ## December 2026
 
+### Sky Services Maroc, update · [#66](https://github.com/Mosugar/portfolio/pull/66)
+- Case study brought in line with the live site: client area removed, References page added, 256 tests, later feedback rounds.
+- New screenshots and share image.
+
 ### CV Builder · [#65](https://github.com/Mosugar/portfolio/pull/65)
 - New featured project: CV Builder, a free, open source CV builder made with Ali Yara, with its case study, screenshots and share image, in FR, EN and AR (draft until the texts are reviewed).
 - Nexly moves from the featured cards to the other projects list; its case study stays online.
