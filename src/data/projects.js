@@ -356,23 +356,23 @@ export const projects = [
     },
     built: {
       fr: [
-        'Accueil, page Réalisations, études de cas clients (Hollywood Café, Glovo) et page de demande de devis',
+        'Accueil, page Réalisations, trois pages par service (Reels, Photo culinaire, Menus prêts pour les applis) et page de demande de devis',
         "Hero interactif : maquette Instagram animée et orbe qui réagit à la voix d'une présentation audio",
-        'Services, méthode animée au défilement, formules, témoignages et FAQ',
+        'Services, section « Ce que vous obtenez », méthode animée, formules et FAQ',
         'Mur de reels : aperçu au survol, puis lecture avec le son dans une visionneuse plein écran (photos et vidéos, navigation au clavier)',
         "Formulaire de devis : route API Next.js, validation côté serveur, honeypot, e-mail à l'agence et confirmation au client via Resend",
       ],
       en: [
-        'Home page, Work page, client case studies (Hollywood Café, Glovo) and quote request page',
+        'Home page, Work page, three service pages (Reels, Food photography, App-ready menus) and quote request page',
         'Interactive hero: animated Instagram mockup and an orb that reacts to the voice of an audio introduction',
-        'Services, scroll-driven method section, packages, testimonials and FAQ',
+        'Services, “What you get” section, animated method, packages and FAQ',
         'Reel wall: preview on hover, then playback with sound in a full-screen viewer (photos and videos, keyboard navigation)',
         'Quote form: Next.js API route, server-side validation, honeypot, email to the agency and confirmation to the client through Resend',
       ],
       ar: [
-        'الصفحة الرئيسية، وصفحة الأعمال، ودراسات حالة للعملاء (Hollywood Café وGlovo)، وصفحة طلب عرض سعر',
+        'الصفحة الرئيسية، وصفحة الأعمال، وثلاث صفحات للخدمات (الريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات)، وصفحة طلب عرض سعر',
         'واجهة تفاعلية: نموذج Instagram متحرك، وكرة متحركة تتفاعل مع صوت تقديم صوتي',
-        'الخدمات، وقسم المنهجية المتحرك مع التمرير، والباقات، والشهادات، والأسئلة الشائعة',
+        'الخدمات، وقسم «ما الذي تحصلون عليه»، ومنهجية متحركة، والباقات، والأسئلة الشائعة',
         'جدار مقاطع الريلز: معاينة عند تمرير المؤشر، ثم تشغيل بالصوت في عارض بملء الشاشة (صور ومقاطع فيديو، وتصفح بلوحة المفاتيح)',
         'نموذج طلب عرض سعر: مسار API في Next.js، وتحقق من البيانات على الخادم، وhoneypot، ورسالة إلى الوكالة وتأكيد للعميل عبر Resend',
       ],
@@ -447,9 +447,14 @@ export const projects = [
         ar: 'قسم الخدمات لدى foodle: أربع بطاقات برتقالية مرقّمة لمقاطع الريلز والفيديو، والتصوير الفوتوغرافي للأطباق، وإدارة شبكات التواصل الاجتماعي، والهوية البصرية',
       }),
       shot('foodle', 'realisations', 'desktop', 'Réalisations', 'Work', 'الأعمال', {
-        fr: 'Page « Our work » de foodle : deux cartes de projets clients, Hollywood Café (photos de brunch) et Glovo (pizza vue du dessus)',
-        en: 'foodle “Our work” page: two client project cards, Hollywood Café (brunch photos) and Glovo (pizza seen from above)',
-        ar: 'صفحة «Our work» لدى foodle: بطاقتان لمشروعين لعميلين، Hollywood Café (صور فطور متأخر) وGlovo (بيتزا من الأعلى)',
+        fr: 'Page « Nos réalisations » de foodle : trois cartes, Reels, Photo culinaire et Menus prêts pour les applis',
+        en: 'foodle “Nos réalisations” (our work) page: three cards, Reels, Food photography and App-ready menus',
+        ar: 'صفحة «Nos réalisations» (أعمالنا) لدى foodle: ثلاث بطاقات للريلز، وتصوير الأطباق، وقوائم الطعام الجاهزة للتطبيقات',
+      }),
+      shot('foodle', 'photo-culinaire', 'desktop', 'Page Photo culinaire', 'Food photography page', 'صفحة تصوير الأطباق', {
+        fr: "Page Photo culinaire de foodle : titre, trois étiquettes de services et grande photo d'un burger avec ses frites",
+        en: 'foodle food photography page: headline, three service tags and a large photo of a burger with fries',
+        ar: 'صفحة تصوير الأطباق لدى foodle: العنوان، وثلاث علامات للخدمات، وصورة كبيرة لبرغر مع البطاطس المقلية',
       }),
       shot('foodle', 'devis', 'desktop', 'Demande de devis', 'Quote request', 'طلب عرض سعر', {
         fr: 'Page de demande de devis de foodle : titre « Let’s fill your tables », trois étapes et formulaire (nom, téléphone, e-mail, restaurant, ville, Instagram, formule, message)',
